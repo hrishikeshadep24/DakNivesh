@@ -1,0 +1,37 @@
+[
+  {
+    "category_id": "CAT_SAVINGS_BANK",
+    "name": "Post Office Savings Bank (POSB) & Current Accounts",
+    "description": "Foundational liquid deposit accounts operated under Department of Posts."
+  },
+  {
+    "category_id": "CAT_TERM_RECURRING",
+    "name": "Time & Recurring Deposits",
+    "description": "Fixed tenure savings certificates, National Savings Time Deposits, and Recurring Deposits."
+  },
+  {
+    "category_id": "CAT_TAX_SAVING_RETIREMENT",
+    "name": "Statutory Small Savings & Retirement Schemes",
+    "description": "Public Provident Fund, Senior Citizens Savings Scheme, Mahila Samman Savings Certificate, etc."
+  },
+  {
+    "category_id": "CAT_GIRL_CHILD",
+    "name": "Targeted Girl Child Welfare Schemes",
+    "description": "Dedicated long-term savings schemes for the welfare and education of girl children (e.g. Sukanya Samriddhi Yojana)."
+  },
+  {
+    "category_id": "CAT_POSTAL_LIFE_INSURANCE",
+    "name": "Postal Life Insurance (PLI)",
+    "description": "Statutory life insurance schemes administered by the Directorate of Postal Life Insurance for eligible employees."
+  },
+  {
+    "category_id": "CAT_RURAL_POSTAL_LIFE_INSURANCE",
+    "name": "Rural Postal Life Insurance (RPLI)",
+    "description": "Low-premium life insurance schemes dedicated to rural populations and weaker socio-economic strata."
+  },
+  {
+    "category_id": "CAT_SOCIAL_SECURITY",
+    "name": "Allied Central Social Security Schemes",
+    "description": "Atal Pension Yojana, Pradhan Mantri Jeevan Jyoti Bima Yojana, Pradhan Mantri Suraksha Bima Yojana distributed via Post Offices."
+  }
+]

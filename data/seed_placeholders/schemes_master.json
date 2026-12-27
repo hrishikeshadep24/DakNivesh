@@ -1,0 +1,245 @@
+[
+  {
+    "scheme_id": "PO_SB",
+    "category_id": "CAT_SAVINGS_BANK",
+    "name": "Post Office Savings Account",
+    "short_code": "POSB",
+    "governing_body": "Department of Posts / Ministry of Finance",
+    "statutory_act": "Government Savings Promotion Act, 1873 / POSB Scheme Rules 2019",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PO_TD_1YR",
+    "category_id": "CAT_TERM_RECURRING",
+    "name": "National Savings Time Deposit (1 Year)",
+    "short_code": "POTD-1YR",
+    "governing_body": "Ministry of Finance (DEA) / Department of Posts",
+    "statutory_act": "National Savings Time Deposit Scheme Rules, 2019",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PO_TD_2YR",
+    "category_id": "CAT_TERM_RECURRING",
+    "name": "National Savings Time Deposit (2 Year)",
+    "short_code": "POTD-2YR",
+    "governing_body": "Ministry of Finance (DEA) / Department of Posts",
+    "statutory_act": "National Savings Time Deposit Scheme Rules, 2019",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PO_TD_3YR",
+    "category_id": "CAT_TERM_RECURRING",
+    "name": "National Savings Time Deposit (3 Year)",
+    "short_code": "POTD-3YR",
+    "governing_body": "Ministry of Finance (DEA) / Department of Posts",
+    "statutory_act": "National Savings Time Deposit Scheme Rules, 2019",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PO_TD_5YR",
+    "category_id": "CAT_TERM_RECURRING",
+    "name": "National Savings Time Deposit (5 Year)",
+    "short_code": "POTD-5YR",
+    "governing_body": "Ministry of Finance (DEA) / Department of Posts",
+    "statutory_act": "National Savings Time Deposit Scheme Rules, 2019",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PO_RD",
+    "category_id": "CAT_TERM_RECURRING",
+    "name": "National Savings Recurring Deposit Account",
+    "short_code": "RD",
+    "governing_body": "Ministry of Finance (DEA) / Department of Posts",
+    "statutory_act": "National Savings Recurring Deposit Scheme Rules, 2019",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PO_MIS",
+    "category_id": "CAT_TERM_RECURRING",
+    "name": "National Savings Monthly Income Scheme",
+    "short_code": "MIS",
+    "governing_body": "Ministry of Finance (DEA) / Department of Posts",
+    "statutory_act": "National Savings (Monthly Income Account) Scheme Rules, 2019",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PO_SCSS",
+    "category_id": "CAT_TAX_SAVING_RETIREMENT",
+    "name": "Senior Citizens Savings Scheme",
+    "short_code": "SCSS",
+    "governing_body": "Ministry of Finance (DEA) / Department of Posts",
+    "statutory_act": "Senior Citizens Savings Scheme Rules, 2019",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PO_PPF",
+    "category_id": "CAT_TAX_SAVING_RETIREMENT",
+    "name": "Public Provident Fund",
+    "short_code": "PPF",
+    "governing_body": "Ministry of Finance (DEA) / Department of Posts",
+    "statutory_act": "Public Provident Fund Scheme Rules, 2019",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PO_SSA",
+    "category_id": "CAT_GIRL_CHILD",
+    "name": "Sukanya Samriddhi Account",
+    "short_code": "SSA",
+    "governing_body": "Ministry of Finance (DEA) / Department of Posts",
+    "statutory_act": "Sukanya Samriddhi Account Scheme Rules, 2019",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PO_NSC",
+    "category_id": "CAT_TERM_RECURRING",
+    "name": "National Savings Certificate (VIII Issue)",
+    "short_code": "NSC",
+    "governing_body": "Ministry of Finance (DEA) / Department of Posts",
+    "statutory_act": "National Savings Certificates (VIII Issue) Rules, 2019",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PO_KVP",
+    "category_id": "CAT_TERM_RECURRING",
+    "name": "Kisan Vikas Patra",
+    "short_code": "KVP",
+    "governing_body": "Ministry of Finance (DEA) / Department of Posts",
+    "statutory_act": "Kisan Vikas Patra Scheme Rules, 2019",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PLI_SURAKSHA",
+    "category_id": "CAT_POSTAL_LIFE_INSURANCE",
+    "name": "Whole Life Assurance (Suraksha)",
+    "short_code": "PLI-WLA",
+    "governing_body": "Directorate of Postal Life Insurance / Department of Posts",
+    "statutory_act": "Post Office Life Insurance Rules, 2011",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PLI_SUVIDHA",
+    "category_id": "CAT_POSTAL_LIFE_INSURANCE",
+    "name": "Convertible Whole Life Assurance (Suvidha)",
+    "short_code": "PLI-CWLA",
+    "governing_body": "Directorate of Postal Life Insurance / Department of Posts",
+    "statutory_act": "Post Office Life Insurance Rules, 2011",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PLI_SANTOSH",
+    "category_id": "CAT_POSTAL_LIFE_INSURANCE",
+    "name": "Endowment Assurance (Santosh)",
+    "short_code": "PLI-EA",
+    "governing_body": "Directorate of Postal Life Insurance / Department of Posts",
+    "statutory_act": "Post Office Life Insurance Rules, 2011",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PLI_SUMANGAL",
+    "category_id": "CAT_POSTAL_LIFE_INSURANCE",
+    "name": "Anticipated Endowment Assurance (Sumangal)",
+    "short_code": "PLI-AEA",
+    "governing_body": "Directorate of Postal Life Insurance / Department of Posts",
+    "statutory_act": "Post Office Life Insurance Rules, 2011",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PLI_YUGAL_SURAKSHA",
+    "category_id": "CAT_POSTAL_LIFE_INSURANCE",
+    "name": "Joint Life Assurance (Yugal Suraksha)",
+    "short_code": "PLI-JLA",
+    "governing_body": "Directorate of Postal Life Insurance / Department of Posts",
+    "statutory_act": "Post Office Life Insurance Rules, 2011",
+    "is_active": true
+  },
+  {
+    "scheme_id": "PLI_BAL_JEEVAN_BIMA",
+    "category_id": "CAT_POSTAL_LIFE_INSURANCE",
+    "name": "Children Policy (Bal Jeevan Bima)",
+    "short_code": "PLI-BJB",
+    "governing_body": "Directorate of Postal Life Insurance / Department of Posts",
+    "statutory_act": "Post Office Life Insurance Rules, 2011",
+    "is_active": true
+  },
+  {
+    "scheme_id": "RPLI_GRAM_SURAKSHA",
+    "category_id": "CAT_RURAL_POSTAL_LIFE_INSURANCE",
+    "name": "Rural Whole Life Assurance (Gram Suraksha)",
+    "short_code": "RPLI-WLA",
+    "governing_body": "Directorate of Postal Life Insurance / Department of Posts",
+    "statutory_act": "Rural Post Office Life Insurance Rules, 2011",
+    "is_active": true
+  },
+  {
+    "scheme_id": "RPLI_GRAM_SUVIDHA",
+    "category_id": "CAT_RURAL_POSTAL_LIFE_INSURANCE",
+    "name": "Rural Convertible Whole Life Assurance (Gram Suvidha)",
+    "short_code": "RPLI-CWLA",
+    "governing_body": "Directorate of Postal Life Insurance / Department of Posts",
+    "statutory_act": "Rural Post Office Life Insurance Rules, 2011",
+    "is_active": true
+  },
+  {
+    "scheme_id": "RPLI_GRAM_SANTOSH",
+    "category_id": "CAT_RURAL_POSTAL_LIFE_INSURANCE",
+    "name": "Rural Endowment Assurance (Gram Santosh)",
+    "short_code": "RPLI-EA",
+    "governing_body": "Directorate of Postal Life Insurance / Department of Posts",
+    "statutory_act": "Rural Post Office Life Insurance Rules, 2011",
+    "is_active": true
+  },
+  {
+    "scheme_id": "RPLI_GRAM_SUMANGAL",
+    "category_id": "CAT_RURAL_POSTAL_LIFE_INSURANCE",
+    "name": "Rural Anticipated Money-Back Assurance (Gram Sumangal)",
+    "short_code": "RPLI-AEA",
+    "governing_body": "Directorate of Postal Life Insurance / Department of Posts",
+    "statutory_act": "Rural Post Office Life Insurance Rules, 2011",
+    "is_active": true
+  },
+  {
+    "scheme_id": "RPLI_GRAM_PRIYA",
+    "category_id": "CAT_RURAL_POSTAL_LIFE_INSURANCE",
+    "name": "10-Year RPLI (Gram Priya)",
+    "short_code": "RPLI-GP",
+    "governing_body": "Directorate of Postal Life Insurance / Department of Posts",
+    "statutory_act": "Rural Post Office Life Insurance Rules, 2011",
+    "is_active": true
+  },
+  {
+    "scheme_id": "RPLI_BAL_JEEVAN_BIMA",
+    "category_id": "CAT_RURAL_POSTAL_LIFE_INSURANCE",
+    "name": "Children Policy - Rural (Bal Jeevan Bima)",
+    "short_code": "RPLI-BJB",
+    "governing_body": "Directorate of Postal Life Insurance / Department of Posts",
+    "statutory_act": "Rural Post Office Life Insurance Rules, 2011",
+    "is_active": true
+  },
+  {
+    "scheme_id": "SOC_SEC_PMJJBY",
+    "category_id": "CAT_SOCIAL_SECURITY",
+    "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "short_code": "PMJJBY",
+    "governing_body": "Department of Financial Services (DFS) / Ministry of Finance / MoC",
+    "statutory_act": "PMJJBY Scheme Rules & DFS Guidelines",
+    "is_active": true
+  },
+  {
+    "scheme_id": "SOC_SEC_PMSBY",
+    "category_id": "CAT_SOCIAL_SECURITY",
+    "name": "Pradhan Mantri Suraksha Bima Yojana",
+    "short_code": "PMSBY",
+    "governing_body": "Department of Financial Services (DFS) / Ministry of Finance / MoC",
+    "statutory_act": "PMSBY Scheme Rules & DFS Guidelines",
+    "is_active": true
+  },
+  {
+    "scheme_id": "SOC_SEC_APY",
+    "category_id": "CAT_SOCIAL_SECURITY",
+    "name": "Atal Pension Yojana",
+    "short_code": "APY",
+    "governing_body": "PFRDA / Ministry of Finance / Department of Posts",
+    "statutory_act": "Atal Pension Yojana Scheme Guidelines",
+    "is_active": true
+  }
+]

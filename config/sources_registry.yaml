@@ -1,0 +1,75 @@
+# Dak Nivesh: Authoritative Sources Directory & Hierarchy Configuration
+# File: config/sources_registry.yaml
+
+sources:
+  - source_id: "SRC_GAZETTE_OF_INDIA"
+    name: "The Gazette of India (Department of Publication)"
+    source_tier: "TIER_1_STATUTORY"
+    authority_type: "Central Government / Ministry of Law & Justice"
+    base_url: "https://egazette.gov.in"
+    trust_weight: 1.00
+    is_active: true
+    description: "Definitive statutory record for Acts, Rules, GSR notifications, and amendments."
+
+  - source_id: "SRC_MOF_DEA"
+    name: "Ministry of Finance, Department of Economic Affairs"
+    source_tier: "TIER_1_STATUTORY"
+    authority_type: "Ministry of Finance"
+    base_url: "https://dea.gov.in"
+    trust_weight: 1.00
+    is_active: true
+    description: "Issuing authority for quarterly interest rate revisions and National Savings Scheme circulars."
+
+  - source_id: "SRC_DOP_OFFICIAL"
+    name: "Department of Posts Official Portal"
+    source_tier: "TIER_2_OFFICIAL_PORTAL"
+    authority_type: "Ministry of Communications, Government of India"
+    base_url: "https://www.indiapost.gov.in"
+    trust_weight: 0.85
+    is_active: true
+    description: "Operating rules, POSB guidelines, service charges, forms, and public announcements."
+
+  - source_id: "SRC_NSI_INDIA"
+    name: "National Savings Institute"
+    source_tier: "TIER_2_OFFICIAL_PORTAL"
+    authority_type: "Ministry of Finance attached office"
+    base_url: "https://www.nsiindia.gov.in"
+    trust_weight: 0.85
+    is_active: true
+    description: "Official repository of Small Savings statistics, operating rules, and compendiums."
+
+  - source_id: "SRC_PLI_DIRECTORATE"
+    name: "Directorate of Postal Life Insurance"
+    source_tier: "TIER_2_OFFICIAL_PORTAL"
+    authority_type: "Department of Posts"
+    base_url: "https://postallifeinsurance.gov.in"
+    trust_weight: 0.85
+    is_active: true
+    description: "Statutory authority for PLI and RPLI policies, bonus rates, and premium tables."
+
+  - source_id: "SRC_PIB_GOI"
+    name: "Press Information Bureau (PIB) releases"
+    source_tier: "TIER_3_GOV_AUXILIARY"
+    authority_type: "Ministry of Information and Broadcasting"
+    base_url: "https://pib.gov.in"
+    trust_weight: 0.70
+    is_active: true
+    description: "Official press releases on Cabinet decisions, Union Budget announcements, and rate notifications."
+
+  - source_id: "SRC_PFRDA_CRA"
+    name: "Pension Fund Regulatory and Development Authority / NSDL CRA"
+    source_tier: "TIER_4_AGENCY"
+    authority_type: "Statutory Pension Regulator"
+    base_url: "https://www.pfrda.org.in"
+    trust_weight: 0.50
+    is_active: true
+    description: "Guidelines and administrative circulars for Atal Pension Yojana (APY)."
+
+  - source_id: "SRC_THIRD_PARTY_MONITORING"
+    name: "Monitored Financial Aggregators & FinTech Web Portals"
+    source_tier: "TIER_5_THIRD_PARTY"
+    authority_type: "Commercial / News Aggregators"
+    base_url: "https://cleartax.in, https://bankbazaar.com"
+    trust_weight: 0.20
+    is_active: true
+    description: "Candidate discovery only. Never directly writes or updates VERIFIED status."
