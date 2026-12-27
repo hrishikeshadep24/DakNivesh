@@ -1,0 +1,262 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+% Clean IEEE float separation
+\setlength{\textfloatsep}{4pt plus 1pt minus 1pt}
+\setlength{\floatsep}{4pt plus 1pt minus 1pt}
+\setlength{\intextsep}{4pt plus 1pt minus 1pt}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{hyperref}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\begin{document}
+
+\title{DakNivesh: An Explainable and Eligibility-Aware Decision Support System for Personalized India Post Financial Scheme Recommendations}
+
+\author{
+\IEEEauthorblockN{Nilam Sahebrao Honmane}
+\IEEEauthorblockA{\textit{Department of Computer Engineering} \\
+\textit{Vishwakarma Institute of Technology}\\
+Pune, Maharashtra, India \\
+nilam.honmane@vit.edu}
+\and
+\IEEEauthorblockN{Abhay Raju Gunjal}
+\IEEEauthorblockA{\textit{Department of Computer Engineering} \\
+\textit{Vishwakarma Institute of Technology}\\
+Pune, Maharashtra, India \\
+raju.abhay24@vit.edu}
+\and
+\IEEEauthorblockN{Abhishek Eknath Jadhav}
+\IEEEauthorblockA{\textit{Department of Computer Engineering} \\
+\textit{Vishwakarma Institute of Technology}\\
+Pune, Maharashtra, India \\
+abhishek.jadhav24@vit.edu}
+\and
+\IEEEauthorblockN{Hrishikesh Sanjay Adep}
+\IEEEauthorblockA{\textit{Department of Computer Engineering} \\
+\textit{Vishwakarma Institute of Technology}\\
+Pune, Maharashtra, India \\
+hrishikesh.adep241@vit.edu}
+\and
+\IEEEauthorblockN{Prem Amit Ashtekar}
+\IEEEauthorblockA{\textit{Department of Computer Engineering} \\
+\textit{Vishwakarma Institute of Technology}\\
+Pune, Maharashtra, India \\
+prem.ashtekar24@vit.edu}
+}
+
+\maketitle
+
+\begin{abstract}
+Selecting an appropriate Indian postal savings, insurance, or social-security scheme presents a difficult challenge for citizens. Sound product choice requires navigating disparate statutory eligibility rules, mandatory lock-in periods, deposit ceilings, and personal cashflow constraints rather than simply comparing advertised yields. Existing informational portals provide static catalogs and standalone calculators, but they fail to integrate non-compensatory statutory qualifications with multi-attribute personal financial preferences. To address this gap, this paper presents DakNivesh, an independent decision-support system for India Post financial schemes. DakNivesh decouples decision concerns across a multi-stage pipeline: deterministic rule filtering verifies demographic eligibility and statutory deposit headroom, while personalized Direct-Weight TOPSIS ranks compliant schemes across conflicting return, liquidity, tax relief, duration, and payout dimensions, paired with grounded, template-based explanations. We evaluate five Multi-Criteria Decision-Making paradigms---WSM, TOPSIS, AHP--TOPSIS, PROMETHEE~II, and ELECTRE~III---across 177 synthetic citizen scenarios benchmarked against an independent programmatic reference heuristic. Experimental results demonstrate that the deployed Direct-Weight TOPSIS engine achieves a balanced composite score of 76.14 out of 100, zero observed rank reversals under alternative removal, and an execution latency of 3.71~ms, reconciling multi-attribute trade-offs without compromising algorithmic stability. DakNivesh demonstrates how statutory compliance, financial feasibility, and transparent compromise ranking can be unified into a deterministic decision-support workflow for public financial instruments.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Decision support systems, financial recommendation, multi-criteria decision-making, TOPSIS, explainable recommendations, eligibility-aware systems, India Post financial schemes.
+\end{IEEEkeywords}
+
+\section{INTRODUCTION}
+\label{sec:introduction}
+
+The Department of Posts in India administers a sovereign portfolio of small-savings deposits, postal life insurance contracts, and central social-security schemes central to household financial inclusion \cite{boyat2026study}. Small-savings deposits guarantee principal safety, statutory tax relief, and assured yields under Ministry of Finance rules, postal life insurance provides actuarial life cover with declared bonuses, and social-security schemes offer guaranteed micro-pensions and subsidized insurance \cite{singh2018investor}. However, selecting suitable products is challenging: citizens must navigate disparate statutory eligibility rules, contribution thresholds, mandatory lock-ins, and liquidity terms \cite{raghunath2026determinants}.
+
+Citizens face a multi-layered decision challenge. Demographic attributes (age boundaries, residency, family structure) act as strict non-compensatory eligibility gates. Financial feasibility requires verifying capital commitments against statutory deposit ceilings (e.g., Senior Citizens or Monthly Income schemes) and regular monthly surplus. Furthermore, citizens balance conflicting priorities across yield, liquidity, investment duration, and tax treatment. Selecting products by nominal interest rates alone leads to severe misalignments, such as locking emergency reserves into illiquid vehicles \cite{zopounidis2016multi}. While informational portals offer scheme catalogs and standalone calculators, they lack a personalized framework reconciling statutory constraints with multi-attribute trade-offs \cite{wu2025systematic}.
+
+To address this challenge, this paper presents DakNivesh, an independent decision-support system decoupling statutory compliance from personalized multi-criteria ranking for India Post schemes. The pipeline integrates deterministic statutory filtering, financial feasibility and headroom verification, personalized Direct-Weight TOPSIS ranking, and grounded explanation generation detailing screening disclosures, criteria drivers, and cashflow projections. DakNivesh operates strictly as an informational aid, not an official government platform or financial advisory service.
+
+The main contributions of this work are:
+(1)~\emph{Integrated Statutory Pipeline:} A decoupled architecture unifying hard statutory eligibility gating, legal headroom verification, and multi-criteria ranking across 27 Indian postal schemes;
+(2)~\emph{Direct-Weight Compromise Ranking:} An operational implementation of Direct-Weight TOPSIS geometrically penalizing acute single-criterion deficits with sub-$4$~ms execution and zero observed removal rank reversals across 177 benchmark scenarios;
+(3)~\emph{Grounded Decision Explanations:} An explainability module translating distance metrics and statutory screening into transparent natural-language disclosures without generative hallucinations; and
+(4)~\emph{Empirical Multi-Paradigm Benchmark:} A comparative evaluation of five MCDM paradigms across 177 synthetic citizen scenarios against an independent programmatic reference heuristic.
+
+Section~II reviews related work. Section~III details DakNivesh. Section~IV describes the experimental setup. Section~V presents empirical results. Section~VI concludes with research limitations and future work.
+
+\section{RELATED WORK}
+\label{sec:related_work}
+
+\subsection{Financial Decision-Support and Recommendation Systems}
+Financial recommenders have evolved from collaborative filtering to goal-based robo-advisory and portfolio optimization models \cite{wu2025systematic}. Goal-based frameworks formalize life-cycle planning by matching investment horizons with target liabilities \cite{faloon2017individualization}, while case-based reasoning balances profile similarity with portfolio diversification \cite{musto2014financial}. In emerging economies, sovereign small-savings and social-security instruments administered through postal networks represent the primary vehicle for household financial security \cite{boyat2026study}. Empirical studies on India Post savings indicate that retail citizens prioritize sovereign safety, assured returns, and tax relief \cite{singh2018investor}, yet encounter substantial utilization barriers due to complex administrative rules, fragmented catalogs, and asymmetric information \cite{raghunath2026determinants}. While initial government-scheme recommenders have been proposed \cite{rajpoot2025government}, they rely on broad text matching without enforcing hard statutory constraints or legal deposit headroom.
+
+\subsection{Eligibility-Aware and Rule-Based Recommendation Systems}
+Regulated financial instruments require strict statutory compliance where demographic criteria act as non-compensatory preconditions. In constraint-based recommender systems, user preferences cannot override or compensate for hard eligibility violations \cite{felfernig2008constraint}. Knowledge-based sales advisory frameworks, such as VITA \cite{felfernig2007vita}, operationalize this separation by guiding users through rule-compliant dialogues and automated conflict diagnosis. While hybrid frameworks combine business rule management with scoring models \cite{bellundagi2023integrating, koon2025weighted}, they rarely incorporate multi-attribute compromise ranking or maintain dynamic synchronization with gazetted policy revisions.
+
+\subsection{Multi-Criteria Decision-Making in Financial Selection}
+Evaluating eligible financial schemes entails conflicting decision dimensions, including yield, liquidity, tax treatment, and maturity duration \cite{zopounidis2016multi}. Multi-Criteria Decision-Making (MCDM) methods provide structured compromise mechanisms: the Analytic Hierarchy Process (AHP) derives structured priority weights from pairwise matrices, while the Technique for Order Preference by Similarity to Ideal Solution (TOPSIS) ranks alternatives by relative Euclidean proximity to ideal benchmarks \cite{vasquez2021ahp, alsanousi2024hybrid}. Nevertheless, MCDM algorithms remain vulnerable to rank reversal, where removing or adding alternatives alters the relative ordering of unaffected options \cite{aires2018rank}. In TOPSIS, vector normalization denominator shifts and ideal-point recalculations can induce rank instability \cite{garciacascales2012rank}, underscoring the necessity of empirical stability testing before deployment.
+
+\subsection{Explainable and Transparent Recommendation Systems}
+In consumer finance, opaque recommendation models undermine user trust and violate regulatory transparency mandates \cite{cerneviciene2024explainable, yeo2025comprehensive}. Although recent financial recommenders incorporate explainable AI (XAI) models \cite{ojo2026interpretable}, explanations typically rely on post-hoc feature attributions that fail to convey hard statutory eligibility rationale or multi-attribute compromise trade-offs. Empirical research demonstrates that retail users require actionable explanations covering statutory screening disclosures, criteria drivers, and lifecycle cashflow projections \cite{naveed2022explainable}.
+
+\subsection{Research Gap and Motivation}
+A critical integration gap exists at the intersection of statutory eligibility, personalized MCDM ranking, and explainable decision support. Existing systems either focus on commercial investment portfolios while ignoring non-compensatory statutory constraints, or enforce heuristic rules without personalized compromise ranking and stability benchmarking. Furthermore, no existing platform provides a dedicated, deterministic decision pipeline for the 27 sovereign schemes of India Post. DakNivesh addresses this gap by decoupling statutory compliance from multi-criteria suitability ranking and grounded explanation generation.
+
+\section{DAKNIVESH}
+\label{sec:daknivesh}
+
+\subsection{System Overview and Architectural Principles}
+DakNivesh is an independent decision-support system evaluating Indian postal savings and social-security instruments. The architecture decouples statutory compliance from preference modeling and capital allocation across three operational tiers: presentation, service orchestration, and deterministic core computation (Fig.~\ref{fig:architecture}).
+
+Four core principles govern the architecture:
+(1)~\emph{Separation of Concerns:} Citizen preferences cannot relax or compensate for statutory disqualifications \cite{felfernig2008constraint};
+(2)~\emph{Non-Punitive Incompleteness:} Missing optional demographics assign candidate schemes to \texttt{UNKNOWN}, triggering clarifying queries (\texttt{NEED\_MORE\_INFO}) rather than premature exclusion \cite{felfernig2007vita};
+(3)~\emph{Deterministic Computation:} Eligibility rules, headroom, and rankings use closed-form logic and matrix algebra, precluding generative hallucinations; and
+(4)~\emph{Sanitized Interpretability:} Raw Euclidean metrics are mapped to intuitive criteria contributions before citizen presentation.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth, height=1.70in, keepaspectratio]{fig1_architecture.png}
+\caption{System Architecture of DakNivesh, illustrating the decoupled pipeline from citizen profile intake through deterministic statutory gating, multi-criteria suitability ranking, portfolio allocation, and grounded explanation generation.}
+\label{fig:architecture}
+\end{figure}
+
+\subsection{Scheme Knowledge Base and Data Representation}
+The platform models 27 canonical statutory schemes established by the Government of India across four categories:
+(i)~\emph{POSB Small Savings} (12 schemes: Savings Account, 1--, 2--, 3--, and 5-Year Time Deposits, 5-Year Recurring Deposit, Monthly Income Scheme, Senior Citizens Savings Scheme, Public Provident Fund, Sukanya Samriddhi Account, National Savings Certificate, and Kisan Vikas Patra);
+(ii)~\emph{Postal Life Insurance (PLI)} (6 schemes: Suraksha, Suvidha, Santosh, Sumangal, Yugal Suraksha, Bal Suraksha);
+(iii)~\emph{Rural Postal Life Insurance (RPLI)} (6 schemes: Gram Suraksha, Gram Suvidha, Gram Santosh, Gram Sumangal, Gram Priya, Bal Jeevan Bima); and
+(iv)~\emph{Central Social Security} (3 schemes: Atal Pension Yojana, PMJJBY, PMSBY).
+
+Each scheme is codified across eight decision dimensions: annual effective yield, liquidity access, tax relief, payout mode, maturity duration, contribution flexibility, sovereign safety, and lifecycle goal alignment. A temporal policy engine binds these parameters to Ministry of Finance gazette notifications, incorporating a historical policy snapshot effective for Q4 FY 2023--24 and Q1 FY 2024--25 (e.g., SSA at 8.2\%, SCSS at 8.2\%, NSC at 7.7\%, and PPF at 7.1\%). In the static registry, all 27 instruments receive identical sovereign backing ratings ($100.0$), producing zero variance. Safety is therefore excluded from active ranking criteria to avoid distorting Euclidean norms without providing discriminatory power---a modeling constraint of the registry rather than a claim of identical statutory guarantees across deposit, insurance, and pension schemes. The remaining seven active criteria are normalized for personalized ranking.
+
+\subsection{Deterministic Statutory Eligibility Filtering}
+Stage~1 filters candidate schemes against statutory rules extracted from Ministry of Finance Gazette notifications (e.g., G.S.R. 914(E)--922(E) and G.S.R. 240(E)). The engine evaluates citizen profile $C$ against non-compensatory demographic predicates: residency (disqualifying NRIs from POSB accounts), age limits (SCSS requires age $\ge 60$, or 55 for civilian retirees and 50 for defense retirees; APY 18--40; PMJJBY 18--50; PMSBY 18--70), beneficiary criteria (SSA restricted to a girl child $\le 10$ years, maximum two girl children per family), and institutional affiliation (PLI requiring public-sector employment or accredited professional status; RPLI requiring rural domicile). Formally, eligibility $E_k(C)$ follows a three-valued logic:
+\begin{equation}
+E_k(C) = 
+\begin{cases} 
+\text{ELIGIBLE}, & \text{if } \bigwedge_{j} p_{kj}(C) = \text{True} \\
+\text{INELIGIBLE}, & \text{if } \bigvee_{j} \neg p_{kj}(C) = \text{True} \\
+\text{UNKNOWN}, & \text{otherwise}
+\end{cases}
+\label{eq:eligibility}
+\end{equation}
+Missing mandatory demographic inputs halt execution in an \texttt{ASK} state, whereas disqualified schemes are logged with explicit statutory reasons. Surviving schemes must further satisfy the lock-in constraint ($L_k \le H_C$), removing instruments whose statutory lock-in $L_k$ exceeds target horizon $H_C$.
+
+\subsection{Financial Feasibility Assessment}
+Stage~2 verifies that citizen capital supports surviving schemes across contribution modes:
+(1)~\emph{Lump-Sum Thresholds and Headroom:} Lump sums must satisfy minimum deposit thresholds (e.g., Rs.~1,000 for POTD, NSC, SCSS). For capped instruments, prior balances $B_{\text{existing}}$ are deducted to determine remaining statutory headroom:
+\begin{equation}
+H_k = \max\left(0, \, \text{Cap}_k - B_{\text{existing}, k}\right)
+\label{eq:headroom}
+\end{equation}
+where $\text{Cap}_{\text{SCSS}} = \text{Rs.~}30{,}00{,}000$, $\text{Cap}_{\text{MIS}} \in \{\text{Rs.~}9{,}00{,}000, \, 15{,}00{,}000\}$ (single/joint under G.S.R. 238(E)), and provident accounts (PPF/SSA) enforce an annual ceiling of Rs.~1,50,000 per financial year.
+(2)~\emph{Recurring Commitments:} Recurring instruments (such as 5-Year RD, requiring $\ge\text{Rs.~}100$/month) are assessed strictly against monthly savings surplus, preventing invalid diversion of lump-sum capital into periodic obligations \cite{faloon2017individualization}.
+
+\subsection{Personalized Multi-Criteria Recommendation Engine}
+Surviving eligible schemes are ranked using Direct-Weight TOPSIS \cite{vasquez2021ahp} as the production engine; alternative formulations (WSM, AHP--TOPSIS, PROMETHEE II, ELECTRE III) serve as offline benchmark comparators. Citizen weights $p_j$ across the seven active criteria are normalized: $w_j = p_j / \sum_{k \in \mathcal{C}_{\text{active}}} p_k$. For $m$ surviving schemes and $n$ active criteria, the algorithm evaluates:
+(1)~\emph{Vector Normalization and Weighting:}
+\begin{equation}
+r_{ij} = \frac{x_{ij}}{\sqrt{\sum_{k=1}^m x_{kj}^2}}, \quad v_{ij} = w_j \cdot r_{ij}
+\label{eq:norm_and_weight}
+\end{equation}
+(2)~\emph{Ideal Solutions and Relative Closeness:} Positive ($A^+$) and negative ($A^-$) ideal solutions are defined across benefit criteria $J$ and cost criteria $J'$:
+\begin{equation}
+v_j^+ = \begin{cases} \max_i v_{ij}, \! & j \in J \\ \min_i v_{ij}, \! & j \in J' \end{cases}, \quad
+v_j^- = \begin{cases} \min_i v_{ij}, \! & j \in J \\ \max_i v_{ij}, \! & j \in J' \end{cases}
+\label{eq:ideals}
+\end{equation}
+Separation distances $D_i^\pm$ and relative closeness $C_i^*$ are computed:
+\begin{equation}
+D_i^\pm = \sqrt{\sum_{j=1}^n (v_{ij} - v_j^\pm)^2}, \quad C_i^* = \frac{D_i^-}{D_i^+ + D_i^-} \in [0.0, 1.0]
+\label{eq:closeness}
+\end{equation}
+Because Euclidean distance calculates the square of attribute shortfalls $(v_{ij} - v_j^+)^2$, acute deficits on a citizen's priority criterion inflate $D_i^+$ more severely than diffuse deficits of equal magnitude \cite{zopounidis2016multi}. This geometric property penalizes alternatives that perform poorly on focal priorities without imposing rigid non-compensatory vetoes.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth, height=1.30in, keepaspectratio]{fig2_composite_interface.jpeg}
+\caption{Explainable recommendation interface generated by DakNivesh: Panel~A displays statutory screening disclosures; Panel~B illustrates the ranked recommendation card with suitability drivers; Panel~C outlines lifecycle maturity projections and cashflow milestones.}
+\label{fig:interface}
+\end{figure}
+
+\subsection{Explainable Recommendation Generation}
+DakNivesh surfaces decision traces across three interface views (Fig.~\ref{fig:interface}): (i)~\emph{Statutory Screening Disclosures}, presenting eligible counts alongside explicit statutory failure reasons; (ii)~\emph{Attribute Driver Breakdown}, decomposing closeness $C_i^*$ into positive criteria drivers and trade-off advisories (e.g., lock-in penalties on high-yield instruments) \cite{cerneviciene2024explainable}; and (iii)~\emph{Lifecycle Projections}, charting chronological cashflows distinguishing periodic payouts from maturity principal. Explanations use deterministic templates verified by an internal Grounding Verification Gate, which validates text against active registry policies to intercept unmodeled instruments, altered interest rates, or contradictory figures.
+
+\subsection{Combinatorial Capital Allocation}
+Following single-scheme ranking, an optional downstream portfolio allocation module optimizes capital deployment across candidate combinations: $\max V(P) = \sum_{k \in P} \alpha_k C_k^* + \beta_{\text{liq}} \mathbb{I}_{\text{liq}}(P) - \lambda_{\text{frag}} |P|$ subject to total budget ($\sum x_k \le B_{\text{total}}$) and statutory headroom ($x_k \le H_k$). Surplus capital exceeding statutory ceilings is preserved as liquid reserves rather than forced into sub-optimal allocations \cite{faloon2017individualization}. This downstream module operates independently of single-scheme ranking and was excluded from the comparative MCDM benchmark.
+
+\section{EXPERIMENTAL SETUP}
+\label{sec:experimental_setup}
+
+\subsection{Experimental Objectives and Dataset}
+The evaluation assesses DakNivesh's decision pipeline against alternative weighting and ranking paradigms across recommendation quality, Top-1 agreement with statutory priorities, ranking robustness under alternative perturbation, and computational latency. Evaluations utilize 177 synthetic citizen profiles generated deterministically with fixed pseudo-random seed 42. Scenarios span 11 demographic cohorts (16--17 profiles each): Young Accumulator, Middle-Aged Balanced, Pre-Retiree, Senior Regular Income, Parent with Girl Child, Parent with General Child, Rural Citizen, Liquidity Emergency, Tax Saver (80C), Conflicting Priorities, and Boundary Edge Cases. Each profile specifies statutory attributes (age, residency, employment, family structure), investment horizons, capital constraints, and preference weights, designed to stress-test statutory boundaries.
+
+\subsection{Benchmark Configuration}
+We evaluate five multi-criteria ranking algorithms: (i)~\emph{Weighted Sum Model (WSM)}, providing linear additive utility; (ii)~\emph{Direct-Weight TOPSIS}, DakNivesh's deployed production engine; (iii)~\emph{AHP--TOPSIS}, combining Saaty's analytic hierarchy weights with TOPSIS compromise ranking; (iv)~\emph{PROMETHEE II}, generating complete outranking net flows; and (v)~\emph{ELECTRE III}, utilizing concordance and discordance thresholds with distillation. Algorithms are evaluated across three weight derivation regimes: direct citizen weights, AHP pairwise matrices, and equal weighting (yielding 15 total pipeline configurations). Direct-Weight TOPSIS is the active production method; remaining algorithms serve as comparative research benchmarks. AHP functions strictly as a weighting method, not an independent ranking solver.
+
+\subsection{Evaluation Metrics and Statistical Analysis}
+Performance is measured against an independent reference evaluator---a deterministic, rule-based programmatic heuristic codifying statutory rules across three financial archetypes (actuary, planner, advocate), rather than human-expert consensus. Metrics include: (i)~a 100-point composite score weighting recommendation quality (30\%), robustness (20\%), explainability (15\%), personalization parity (15\%), efficiency (10\%), and reliability (10\%); (ii)~Top-1 agreement with reference choices; (iii)~rank reversal rate under alternative removal; and (iv)~mean execution latency (ms). Statistical analysis employs 10,000-replicate non-parametric bootstrap resampling for 95\% confidence intervals. Pairwise comparisons against the Direct-Weight TOPSIS baseline use two-tailed paired $t$-tests ($df=176$), Wilcoxon signed-rank tests, Cohen's $d_z$ effect sizes, and Holm--Bonferroni multiplicity corrections ($\alpha = 0.05$).
+
+\section{RESULTS AND DISCUSSION}
+\label{sec:results_and_discussion}
+
+\subsection{Overall Comparative Performance}
+Table~\ref{tab:mcdm_performance} summarizes performance across the 177 benchmark scenarios for six representative pipelines from the 15 evaluated configurations.
+
+\begin{table}[t]
+\centering
+\caption{Selected MCDM Performance Comparison Across 177 Scenarios}
+\label{tab:mcdm_performance}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\hline
+\textbf{Pipeline Configuration} & \textbf{Composite [95\% CI]} & \textbf{Top-1} & \textbf{Rev.} & \textbf{Lat. (ms)} & \textbf{Rank} \\
+\hline
+AHP--WSM (Overall Leader) & 78.52 [77.46, 79.55] & 58.19\% & 0.00\% & 1.64 & 1 \\
+Direct--WSM (Direct Leader) & 77.60 [76.44, 78.76] & 58.19\% & 0.00\% & 1.97 & 2 \\
+Direct--TOPSIS (Production) & 76.14 [74.78, 77.47] & 49.15\% & 0.00\% & 3.71 & 4 \\
+Direct--AHP--TOPSIS & 75.48 [73.90, 77.04] & 49.15\% & 37.29\% & 3.82 & 6 \\
+Direct--PROMETHEE II & 74.21 [73.00, 75.37] & 76.84\% & 9.04\% & 23.09 & 10 \\
+Direct--ELECTRE III & 59.81 [58.23, 61.38] & 52.54\% & 5.08\% & 71.71 & 15 \\
+\hline
+\end{tabular}%
+}
+\end{table}
+
+Across all 15 pipelines, AHP-weighted WSM achieved the highest composite score ($78.52$, 95\% CI: $[77.46, 79.55]$), followed by Direct-Weight WSM ($77.60$, $[76.44, 78.76]$). DakNivesh's deployed engine, Direct-Weight TOPSIS, scored $76.14$ ($[74.78, 77.47]$), ranking fourth overall and second among direct-weight methods. Direct AHP--TOPSIS achieved $75.48$, Direct PROMETHEE~II reached $74.21$, and Direct ELECTRE~III scored $59.81$. The composite score evaluates balance across quality, robustness, interpretability, and efficiency. Because explainability and personalization are evaluated via programmatic heuristics (feature availability and cross-cohort entropy/parity) rather than user studies, this index measures benchmark balance rather than human-validated satisfaction.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth, height=1.25in, keepaspectratio]{fig3_mcdm_benchmark_dashboard.png}
+\caption{Multi-criteria decision benchmark dashboard across 177 synthetic citizen scenarios: (a) Composite score with 95\% bootstrap confidence intervals; (b) Top-1 agreement rate; (c) Ranking instability under alternative removal; and (d) Scenario execution latency in milliseconds.}
+\label{fig:mcdm_dashboard}
+\end{figure}
+
+\subsection{Recommendation Agreement and Ranking Behaviour}
+Top-1 agreement reveals distinct alignment relative to the deterministic reference evaluator. Direct PROMETHEE~II achieved the highest agreement at $76.84\%$ (matching in 136 of 177 scenarios), reflecting strong concordance with heuristic preference margins. In comparison, Direct WSM reached $58.19\%$, Direct ELECTRE~III $52.54\%$, and Direct-Weight TOPSIS $49.15\%$. Because the reference protocol is a heuristic proxy rather than human consensus, agreement measures alignment with modeled policy rules rather than empirical financial optimality.
+
+Ranking stability under non-dominant alternative removal diverged noticeably. Direct-Weight TOPSIS and Direct WSM exhibited zero observed rank reversals ($0.00\%$) across all 177 scenarios. In contrast, Direct AHP--TOPSIS experienced reversals in 66 scenarios ($37.29\%$), and Direct PROMETHEE~II in 16 scenarios ($9.04\%$). Forensic analysis of the 66 AHP--TOPSIS reversal events confirmed that Top-1 recommendations never inverted; all events were intermediate pair flips between alternatives separated by minuscule margins ($\le 1.0 \times 10^{-4}$ on a 100-point scale, including exact ties), concentrated between adjacent time deposits (2-Year vs. 3-Year TD in 26 scenarios) and life insurance options (PLI Suvidha vs. RPLI Gram Santosh in 16 scenarios). In TOPSIS, alternative removal alters the vector normalization denominator $\sqrt{\sum x_{kj}^2}$. While Direct TOPSIS exhibited no reversals under the tested scenarios, AHP-derived weights clustered intermediate schemes tightly enough that minor denominator shifts inverted these tied micro-ranks.
+
+\subsection{Statistical Significance and Computational Efficiency}
+Paired statistical tests evaluated composite score differences against the production baseline (Direct-Weight TOPSIS) across all 177 scenarios ($df=176$), with Holm--Bonferroni multiplicity control ($\alpha = 0.05$). The $+1.4632$ mean composite difference favoring Direct WSM over Direct TOPSIS is statistically significant (95\% CI: $[+0.5673, +2.3592]$, paired $t=3.2232$, Holm $p=0.00755$; Wilcoxon $W=5918.0$, $z=-2.8689$, $p=0.00412$). However, the standardized effect size is small (Cohen's $d_z = 0.2423$), indicating that statistical significance reflects low sample variance across synthetic profiles rather than a large practical divergence. Direct PROMETHEE~II showed a small significant deficit relative to Direct TOPSIS ($\bar{D} = -1.9280$, 95\% CI: $[-3.0035, -0.8526]$, $t=-3.5380$, Holm $p=0.00361$, Cohen's $d_z = -0.2659$), attributable to lower latency and stability scores despite higher Top-1 agreement. Direct ELECTRE~III showed a large deficit ($\bar{D} = -16.3271$, $t=-19.6748$, Holm $p < 10^{-40}$, Cohen's $d_z = -1.4788$). Bootstrap 95\% confidence intervals contained sample means across all comparator pipelines with zero violations.
+
+Measured execution latencies illustrate computational trade-offs across paradigms. Direct WSM recorded the lowest execution time ($1.97$~ms per scenario), followed by Direct-Weight TOPSIS ($3.71$~ms) and AHP--TOPSIS ($3.82$~ms). Conversely, pairwise outranking required substantially higher computation: Direct PROMETHEE~II averaged $23.09$~ms ($\sim 6.2\times$ baseline) and Direct ELECTRE~III averaged $71.71$~ms ($\sim 19.3\times$ baseline), stemming from quadratic pairwise comparisons and distillation procedures.
+
+\subsection{Discussion and Practical Implications}
+These findings inform key design trade-offs in DakNivesh:
+
+\emph{1) Compensatory Dynamics in WSM and TOPSIS:} Both WSM and TOPSIS are compensatory models; neither guarantees protection against deficits on individual criteria such as lock-in or liquidity. Their mechanics differ geometrically: WSM applies linear additive utility ($\sum w_j r_{ij}$), trading off criteria at constant marginal rates. TOPSIS ranks alternatives by relative Euclidean proximity to ideal benchmarks ($C_i^* = D_i^- / (D_i^+ + D_i^-)$). Because Euclidean distances sum squared shortfalls $\sum (v_{ij} - v_j^+)^2$, acute deviations on priority criteria penalize spatial proximity more steeply than diffuse deviations of equal aggregate magnitude.
+
+\emph{2) Outranking Trade-offs:} PROMETHEE~II matched the heuristic reference evaluator's Top-1 picks most frequently ($76.84\%$), but incurred higher latency ($23.09$~ms), exhibited rank reversals ($9.04\%$), and yields net outranking flows that do not decompose into straightforward additive citizen explanations.
+
+\emph{3) Production Baseline Justification:} Retaining Direct-Weight TOPSIS in production remains a defensible engineering choice. It combines geometric compromise ranking, zero observed removal rank reversals in the benchmark dataset, sub-$4$~ms execution time, and straightforward translation of ideal-solution distances into transparent interface trade-off disclosures.
+
+\section{CONCLUSION AND FUTURE WORK}
+\label{sec:conclusion}
+
+This paper presented DakNivesh, an independent, deterministic decision-support system designed to assist citizens in navigating the fragmented statutory landscape of Indian postal savings and social-security instruments. The platform couples deterministic statutory eligibility filtering and legal headroom verification with personalized Direct-Weight TOPSIS ranking and grounded explanation generation. Across a benchmark of 177 synthetic citizen scenarios, experimental evaluation against an independent programmatic reference protocol demonstrated that while linear WSM achieved the highest direct composite score ($77.60$) and PROMETHEE~II reached the highest Top-1 agreement ($76.84\%$), Direct-Weight TOPSIS achieved balanced compromise performance ($76.14$) with zero observed removal rank reversals and sub-$4$~ms execution latency ($3.71$~ms). Direct-Weight TOPSIS was retained as the production engine because its relative Euclidean metric penalizes acute single-criterion shortfalls more steeply than linear models while decomposing transparently into citizen-facing trade-off rationales. DakNivesh functions strictly as an independent informational tool, not an official government service or formal financial advisory mechanism.
+
+Several research limitations contextualize these findings: evaluation relies on 177 synthetic citizen profiles rather than empirical consumer data; the benchmark ground truth is an engineered programmatic heuristic rather than human consensus; explainability and personalization were evaluated through programmatic proxies rather than formal human usability studies; and downstream portfolio allocation was excluded from the single-scheme benchmark. Future work will focus on: (i)~conducting prospective double-blind validation studies with postal officials, financial planners, and citizens; (ii)~executing empirical usability and cognitive load evaluations of the generated explanation interface; (iii)~developing automated verification pipelines to track quarterly Ministry of Finance gazette amendments; and (iv)~formally benchmarking multi-goal portfolio capital allocation under stochastic cashflow requirements.
+
+\section*{Acknowledgment}
+
+The authors used OpenAI ChatGPT solely to draft the initial visual layout of Fig.~\ref{fig:architecture}, which was revised, verified, and approved by the authors. All research contributions, technical content, methodology, experimental results, and conclusions are attributable solely to the authors.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}
