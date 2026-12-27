@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node & Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Android & Keystores (Strictly excluded)
+*.keystore
+*.jks
+daknivesh-release-key.jks
+*.p12
+keystore.properties
+local.properties
+.gradle/
+build/
+*.apk
+*.aab
+
+# Tools & Local Release Outputs
+cloudflared.exe
+dist-release/
+
+# Runtime-generated hashed source copies (16-char hex prefix written during ingestion/tests)
+data/raw_sources/*/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]_*.txt
+data/raw_sources/*/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]_*.html
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
