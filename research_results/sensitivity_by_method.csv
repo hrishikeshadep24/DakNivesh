@@ -1,0 +1,5 @@
+subset_name,algorithm_key,scenarios_evaluated,total_trials,top1_flip_count,top1_flip_rate,top1_stability,flip_rate_pm_5pct,flip_rate_pm_10pct,mean_top3_jaccard,mean_spearman_rho,mean_kendall_tau,mean_rank_displacement,max_rank_displacement
+FULL_BENCHMARK,WEIGHTED_SCORING,44,176,11,0.0625,0.9375,0.0455,0.0795,0.9744,0.9208,0.9733,0.089,5
+FULL_BENCHMARK,DIRECT_TOPSIS,44,176,11,0.0625,0.9375,0.0568,0.0682,0.9858,0.9226,0.9775,0.0816,5
+FULL_BENCHMARK,AHP_WEIGHTED,17,68,10,0.1471,0.8529,0.1471,0.1471,0.9265,0.844,0.9698,0.3235,5
+FULL_BENCHMARK,AHP_TOPSIS,17,68,10,0.1471,0.8529,0.1176,0.1765,0.9338,0.8436,0.9728,0.3248,5

@@ -1,0 +1,5 @@
+rank,strategy_key,strategy_name,composite_score_out_of_100,ci_95_lower,ci_95_upper,mean_top1_agreement,mean_top3_relevance,mean_ndcg_at_3,mean_pairwise_agreement,mean_perturbation_tau,profile_differentiation_entropy,cohort_parity,mean_execution_time_ms,operational_reliability_rate
+1,AHP_DERIVED_WEIGHTS,AHP-Derived Weights (LLSM),73.8,48.66,58.18,0.4915,0.3825,0.5303,0.8829,0.8687,0.9643,0.0,3.5559,1.0
+2,DIRECT_USER_WEIGHTS,Direct User-Derived Weights,73.5,48.58,58.16,0.4915,0.3825,0.5303,0.879,0.8551,0.9643,0.0,3.5182,1.0
+3,OBJECTIVE_ENTROPY_WEIGHTS,Objective Entropy Weights (Extension),68.32,21.92,26.98,0.0904,0.1814,0.1964,0.787,0.998,0.9196,0.0,3.5151,1.0
+4,EQUAL_WEIGHTS,Equal Weights (Uniform 1/n),67.89,21.52,29.45,0.1977,0.1102,0.1733,0.7652,0.9795,0.9206,0.0,3.5221,1.0

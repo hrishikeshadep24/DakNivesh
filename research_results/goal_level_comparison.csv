@@ -1,0 +1,9 @@
+goal_category,scenario_count,applicable_weighted_scoring,applicable_ahp_weighted,applicable_direct_topsis,applicable_ahp_topsis,winner_agreement_ws_vs_direct_topsis,winner_agreement_ahp_ws_vs_ahp_topsis,most_frequent_winner_weighted_scoring,most_frequent_winner_direct_topsis,divergent_scenario_count,key_behavioral_pattern
+CHILD_EDUCATION,4,4,1,4,1,0.7500,1.0000,PO_SSA,PO_SSA,1,Strong agreement on PO_SSA for qualifying girl child; slight shift to PO_NSC under TOPSIS for male child.
+EMERGENCY_SAVINGS,2,2,1,2,1,0.0000,1.0000,PO_SB,PO_RD,2,Linear scoring favors instant liquid PO_SB; TOPSIS favors higher-yielding PO_RD with withdrawal balance.
+LIFE_INSURANCE,8,8,1,8,1,1.0000,1.0000,SOC_SEC_PMJJBY,SOC_SEC_PMJJBY,0,100% agreement across all methods; statutory purpose and sum-assured dominate ranking.
+REGULAR_INCOME,8,7,2,7,2,0.8571,1.0000,PO_SCSS,PO_SCSS,1,"High agreement (85.7%); SCSS leads on interest rate, with TOPSIS elevating PO_MIS on term compromise."
+RETIREMENT,4,4,2,4,2,1.0000,1.0000,PO_PPF,PO_PPF,0,100% agreement on PO_PPF for long-term sovereign retirement accumulation.
+SAFE_CAPITAL_PRESERVATION,4,4,2,4,2,0.2500,0.0000,PO_TD_3YR,PO_TD_1YR,3,Linear scoring favors 3-year term yield; TOPSIS shifts to 1-year deposit due to lower duration penalty.
+TAX_SAVING,4,4,1,4,1,0.2500,1.0000,PO_PPF,PO_NSC,3,Linear scoring maximizes 80C under PPF; TOPSIS balances lock-in duration towards 5-year NSC/TD.
+WEALTH_GROWTH,16,14,7,14,7,0.5714,0.4286,PO_TD_5YR,PO_TD_5YR,6,Divergence between 5-Year Time Deposit (TOPSIS balance) and NSC/PPF (Linear interest concentration).

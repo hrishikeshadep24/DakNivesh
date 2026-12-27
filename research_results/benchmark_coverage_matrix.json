@@ -1,0 +1,1096 @@
+{
+  "metadata": {
+    "total_scenarios": 50,
+    "canonical_scenarios_count": 18,
+    "expansion_scenarios_count": 32,
+    "coverage_matrix_version": "Phase 11B Systematic Benchmark"
+  },
+  "summary_distributions": {
+    "experimental_classes": {
+      "CORRECTNESS": 21,
+      "RECOMMENDATION": 34,
+      "STRESS": 13
+    },
+    "life_stages": {
+      "YOUNG_ADULT": 3,
+      "EARLY_CAREER": 20,
+      "SENIOR_CITIZEN": 4,
+      "MIDDLE_AGED": 16,
+      "PRE_RETIREMENT": 6,
+      "SUPER_SENIOR": 1
+    },
+    "goals": {
+      "RETIREMENT": 4,
+      "CHILD_EDUCATION": 4,
+      "REGULAR_INCOME": 8,
+      "EMERGENCY_SAVINGS": 2,
+      "TAX_SAVING": 4,
+      "SAFE_CAPITAL_PRESERVATION": 4,
+      "WEALTH_GROWTH": 16,
+      "LIFE_INSURANCE": 8
+    },
+    "occupations": {
+      "UNSPECIFIED": 40,
+      "GOVERNMENT": 4,
+      "PRIVATE": 3,
+      "STUDENT": 1,
+      "FARMER": 1,
+      "SELF_EMPLOYED": 1
+    },
+    "rural_status": {
+      "RURAL": 3,
+      "URBAN": 4,
+      "UNKNOWN": 43
+    },
+    "residency": {
+      "RESIDENT": 46,
+      "NRI": 1,
+      "UNKNOWN": 3
+    },
+    "statutory_boundary_scenarios_count": 22,
+    "statutory_boundary_scenarios": [
+      "SCEN_02_GIRL_CHILD_EDUCATION",
+      "SCEN_11_RURAL_LIFE_INSURANCE",
+      "SCEN_13_FEMALE_MSSC_SAVER",
+      "SCEN_15_DEFENSE_VETERAN_INCOME",
+      "SCEN_18_GOV_EMPLOYEE_PROTECTION",
+      "SCEN_19_NRI_EXCLUSION_TEST",
+      "SCEN_20_PMSBY_AGE_70_BOUNDARY",
+      "SCEN_21_SSA_EXACT_AGE_10_BOUNDARY",
+      "SCEN_22_SSA_AGE_11_INELIGIBLE",
+      "SCEN_23_SSA_BOY_CHILD_INELIGIBLE",
+      "SCEN_24_SCSS_AGE_59_INELIGIBLE_NORMAL",
+      "SCEN_25_SCSS_AGE_55_VRS_ELIGIBLE",
+      "SCEN_26_SCSS_AGE_54_VRS_INELIGIBLE",
+      "SCEN_27_PLI_PRIVATE_SECTOR_INELIGIBLE",
+      "SCEN_28_RPLI_URBAN_INELIGIBLE",
+      "SCEN_29_BAL_JEEVAN_NO_CHILD_INELIGIBLE",
+      "SCEN_30_BAL_JEEVAN_QUALIFYING_CHILD",
+      "SCEN_31_BAL_JEEVAN_CHILD_OVERAGE",
+      "SCEN_32_APY_TAX_PAYER_EXCLUSION",
+      "SCEN_47_UNKNOWN_RESIDENCY_ASSUMPTION",
+      "SCEN_48_RURAL_PARENT_CHILD_INSURANCE",
+      "SCEN_50_EXTREME_CAPITAL_SCALE"
+    ]
+  },
+  "scenario_matrix": [
+    {
+      "scenario_id": "SCEN_01_YOUNG_ACCUMULATOR",
+      "name": "Young Professional Long-Term Wealth Accumulator",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "YOUNG_ADULT",
+      "age_years": 25,
+      "primary_goal": "RETIREMENT",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 150000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Long-term accumulation for young earner evaluating PPF/PLI trade-offs."
+    },
+    {
+      "scenario_id": "SCEN_02_GIRL_CHILD_EDUCATION",
+      "name": "Parent Saving for 4-Year-Old Girl Child",
+      "experimental_classes": [
+        "RECOMMENDATION",
+        "CORRECTNESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 35,
+      "primary_goal": "CHILD_EDUCATION",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "QUALIFYING_GIRL_CHILD (Age 4)",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 50000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "SSA_AGE_ELIGIBILITY",
+      "intended_purpose": "Targeted child education goal evaluating SSA dominance when qualifying girl child present."
+    },
+    {
+      "scenario_id": "SCEN_03_SENIOR_REGULAR_INCOME",
+      "name": "Senior Citizen Regular Quarterly Income",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "SENIOR_CITIZEN",
+      "age_years": 65,
+      "primary_goal": "REGULAR_INCOME",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "1.5L - 5L",
+      "approximate_amount": 500000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Senior citizen evaluating quarterly regular income instruments (SCSS vs POMIS)."
+    },
+    {
+      "scenario_id": "SCEN_04_EMERGENCY_LIQUIDITY",
+      "name": "Emergency Fund Saver with High Liquidity Need",
+      "experimental_classes": [
+        "RECOMMENDATION",
+        "STRESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 28,
+      "primary_goal": "EMERGENCY_SAVINGS",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "< 50K",
+      "approximate_amount": 30000.0,
+      "liquidity_requirement": "HIGH",
+      "preference_profile": "LIQUIDITY_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Liquid capital preservation trade-off between PO_SB and PO_RD under high liquidity priority."
+    },
+    {
+      "scenario_id": "SCEN_05_TAX_BRACKET_OPTIMIZER",
+      "name": "Tax Planning Investor Maximizing Section 80C",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 42,
+      "primary_goal": "TAX_SAVING",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 150000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "TAX_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "80C tax deduction optimization across PPF, NSC, and 5-Year Time Deposit."
+    },
+    {
+      "scenario_id": "SCEN_06_CAPITAL_PRESERVATION",
+      "name": "Conservative Investor Prioritizing Capital Safety",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "PRE_RETIREMENT",
+      "age_years": 52,
+      "primary_goal": "SAFE_CAPITAL_PRESERVATION",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "1.5L - 5L",
+      "approximate_amount": 200000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Pre-retirement capital preservation under low risk tolerance."
+    },
+    {
+      "scenario_id": "SCEN_07_HIGH_RETURN_GROWTH",
+      "name": "Growth Investor Seeking Maximum Available Yield",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 30,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 100000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Return-dominant wealth accumulation evaluating interest rate rankings."
+    },
+    {
+      "scenario_id": "SCEN_08_BALANCED_INVESTOR",
+      "name": "Balanced Medium-Term Investor",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 38,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 75000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Multi-criteria balanced compromise across return, safety, and liquidity."
+    },
+    {
+      "scenario_id": "SCEN_09_RECURRING_MICRO_SAVER",
+      "name": "Low-Income Periodic Micro-Saver",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "YOUNG_ADULT",
+      "age_years": 24,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "< 50K",
+      "approximate_amount": 24000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "FLEXIBILITY_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Low-ticket micro-saver testing small periodic deposit instruments (RD vs SB)."
+    },
+    {
+      "scenario_id": "SCEN_10_FIXED_TERM_PLANNER",
+      "name": "Fixed Horizon 3-Year Time Deposit Planner",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 45,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 100000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Fixed-duration 3-year term horizon evaluating Time Deposit and NSC maturities."
+    },
+    {
+      "scenario_id": "SCEN_11_RURAL_LIFE_INSURANCE",
+      "name": "Rural Citizen Seeking Life Cover & Savings",
+      "experimental_classes": [
+        "RECOMMENDATION",
+        "CORRECTNESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 34,
+      "primary_goal": "LIFE_INSURANCE",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "RURAL",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 50000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "RPLI_RURAL_JURISDICTION",
+      "intended_purpose": "Rural resident seeking life insurance cover evaluating RPLI scheme eligibility and ranking."
+    },
+    {
+      "scenario_id": "SCEN_12_UNSPECIFIED_PREFERENCES",
+      "name": "Citizen with Unspecified Explicit Preferences",
+      "experimental_classes": [
+        "RECOMMENDATION",
+        "STRESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 29,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 60000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "UNSPECIFIED (DEFAULT_EQUAL)",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Evaluates algorithm behavior when citizen provides no explicit preference priorities (uniform fallback)."
+    },
+    {
+      "scenario_id": "SCEN_13_FEMALE_MSSC_SAVER",
+      "name": "Female Citizen Exploring Mahila Samman Savings Certificate",
+      "experimental_classes": [
+        "RECOMMENDATION",
+        "CORRECTNESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 28,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 150000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "MSSC_GENDER_RESTRICTION",
+      "intended_purpose": "Female saver evaluating Mahila Samman Savings Certificate (MSSC) statutory eligibility and ranking."
+    },
+    {
+      "scenario_id": "SCEN_14_CONFLICTING_YIELD_LIQUIDITY",
+      "name": "Investor with Conflicting High-Yield and High-Liquidity Needs",
+      "experimental_classes": [
+        "STRESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 35,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 100000.0,
+      "liquidity_requirement": "HIGH",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Direct conflict between high return priority and high liquidity demand evaluating MCDM compromise."
+    },
+    {
+      "scenario_id": "SCEN_15_DEFENSE_VETERAN_INCOME",
+      "name": "Defense Retiree (Age 52) Utilizing SCSS Defense Exception",
+      "experimental_classes": [
+        "RECOMMENDATION",
+        "CORRECTNESS"
+      ],
+      "life_stage": "PRE_RETIREMENT",
+      "age_years": 52,
+      "primary_goal": "REGULAR_INCOME",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "5L - 15L",
+      "approximate_amount": 1000000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "SCSS_DEFENSE_RETIREE_EXCEPTION",
+      "intended_purpose": "Defense pensioner aged 50-60 utilizing defense service exception for SCSS eligibility."
+    },
+    {
+      "scenario_id": "SCEN_16_INDIFFERENT_UNIFORM_PREF",
+      "name": "Citizen with Uniform Weights Across All Criteria",
+      "experimental_classes": [
+        "RECOMMENDATION",
+        "STRESS"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 40,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 80000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "UNIFORM_BALANCED",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Strictly identical weights across all 6 criteria evaluating inherent scheme dominance."
+    },
+    {
+      "scenario_id": "SCEN_17_SOVEREIGN_SAFETY_ABSOLUTE",
+      "name": "Elderly Saver Seeking Complete Sovereign Capital Preservation",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "SENIOR_CITIZEN",
+      "age_years": 62,
+      "primary_goal": "SAFE_CAPITAL_PRESERVATION",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "1.5L - 5L",
+      "approximate_amount": 400000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Ultra-conservative senior citizen prioritizing absolute capital safety and stability."
+    },
+    {
+      "scenario_id": "SCEN_18_GOV_EMPLOYEE_PROTECTION",
+      "name": "Government Employee Long-Term Protection & Wealth",
+      "experimental_classes": [
+        "RECOMMENDATION",
+        "CORRECTNESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 32,
+      "primary_goal": "RETIREMENT",
+      "occupation": "GOVERNMENT",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 120000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "PLI_OCCUPATION_RESTRICTION",
+      "intended_purpose": "Government employee qualifying for Postal Life Insurance (PLI) vs general small savings."
+    },
+    {
+      "scenario_id": "SCEN_19_NRI_EXCLUSION_TEST",
+      "name": "Non-Resident Indian (NRI) Statutory Exclusion Test",
+      "experimental_classes": [
+        "CORRECTNESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 35,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "NRI",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 100000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "RESIDENCY_NRI_EXCLUSION",
+      "intended_purpose": "Verify NRI exclusion: non-resident Indians cannot open postal small savings or PPF accounts."
+    },
+    {
+      "scenario_id": "SCEN_20_PMSBY_AGE_70_BOUNDARY",
+      "name": "Senior Citizen Aged Exactly 70 (PMSBY Boundary)",
+      "experimental_classes": [
+        "CORRECTNESS",
+        "RECOMMENDATION"
+      ],
+      "life_stage": "SENIOR_CITIZEN",
+      "age_years": 70,
+      "primary_goal": "LIFE_INSURANCE",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 50000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "PMSBY_MAX_AGE_BOUNDARY_70",
+      "intended_purpose": "Verify PMSBY upper entry boundary: citizen aged exactly 70 is eligible for Pradhan Mantri Suraksha Bima Yojana."
+    },
+    {
+      "scenario_id": "SCEN_21_SSA_EXACT_AGE_10_BOUNDARY",
+      "name": "Parent of Girl Child Aged Exactly 10 (SSA Boundary)",
+      "experimental_classes": [
+        "CORRECTNESS",
+        "RECOMMENDATION"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 38,
+      "primary_goal": "CHILD_EDUCATION",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "QUALIFYING_GIRL_CHILD (Age 10)",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 50000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "SSA_MAX_AGE_BOUNDARY_10",
+      "intended_purpose": "Verify statutory upper age boundary: girl child aged exactly 10 is eligible for Sukanya Samriddhi Yojana."
+    },
+    {
+      "scenario_id": "SCEN_22_SSA_AGE_11_INELIGIBLE",
+      "name": "Parent of Girl Child Aged 11 (SSA Exclusion)",
+      "experimental_classes": [
+        "CORRECTNESS"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 40,
+      "primary_goal": "CHILD_EDUCATION",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "OVERAGE_GIRL_CHILD (Age 11)",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 50000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "SSA_AGE_EXCLUSION_11",
+      "intended_purpose": "Verify statutory age boundary breach: girl child aged 11 is ineligible for SSA, falling back to general child savings."
+    },
+    {
+      "scenario_id": "SCEN_23_SSA_BOY_CHILD_INELIGIBLE",
+      "name": "Parent Investing for Son Higher Education",
+      "experimental_classes": [
+        "CORRECTNESS",
+        "RECOMMENDATION"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 36,
+      "primary_goal": "CHILD_EDUCATION",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "QUALIFYING_DEPENDENT_CHILD (Age 6)",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 50000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "SSA_GIRL_CHILD_RESTRICTION",
+      "intended_purpose": "Verify SSA beneficiary restriction: child education investment for a male dependent excludes SSA."
+    },
+    {
+      "scenario_id": "SCEN_24_SCSS_AGE_59_INELIGIBLE_NORMAL",
+      "name": "Pre-Senior (Age 59) Ineligible for SCSS Under Normal Rules",
+      "experimental_classes": [
+        "CORRECTNESS"
+      ],
+      "life_stage": "PRE_RETIREMENT",
+      "age_years": 59,
+      "primary_goal": "REGULAR_INCOME",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "1.5L - 5L",
+      "approximate_amount": 500000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "SCSS_MIN_AGE_60",
+      "intended_purpose": "Verify normal citizen SCSS boundary: age 59 without VRS or defense exception is ineligible for SCSS."
+    },
+    {
+      "scenario_id": "SCEN_25_SCSS_AGE_55_VRS_ELIGIBLE",
+      "name": "VRS Retiree (Age 56) Eligible for SCSS",
+      "experimental_classes": [
+        "CORRECTNESS",
+        "RECOMMENDATION"
+      ],
+      "life_stage": "PRE_RETIREMENT",
+      "age_years": 56,
+      "primary_goal": "REGULAR_INCOME",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "5L - 15L",
+      "approximate_amount": 800000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "SCSS_VRS_EXCEPTION_55",
+      "intended_purpose": "Verify SCSS VRS exception: citizen aged 55-60 retired on superannuation/VRS is eligible for SCSS."
+    },
+    {
+      "scenario_id": "SCEN_26_SCSS_AGE_54_VRS_INELIGIBLE",
+      "name": "VRS Retiree (Age 54) Ineligible for SCSS",
+      "experimental_classes": [
+        "CORRECTNESS"
+      ],
+      "life_stage": "PRE_RETIREMENT",
+      "age_years": 54,
+      "primary_goal": "REGULAR_INCOME",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "5L - 15L",
+      "approximate_amount": 600000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "SCSS_VRS_MIN_AGE_55",
+      "intended_purpose": "Verify SCSS VRS lower boundary: citizen aged under 55 even with VRS is strictly barred from SCSS."
+    },
+    {
+      "scenario_id": "SCEN_27_PLI_PRIVATE_SECTOR_INELIGIBLE",
+      "name": "Private Sector Employee Ineligible for Postal Life Insurance",
+      "experimental_classes": [
+        "CORRECTNESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 30,
+      "primary_goal": "LIFE_INSURANCE",
+      "occupation": "PRIVATE",
+      "rural_status": "URBAN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 100000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "PLI_OCCUPATIONAL_ELIGIBILITY",
+      "intended_purpose": "Verify PLI occupational restriction: private corporate employee is disqualified from Postal Life Insurance."
+    },
+    {
+      "scenario_id": "SCEN_28_RPLI_URBAN_INELIGIBLE",
+      "name": "Urban Citizen Ineligible for Rural Postal Life Insurance",
+      "experimental_classes": [
+        "CORRECTNESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 32,
+      "primary_goal": "LIFE_INSURANCE",
+      "occupation": "PRIVATE",
+      "rural_status": "URBAN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 50000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "RPLI_RURAL_JURISDICTION",
+      "intended_purpose": "Verify RPLI jurisdiction restriction: urban non-government citizen is disqualified from RPLI schemes."
+    },
+    {
+      "scenario_id": "SCEN_29_BAL_JEEVAN_NO_CHILD_INELIGIBLE",
+      "name": "Childless Government Employee Ineligible for Bal Jeevan",
+      "experimental_classes": [
+        "CORRECTNESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 30,
+      "primary_goal": "LIFE_INSURANCE",
+      "occupation": "GOVERNMENT",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "EXPLICITLY_CHILDLESS",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 50000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "BAL_JEEVAN_CHILD_EXISTENCE",
+      "intended_purpose": "Verify Bal Jeevan Bima child requirement: explicitly childless government citizen cannot be recommended children policy."
+    },
+    {
+      "scenario_id": "SCEN_30_BAL_JEEVAN_QUALIFYING_CHILD",
+      "name": "Government Parent with 8-Year-Old Child Eligible for Bal Jeevan",
+      "experimental_classes": [
+        "CORRECTNESS",
+        "RECOMMENDATION"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 35,
+      "primary_goal": "LIFE_INSURANCE",
+      "occupation": "GOVERNMENT",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "QUALIFYING_DEPENDENT_CHILD (Age 8)",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 50000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "BAL_JEEVAN_VALID_AGE_RANGE",
+      "intended_purpose": "Verify Bal Jeevan Bima eligibility: parent aged 18-45 with child aged 5-18 qualifies for Bal Jeevan Bima."
+    },
+    {
+      "scenario_id": "SCEN_31_BAL_JEEVAN_CHILD_OVERAGE",
+      "name": "Parent of 21-Year-Old Dependent Ineligible for Bal Jeevan",
+      "experimental_classes": [
+        "CORRECTNESS"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 44,
+      "primary_goal": "LIFE_INSURANCE",
+      "occupation": "GOVERNMENT",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "OVERAGE_DEPENDENT_CHILD (Age 21)",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 50000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "BAL_JEEVAN_CHILD_MAX_AGE_20",
+      "intended_purpose": "Verify Bal Jeevan Bima child upper age limit: child aged 21 exceeds the statutory 20-year cap."
+    },
+    {
+      "scenario_id": "SCEN_32_APY_TAX_PAYER_EXCLUSION",
+      "name": "Income Tax Payer Excluded from Atal Pension Yojana",
+      "experimental_classes": [
+        "CORRECTNESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 28,
+      "primary_goal": "RETIREMENT",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "< 50K",
+      "approximate_amount": 30000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "APY_TAX_PAYER_EXCLUSION",
+      "intended_purpose": "Verify APY statutory tax-payer exclusion: income tax assessee is disqualified from Atal Pension Yojana."
+    },
+    {
+      "scenario_id": "SCEN_33_STUDENT_YOUNG_SAVER",
+      "name": "College Student Low-Capital Flexible Saver",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "YOUNG_ADULT",
+      "age_years": 19,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "STUDENT",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "< 50K",
+      "approximate_amount": 15000.0,
+      "liquidity_requirement": "HIGH",
+      "preference_profile": "LIQUIDITY_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Examines low-capital short-term allocation for young adult students with high liquidity demand."
+    },
+    {
+      "scenario_id": "SCEN_34_RURAL_FARMER_SAVINGS",
+      "name": "Rural Farmer Post-Harvest Capital Preservation",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 44,
+      "primary_goal": "SAFE_CAPITAL_PRESERVATION",
+      "occupation": "FARMER",
+      "rural_status": "RURAL",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 80000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Evaluates conservative postal savings ranking for rural agricultural workers with safety prioritization."
+    },
+    {
+      "scenario_id": "SCEN_35_SELF_EMPLOYED_MICRO_ENTREPRENEUR",
+      "name": "Self-Employed Informal Micro-Entrepreneur",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 38,
+      "primary_goal": "RETIREMENT",
+      "occupation": "SELF_EMPLOYED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 60000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Evaluates long-term voluntary retirement accumulation for unorganized micro-entrepreneurs."
+    },
+    {
+      "scenario_id": "SCEN_36_SUPER_SENIOR_CAPITAL_SAFETY",
+      "name": "Super Senior Citizen (Age 78) Capital Safety & Payout",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "SUPER_SENIOR",
+      "age_years": 78,
+      "primary_goal": "REGULAR_INCOME",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "5L - 15L",
+      "approximate_amount": 1500000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Tests regular income ranking for elderly super seniors optimizing SCSS and POMIS."
+    },
+    {
+      "scenario_id": "SCEN_37_PRE_RETIREMENT_CONSOLIDATION",
+      "name": "Pre-Retirement Asset Consolidation (Age 57)",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "PRE_RETIREMENT",
+      "age_years": 57,
+      "primary_goal": "SAFE_CAPITAL_PRESERVATION",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "1.5L - 5L",
+      "approximate_amount": 300000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Examines pre-retirement asset consolidation 3 years prior to superannuation."
+    },
+    {
+      "scenario_id": "SCEN_38_HIGH_NET_WORTH_TAX_SAVER",
+      "name": "High-Bracket Professional 80C Optimization",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 46,
+      "primary_goal": "TAX_SAVING",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "URBAN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 150000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "TAX_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Evaluates 80C tax optimization ranking under maximum tax saving weight."
+    },
+    {
+      "scenario_id": "SCEN_39_MODERATE_INCOME_FAMILY_EMERGENCY",
+      "name": "Family Emergency Reserve Builder",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 34,
+      "primary_goal": "EMERGENCY_SAVINGS",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 50000.0,
+      "liquidity_requirement": "HIGH",
+      "preference_profile": "LIQUIDITY_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Evaluates liquid reserve trade-offs for mid-income households prioritizing liquidity over yield."
+    },
+    {
+      "scenario_id": "SCEN_40_MIDDLE_AGED_WEALTH_BUILDER",
+      "name": "Mid-Career Compounding Wealth Builder",
+      "experimental_classes": [
+        "RECOMMENDATION"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 43,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "PRIVATE",
+      "rural_status": "URBAN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "1.5L - 5L",
+      "approximate_amount": 200000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Evaluates mid-career compounding growth alternatives between fixed deposits and small savings."
+    },
+    {
+      "scenario_id": "SCEN_41_CONFLICT_TAX_SAVING_SHORT_HORIZON",
+      "name": "Conflicting Goal: 80C Tax Saving with Short Horizon",
+      "experimental_classes": [
+        "STRESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 31,
+      "primary_goal": "TAX_SAVING",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 100000.0,
+      "liquidity_requirement": "HIGH",
+      "preference_profile": "TAX_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Stress tests irreconcilable conflict between Section 80C lock-ins (min 5 years) and short-term liquidity requirement."
+    },
+    {
+      "scenario_id": "SCEN_42_CONFLICT_REGULAR_INCOME_GROWTH",
+      "name": "Conflicting Goal: Regular Income with High Long-Term Growth",
+      "experimental_classes": [
+        "STRESS"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 48,
+      "primary_goal": "REGULAR_INCOME",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "1.5L - 5L",
+      "approximate_amount": 500000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Stress tests MCDM resolution between compounding growth instruments and quarterly/monthly payout schemes."
+    },
+    {
+      "scenario_id": "SCEN_43_CONFLICT_HIGH_RETURN_MAX_SAFETY",
+      "name": "Extreme Equal Priorities: 100% Return and 100% Safety",
+      "experimental_classes": [
+        "STRESS"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 39,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 100000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Stress tests rank ordering when opposing primary criteria (maximum yield vs absolute safety) receive identical 100% priority."
+    },
+    {
+      "scenario_id": "SCEN_44_CONFLICT_LONG_HORIZON_MAX_LIQUIDITY",
+      "name": "Conflicting Goal: Long-Term Horizon with Immediate Liquidity",
+      "experimental_classes": [
+        "STRESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 27,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 75000.0,
+      "liquidity_requirement": "HIGH",
+      "preference_profile": "LIQUIDITY_DOMINANT",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Stress tests Euclidean closeness penalty in TOPSIS when a long-term goal coincides with maximum immediate liquidity demand."
+    },
+    {
+      "scenario_id": "SCEN_45_MINIMAL_AGE_AND_GOAL_ONLY",
+      "name": "Minimal Input Journey: Age and Primary Goal Only",
+      "experimental_classes": [
+        "STRESS",
+        "RECOMMENDATION"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 32,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "UNKNOWN",
+      "child_condition": "NONE",
+      "amount_bracket": "UNSPECIFIED",
+      "approximate_amount": null,
+      "liquidity_requirement": "UNSPECIFIED",
+      "preference_profile": "UNSPECIFIED (DEFAULT_EQUAL)",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Verifies that minimal input journey (Age + Goal only) produces valid recommendations without NEED_MORE_INFO dead-end."
+    },
+    {
+      "scenario_id": "SCEN_46_MINIMAL_AGE_GOAL_AMOUNT_ONLY",
+      "name": "Minimal Input with Investment Amount",
+      "experimental_classes": [
+        "STRESS",
+        "RECOMMENDATION"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 45,
+      "primary_goal": "TAX_SAVING",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "UNKNOWN",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 50000.0,
+      "liquidity_requirement": "UNSPECIFIED",
+      "preference_profile": "UNSPECIFIED (DEFAULT_EQUAL)",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Evaluates default baseline weighting when financial amount is supplied but all preference sliders are omitted."
+    },
+    {
+      "scenario_id": "SCEN_47_UNKNOWN_RESIDENCY_ASSUMPTION",
+      "name": "Citizen with Unknown Residency Status (Assumption Path)",
+      "experimental_classes": [
+        "CORRECTNESS",
+        "STRESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 29,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "UNKNOWN",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 100000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "RESIDENCY_ASSUMPTION_GATE",
+      "intended_purpose": "Verifies semantic correctness of assumption-based recommendation path when residency is UNKNOWN (None)."
+    },
+    {
+      "scenario_id": "SCEN_48_RURAL_PARENT_CHILD_INSURANCE",
+      "name": "Rural Parent Seeking Children Insurance (Gram Bal Jeevan)",
+      "experimental_classes": [
+        "CORRECTNESS",
+        "RECOMMENDATION"
+      ],
+      "life_stage": "MIDDLE_AGED",
+      "age_years": 36,
+      "primary_goal": "LIFE_INSURANCE",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "RURAL",
+      "residency": "RESIDENT",
+      "child_condition": "QUALIFYING_DEPENDENT_CHILD (Age 7)",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 50000.0,
+      "liquidity_requirement": "LOW",
+      "preference_profile": "SAFETY_DOMINANT",
+      "statutory_boundary": "RPLI_BAL_JEEVAN_RURAL_CHILD",
+      "intended_purpose": "Verifies rural children life insurance (Gram Bal Jeevan Bima) eligibility for rural parent with dependent child."
+    },
+    {
+      "scenario_id": "SCEN_49_ZERO_PREFERENCE_WEIGHTS",
+      "name": "Degenerate All-Zero Preference Weight Inputs",
+      "experimental_classes": [
+        "STRESS"
+      ],
+      "life_stage": "EARLY_CAREER",
+      "age_years": 33,
+      "primary_goal": "WEALTH_GROWTH",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "50K - 1.5L",
+      "approximate_amount": 60000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "DEGENERATE_ALL_ZERO",
+      "statutory_boundary": "NONE",
+      "intended_purpose": "Stress tests weight normalizer to guarantee graceful fallback to uniform weighting when all user priorities are zero."
+    },
+    {
+      "scenario_id": "SCEN_50_EXTREME_CAPITAL_SCALE",
+      "name": "Senior Citizen with \u20b950 Lakh Capital (Deposit Cap Test)",
+      "experimental_classes": [
+        "STRESS",
+        "RECOMMENDATION"
+      ],
+      "life_stage": "SENIOR_CITIZEN",
+      "age_years": 64,
+      "primary_goal": "REGULAR_INCOME",
+      "occupation": "UNSPECIFIED",
+      "rural_status": "UNKNOWN",
+      "residency": "RESIDENT",
+      "child_condition": "NONE",
+      "amount_bracket": "> 15L",
+      "approximate_amount": 5000000.0,
+      "liquidity_requirement": "MEDIUM",
+      "preference_profile": "RETURN_DOMINANT",
+      "statutory_boundary": "STATUTORY_MAX_DEPOSIT_LIMITS",
+      "intended_purpose": "Evaluates candidate suitability and ranking when capital scale (\u20b950 Lakhs) exceeds individual scheme deposit limits (SCSS \u20b930L cap)."
+    }
+  ]
+}

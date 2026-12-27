@@ -1,0 +1,2203 @@
+[
+  {
+    "scenario_id": "SCEN_01_YOUNG_ACCUMULATOR",
+    "scenario_description": "Young Professional Long-Term Wealth Accumulator",
+    "candidate_count": 4,
+    "suitable_candidates": [
+      "PO_PPF",
+      "PLI_SURAKSHA",
+      "PLI_SUVIDHA",
+      "PLI_YUGAL_SURAKSHA"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_PPF",
+      "AHP_WEIGHTED": "PO_PPF",
+      "DIRECT_TOPSIS": "PO_PPF",
+      "AHP_TOPSIS": "PO_PPF"
+    },
+    "consensus_winner": "PO_PPF",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=4)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=4)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=4)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=4)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=4)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=4)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=4)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=4)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=4)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=4)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=4)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=4)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_02_GIRL_CHILD_EDUCATION",
+    "scenario_description": "Parent Saving for 4-Year-Old Girl Child",
+    "candidate_count": 4,
+    "suitable_candidates": [
+      "PO_SSA",
+      "PO_NSC",
+      "PO_TD_5YR",
+      "PO_PPF"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_SSA",
+      "AHP_WEIGHTED": "PO_SSA",
+      "DIRECT_TOPSIS": "PO_SSA",
+      "AHP_TOPSIS": "PO_SSA"
+    },
+    "consensus_winner": "PO_SSA",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=4)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=4)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=4)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=4)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=4)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=4)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=4)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=4)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=4)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=4)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=4)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=4)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_03_SENIOR_REGULAR_INCOME",
+    "scenario_description": "Senior Citizen Regular Quarterly Income",
+    "candidate_count": 2,
+    "suitable_candidates": [
+      "PO_SCSS",
+      "PO_MIS"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_SCSS",
+      "AHP_WEIGHTED": "PO_SCSS",
+      "DIRECT_TOPSIS": "PO_MIS",
+      "AHP_TOPSIS": "PO_SCSS"
+    },
+    "consensus_winner": "PO_SCSS",
+    "winner_agreement_ratio": 0.75,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": -1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": -1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": -1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "LOW_POWER (n=2)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "LOW_POWER (n=2)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "LOW_POWER (n=2)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "LOW_POWER (n=2)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": -1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": -1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": -1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "LOW_POWER (n=2)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "LOW_POWER (n=2)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "LOW_POWER (n=2)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "LOW_POWER (n=2)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_04_EMERGENCY_LIQUIDITY",
+    "scenario_description": "Emergency Fund Saver with High Liquidity Need",
+    "candidate_count": 1,
+    "suitable_candidates": [
+      "PO_SB"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_SB",
+      "AHP_WEIGHTED": "PO_SB",
+      "DIRECT_TOPSIS": "PO_SB",
+      "AHP_TOPSIS": "PO_SB"
+    },
+    "consensus_winner": "PO_SB",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": null,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": null,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": null,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": null,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": null
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "NOT_APPLICABLE (n=1)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": null,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": null,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": null,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": null,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": null
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "NOT_APPLICABLE (n=1)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_05_TAX_BRACKET_OPTIMIZER",
+    "scenario_description": "Tax Planning Investor Maximizing Section 80C",
+    "candidate_count": 8,
+    "suitable_candidates": [
+      "PO_PPF",
+      "PO_NSC",
+      "PO_TD_5YR",
+      "PLI_SANTOSH",
+      "PLI_SUMANGAL",
+      "PLI_SURAKSHA",
+      "PLI_SUVIDHA",
+      "PLI_YUGAL_SURAKSHA"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_PPF",
+      "AHP_WEIGHTED": "PO_PPF",
+      "DIRECT_TOPSIS": "PO_NSC",
+      "AHP_TOPSIS": "PO_PPF"
+    },
+    "consensus_winner": "PO_PPF",
+    "winner_agreement_ratio": 0.75,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.9762,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.9762,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.9762
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=8)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=8)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=8)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=8)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=8)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=8)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.9286,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.9286,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.9286
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=8)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=8)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=8)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=8)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=8)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=8)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_06_CAPITAL_PRESERVATION",
+    "scenario_description": "Conservative Investor Prioritizing Capital Safety",
+    "candidate_count": 7,
+    "suitable_candidates": [
+      "PO_TD_3YR",
+      "PO_TD_1YR",
+      "PO_MIS",
+      "PO_TD_2YR",
+      "PO_TD_5YR",
+      "PO_NSC",
+      "PO_SB"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_TD_3YR",
+      "AHP_WEIGHTED": "PO_TD_3YR",
+      "DIRECT_TOPSIS": "PO_TD_1YR",
+      "AHP_TOPSIS": "PO_TD_1YR"
+    },
+    "consensus_winner": "PO_TD_3YR",
+    "winner_agreement_ratio": 0.5,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.9286,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.9286,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.9286,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 0.9286,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=7)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=7)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=7)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=7)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=7)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=7)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.8095,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.8095,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.8095,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 0.8095,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=7)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=7)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=7)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=7)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=7)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=7)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.5,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.5,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.5,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 0.5,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_07_HIGH_RETURN_GROWTH",
+    "scenario_description": "Growth Investor Seeking Maximum Available Yield",
+    "candidate_count": 9,
+    "suitable_candidates": [
+      "PO_NSC",
+      "PO_TD_5YR",
+      "PO_KVP",
+      "PO_PPF",
+      "PO_TD_3YR",
+      "PO_TD_2YR",
+      "PO_TD_1YR",
+      "PO_RD",
+      "PLI_SANTOSH"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_NSC",
+      "AHP_WEIGHTED": "PO_NSC",
+      "DIRECT_TOPSIS": "PO_TD_5YR",
+      "AHP_TOPSIS": "PO_NSC"
+    },
+    "consensus_winner": "PO_NSC",
+    "winner_agreement_ratio": 0.75,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.95,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.95,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.95
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=9)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=9)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=9)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=9)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=9)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=9)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.8889,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.8889,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.8889
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=9)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=9)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=9)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=9)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=9)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=9)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_08_BALANCED_INVESTOR",
+    "scenario_description": "Balanced Medium-Term Investor",
+    "candidate_count": 6,
+    "suitable_candidates": [
+      "PO_TD_5YR",
+      "PO_NSC",
+      "PO_TD_3YR",
+      "PO_RD",
+      "PO_TD_2YR",
+      "PO_TD_1YR"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_TD_5YR",
+      "AHP_WEIGHTED": "PO_NSC",
+      "DIRECT_TOPSIS": "PO_TD_5YR",
+      "AHP_TOPSIS": "PO_TD_5YR"
+    },
+    "consensus_winner": "PO_TD_5YR",
+    "winner_agreement_ratio": 0.75,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 0.7714,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.9429,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.7714,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 0.8857,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.9429
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=6)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 0.6,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.8667,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.6,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 0.7333,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.8667
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=6)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_09_RECURRING_MICRO_SAVER",
+    "scenario_description": "Low-Income Periodic Micro-Saver",
+    "candidate_count": 6,
+    "suitable_candidates": [
+      "PO_TD_5YR",
+      "PO_NSC",
+      "PO_RD",
+      "PO_TD_3YR",
+      "PO_TD_2YR",
+      "PO_TD_1YR"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_TD_5YR",
+      "AHP_WEIGHTED": "PO_TD_5YR",
+      "DIRECT_TOPSIS": "PO_TD_5YR",
+      "AHP_TOPSIS": "PO_RD"
+    },
+    "consensus_winner": "PO_TD_5YR",
+    "winner_agreement_ratio": 0.75,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 0.6571,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.9429,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.3143,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.8286,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 0.8857,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.6
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=6)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 0.6,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.8667,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.3333,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.7333,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 0.7333,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.4667
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=6)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 0.5,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.5,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.5,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.5
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_10_FIXED_TERM_PLANNER",
+    "scenario_description": "Fixed Horizon 3-Year Time Deposit Planner",
+    "candidate_count": 6,
+    "suitable_candidates": [
+      "PO_NSC",
+      "PO_TD_5YR",
+      "PO_TD_3YR",
+      "PO_TD_2YR",
+      "PO_TD_1YR",
+      "PO_RD"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_NSC",
+      "AHP_WEIGHTED": "PO_NSC",
+      "DIRECT_TOPSIS": "PO_TD_5YR",
+      "AHP_TOPSIS": "PO_NSC"
+    },
+    "consensus_winner": "PO_NSC",
+    "winner_agreement_ratio": 0.75,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.8857,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.8857,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.8857
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=6)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.7333,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.7333,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.7333
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=6)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_11_RURAL_LIFE_INSURANCE",
+    "scenario_description": "Rural Citizen Seeking Life Cover & Savings",
+    "candidate_count": 12,
+    "suitable_candidates": [
+      "RPLI_GRAM_PRIYA",
+      "RPLI_GRAM_SANTOSH",
+      "RPLI_GRAM_SUMANGAL",
+      "RPLI_GRAM_SURAKSHA",
+      "RPLI_GRAM_SUVIDHA",
+      "SOC_SEC_PMJJBY",
+      "SOC_SEC_PMSBY",
+      "PLI_SANTOSH",
+      "PLI_SUMANGAL",
+      "PLI_SURAKSHA",
+      "PLI_SUVIDHA",
+      "PLI_YUGAL_SURAKSHA"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "RPLI_GRAM_PRIYA",
+      "AHP_WEIGHTED": "RPLI_GRAM_PRIYA",
+      "DIRECT_TOPSIS": "RPLI_GRAM_PRIYA",
+      "AHP_TOPSIS": "RPLI_GRAM_PRIYA"
+    },
+    "consensus_winner": "RPLI_GRAM_PRIYA",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=12)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=12)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=12)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=12)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=12)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=12)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=12)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=12)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=12)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=12)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=12)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=12)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_12_UNSPECIFIED_PREFERENCES",
+    "scenario_description": "Citizen with Unspecified Explicit Preferences",
+    "candidate_count": 6,
+    "suitable_candidates": [
+      "PO_TD_5YR",
+      "PO_NSC",
+      "PO_RD",
+      "PO_TD_3YR",
+      "PO_TD_2YR",
+      "PO_TD_1YR"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_TD_5YR",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_TD_5YR",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_TD_5YR",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.9429
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.8667
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_13_FEMALE_MSSC_SAVER",
+    "scenario_description": "Female Citizen Exploring Mahila Samman Savings Certificate",
+    "candidate_count": 6,
+    "suitable_candidates": [
+      "PO_TD_5YR",
+      "PO_NSC",
+      "PO_TD_3YR",
+      "PO_TD_2YR",
+      "PO_RD",
+      "PO_TD_1YR"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_TD_5YR",
+      "AHP_WEIGHTED": "PO_NSC",
+      "DIRECT_TOPSIS": "PO_TD_5YR",
+      "AHP_TOPSIS": "PO_NSC"
+    },
+    "consensus_winner": "PO_TD_5YR",
+    "winner_agreement_ratio": 0.5,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 0.8857,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.8857,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.8857,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.8857
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=6)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 0.7333,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.7333,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.7333,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.7333
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=6)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=6)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_14_CONFLICTING_YIELD_LIQUIDITY",
+    "scenario_description": "Investor with Conflicting High-Yield and High-Liquidity Needs",
+    "candidate_count": 3,
+    "suitable_candidates": [
+      "PO_TD_3YR",
+      "PO_TD_1YR",
+      "PO_TD_2YR"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_TD_3YR",
+      "AHP_WEIGHTED": "PO_TD_3YR",
+      "DIRECT_TOPSIS": "PO_TD_1YR",
+      "AHP_TOPSIS": "PO_TD_1YR"
+    },
+    "consensus_winner": "PO_TD_3YR",
+    "winner_agreement_ratio": 0.5,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.5,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.5,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.5,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 0.5,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=3)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=3)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=3)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=3)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=3)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=3)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.3333,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.3333,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.3333,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 0.3333,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=3)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=3)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=3)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=3)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=3)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=3)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_15_DEFENSE_VETERAN_INCOME",
+    "scenario_description": "Defense Retiree (Age 52) Utilizing SCSS Defense Exception",
+    "candidate_count": 1,
+    "suitable_candidates": [
+      "PO_SCSS"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_SCSS",
+      "AHP_WEIGHTED": "PO_SCSS",
+      "DIRECT_TOPSIS": "PO_SCSS",
+      "AHP_TOPSIS": "PO_SCSS"
+    },
+    "consensus_winner": "PO_SCSS",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": null,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": null,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": null,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": null,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": null
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "NOT_APPLICABLE (n=1)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": null,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": null,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": null,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": null,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": null
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "NOT_APPLICABLE (n=1)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "NOT_APPLICABLE (n=1)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_16_INDIFFERENT_UNIFORM_PREF",
+    "scenario_description": "Citizen with Uniform Weights Across All Criteria",
+    "candidate_count": 2,
+    "suitable_candidates": [
+      "PO_TD_5YR",
+      "PO_NSC"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_TD_5YR",
+      "AHP_WEIGHTED": "PO_TD_5YR",
+      "DIRECT_TOPSIS": "PO_TD_5YR",
+      "AHP_TOPSIS": "PO_TD_5YR"
+    },
+    "consensus_winner": "PO_TD_5YR",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "LOW_POWER (n=2)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "LOW_POWER (n=2)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "LOW_POWER (n=2)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "LOW_POWER (n=2)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "LOW_POWER (n=2)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "LOW_POWER (n=2)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "LOW_POWER (n=2)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "LOW_POWER (n=2)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_17_SOVEREIGN_SAFETY_ABSOLUTE",
+    "scenario_description": "Elderly Saver Seeking Complete Sovereign Capital Preservation",
+    "candidate_count": 8,
+    "suitable_candidates": [
+      "PO_SCSS",
+      "PO_TD_3YR",
+      "PO_MIS",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_5YR",
+      "PO_NSC",
+      "PO_SB"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_SCSS",
+      "AHP_WEIGHTED": "PO_SCSS",
+      "DIRECT_TOPSIS": "PO_TD_3YR",
+      "AHP_TOPSIS": "PO_TD_1YR"
+    },
+    "consensus_winner": "PO_SCSS",
+    "winner_agreement_ratio": 0.5,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 0.9762,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.7381,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.6429,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.7619,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 0.7143,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.9524
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=8)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=8)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=8)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=8)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=8)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=8)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 0.9286,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.6429,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.5,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.7143,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 0.5714,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.8571
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=8)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=8)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=8)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=8)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=8)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=8)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 0.5,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.5,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 0.2,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 0.5,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 0.5,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 0.5
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_18_GOV_EMPLOYEE_PROTECTION",
+    "scenario_description": "Government Employee Long-Term Protection & Wealth",
+    "candidate_count": 4,
+    "suitable_candidates": [
+      "PO_PPF",
+      "PLI_SURAKSHA",
+      "PLI_SUVIDHA",
+      "PLI_YUGAL_SURAKSHA"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_PPF",
+      "AHP_WEIGHTED": "PO_PPF",
+      "DIRECT_TOPSIS": "PO_PPF",
+      "AHP_TOPSIS": "PO_PPF"
+    },
+    "consensus_winner": "PO_PPF",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=4)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=4)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=4)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=4)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=4)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=4)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": "VALID (n=4)",
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=4)",
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": "VALID (n=4)",
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": "VALID (n=4)",
+      "(AHP_WEIGHTED, AHP_TOPSIS)": "VALID (n=4)",
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": "VALID (n=4)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, AHP_WEIGHTED)": 1.0,
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0,
+      "(WEIGHTED_SCORING, AHP_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, DIRECT_TOPSIS)": 1.0,
+      "(AHP_WEIGHTED, AHP_TOPSIS)": 1.0,
+      "(DIRECT_TOPSIS, AHP_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_19_NRI_EXCLUSION_TEST",
+    "scenario_description": "Non-Resident Indian (NRI) Statutory Exclusion Test",
+    "candidate_count": 0,
+    "suitable_candidates": [],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": null,
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": null,
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": null,
+    "winner_agreement_ratio": 0.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=0)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=0)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_20_PMSBY_AGE_70_BOUNDARY",
+    "scenario_description": "Senior Citizen Aged Exactly 70 (PMSBY Boundary)",
+    "candidate_count": 1,
+    "suitable_candidates": [
+      "SOC_SEC_PMSBY"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "SOC_SEC_PMSBY",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "SOC_SEC_PMSBY",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "SOC_SEC_PMSBY",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_21_SSA_EXACT_AGE_10_BOUNDARY",
+    "scenario_description": "Parent of Girl Child Aged Exactly 10 (SSA Boundary)",
+    "candidate_count": 5,
+    "suitable_candidates": [
+      "PO_SSA",
+      "PO_NSC",
+      "PO_TD_5YR",
+      "PO_PPF",
+      "PLI_BAL_JEEVAN_BIMA"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_SSA",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_SSA",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_SSA",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=5)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=5)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_22_SSA_AGE_11_INELIGIBLE",
+    "scenario_description": "Parent of Girl Child Aged 11 (SSA Exclusion)",
+    "candidate_count": 4,
+    "suitable_candidates": [
+      "PO_NSC",
+      "PO_TD_5YR",
+      "PO_PPF",
+      "PLI_BAL_JEEVAN_BIMA"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_NSC",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_NSC",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_NSC",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=4)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=4)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_23_SSA_BOY_CHILD_INELIGIBLE",
+    "scenario_description": "Parent Investing for Son Higher Education",
+    "candidate_count": 4,
+    "suitable_candidates": [
+      "PO_PPF",
+      "PO_NSC",
+      "PO_TD_5YR",
+      "PLI_BAL_JEEVAN_BIMA"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_PPF",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_NSC",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_PPF",
+    "winner_agreement_ratio": 0.5,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.4
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=4)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.3333
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=4)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_24_SCSS_AGE_59_INELIGIBLE_NORMAL",
+    "scenario_description": "Pre-Senior (Age 59) Ineligible for SCSS Under Normal Rules",
+    "candidate_count": 1,
+    "suitable_candidates": [
+      "PO_MIS"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_MIS",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_MIS",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_MIS",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_25_SCSS_AGE_55_VRS_ELIGIBLE",
+    "scenario_description": "VRS Retiree (Age 56) Eligible for SCSS",
+    "candidate_count": 2,
+    "suitable_candidates": [
+      "PO_SCSS",
+      "PO_MIS"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_SCSS",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_SCSS",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_SCSS",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_26_SCSS_AGE_54_VRS_INELIGIBLE",
+    "scenario_description": "VRS Retiree (Age 54) Ineligible for SCSS",
+    "candidate_count": 2,
+    "suitable_candidates": [
+      "PO_SCSS",
+      "PO_MIS"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_SCSS",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_SCSS",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_SCSS",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_27_PLI_PRIVATE_SECTOR_INELIGIBLE",
+    "scenario_description": "Private Sector Employee Ineligible for Postal Life Insurance",
+    "candidate_count": 2,
+    "suitable_candidates": [
+      "SOC_SEC_PMJJBY",
+      "SOC_SEC_PMSBY"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "SOC_SEC_PMJJBY",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "SOC_SEC_PMJJBY",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "SOC_SEC_PMJJBY",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_28_RPLI_URBAN_INELIGIBLE",
+    "scenario_description": "Urban Citizen Ineligible for Rural Postal Life Insurance",
+    "candidate_count": 2,
+    "suitable_candidates": [
+      "SOC_SEC_PMJJBY",
+      "SOC_SEC_PMSBY"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "SOC_SEC_PMJJBY",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "SOC_SEC_PMJJBY",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "SOC_SEC_PMJJBY",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_29_BAL_JEEVAN_NO_CHILD_INELIGIBLE",
+    "scenario_description": "Childless Government Employee Ineligible for Bal Jeevan",
+    "candidate_count": 7,
+    "suitable_candidates": [
+      "PLI_SANTOSH",
+      "PLI_SUMANGAL",
+      "PLI_SURAKSHA",
+      "PLI_SUVIDHA",
+      "PLI_YUGAL_SURAKSHA",
+      "SOC_SEC_PMJJBY",
+      "SOC_SEC_PMSBY"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PLI_SANTOSH",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PLI_SANTOSH",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PLI_SANTOSH",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=7)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=7)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_30_BAL_JEEVAN_QUALIFYING_CHILD",
+    "scenario_description": "Government Parent with 8-Year-Old Child Eligible for Bal Jeevan",
+    "candidate_count": 8,
+    "suitable_candidates": [
+      "PLI_BAL_JEEVAN_BIMA",
+      "PLI_SANTOSH",
+      "PLI_SUMANGAL",
+      "PLI_SURAKSHA",
+      "PLI_SUVIDHA",
+      "PLI_YUGAL_SURAKSHA",
+      "SOC_SEC_PMJJBY",
+      "SOC_SEC_PMSBY"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PLI_BAL_JEEVAN_BIMA",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PLI_BAL_JEEVAN_BIMA",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PLI_BAL_JEEVAN_BIMA",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=8)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=8)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_31_BAL_JEEVAN_CHILD_OVERAGE",
+    "scenario_description": "Parent of 21-Year-Old Dependent Ineligible for Bal Jeevan",
+    "candidate_count": 7,
+    "suitable_candidates": [
+      "PLI_SANTOSH",
+      "PLI_SUMANGAL",
+      "PLI_SURAKSHA",
+      "PLI_SUVIDHA",
+      "PLI_YUGAL_SURAKSHA",
+      "SOC_SEC_PMJJBY",
+      "SOC_SEC_PMSBY"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PLI_SANTOSH",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PLI_SANTOSH",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PLI_SANTOSH",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=7)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=7)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_32_APY_TAX_PAYER_EXCLUSION",
+    "scenario_description": "Income Tax Payer Excluded from Atal Pension Yojana",
+    "candidate_count": 4,
+    "suitable_candidates": [
+      "PO_PPF",
+      "PLI_SURAKSHA",
+      "PLI_SUVIDHA",
+      "PLI_YUGAL_SURAKSHA"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_PPF",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_PPF",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_PPF",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=4)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=4)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_33_STUDENT_YOUNG_SAVER",
+    "scenario_description": "College Student Low-Capital Flexible Saver",
+    "candidate_count": 3,
+    "suitable_candidates": [
+      "PO_TD_1YR",
+      "PO_TD_3YR",
+      "PO_TD_2YR"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_TD_1YR",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_TD_1YR",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_TD_1YR",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=3)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=3)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_34_RURAL_FARMER_SAVINGS",
+    "scenario_description": "Rural Farmer Post-Harvest Capital Preservation",
+    "candidate_count": 7,
+    "suitable_candidates": [
+      "PO_TD_3YR",
+      "PO_MIS",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_5YR",
+      "PO_NSC",
+      "PO_SB"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_TD_3YR",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_TD_1YR",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_TD_3YR",
+    "winner_agreement_ratio": 0.5,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.8214
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=7)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.7143
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=7)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.5
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_35_SELF_EMPLOYED_MICRO_ENTREPRENEUR",
+    "scenario_description": "Self-Employed Informal Micro-Entrepreneur",
+    "candidate_count": 2,
+    "suitable_candidates": [
+      "PO_PPF",
+      "SOC_SEC_APY"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_PPF",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_PPF",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_PPF",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_36_SUPER_SENIOR_CAPITAL_SAFETY",
+    "scenario_description": "Super Senior Citizen (Age 78) Capital Safety & Payout",
+    "candidate_count": 1,
+    "suitable_candidates": [
+      "PO_SCSS"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_SCSS",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_SCSS",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_SCSS",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_37_PRE_RETIREMENT_CONSOLIDATION",
+    "scenario_description": "Pre-Retirement Asset Consolidation (Age 57)",
+    "candidate_count": 7,
+    "suitable_candidates": [
+      "PO_NSC",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_TD_3YR",
+      "PO_TD_2YR",
+      "PO_TD_1YR",
+      "PO_SB"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_NSC",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_NSC",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_NSC",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=7)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=7)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_38_HIGH_NET_WORTH_TAX_SAVER",
+    "scenario_description": "High-Bracket Professional 80C Optimization",
+    "candidate_count": 6,
+    "suitable_candidates": [
+      "PO_PPF",
+      "PO_NSC",
+      "PO_TD_5YR",
+      "PLI_SANTOSH",
+      "PLI_SURAKSHA",
+      "PLI_SUVIDHA"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_PPF",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_NSC",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_PPF",
+    "winner_agreement_ratio": 0.5,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.9429
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.8667
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_39_MODERATE_INCOME_FAMILY_EMERGENCY",
+    "scenario_description": "Family Emergency Reserve Builder",
+    "candidate_count": 1,
+    "suitable_candidates": [
+      "PO_SB"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_SB",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_SB",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_SB",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_40_MIDDLE_AGED_WEALTH_BUILDER",
+    "scenario_description": "Mid-Career Compounding Wealth Builder",
+    "candidate_count": 7,
+    "suitable_candidates": [
+      "PO_NSC",
+      "PO_TD_5YR",
+      "PO_KVP",
+      "PO_TD_3YR",
+      "PO_TD_2YR",
+      "PO_TD_1YR",
+      "PO_RD"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_NSC",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_NSC",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_NSC",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=7)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=7)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_41_CONFLICT_TAX_SAVING_SHORT_HORIZON",
+    "scenario_description": "Conflicting Goal: 80C Tax Saving with Short Horizon",
+    "candidate_count": 0,
+    "suitable_candidates": [],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": null,
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": null,
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": null,
+    "winner_agreement_ratio": 0.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=0)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=0)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_42_CONFLICT_REGULAR_INCOME_GROWTH",
+    "scenario_description": "Conflicting Goal: Regular Income with High Long-Term Growth",
+    "candidate_count": 1,
+    "suitable_candidates": [
+      "PO_MIS"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_MIS",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_MIS",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_MIS",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=1)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_43_CONFLICT_HIGH_RETURN_MAX_SAFETY",
+    "scenario_description": "Extreme Equal Priorities: 100% Return and 100% Safety",
+    "candidate_count": 6,
+    "suitable_candidates": [
+      "PO_TD_5YR",
+      "PO_TD_3YR",
+      "PO_TD_2YR",
+      "PO_TD_1YR",
+      "PO_NSC",
+      "PO_RD"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_TD_5YR",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_TD_3YR",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_TD_5YR",
+    "winner_agreement_ratio": 0.5,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.6
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.4667
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.5
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_44_CONFLICT_LONG_HORIZON_MAX_LIQUIDITY",
+    "scenario_description": "Conflicting Goal: Long-Term Horizon with Immediate Liquidity",
+    "candidate_count": 5,
+    "suitable_candidates": [
+      "PO_TD_1YR",
+      "PO_TD_3YR",
+      "PO_TD_2YR",
+      "PO_TD_5YR",
+      "PO_RD"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_TD_1YR",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_TD_3YR",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_TD_1YR",
+    "winner_agreement_ratio": 0.5,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.8
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=5)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.6
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=5)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_45_MINIMAL_AGE_AND_GOAL_ONLY",
+    "scenario_description": "Minimal Input Journey: Age and Primary Goal Only",
+    "candidate_count": 9,
+    "suitable_candidates": [
+      "PO_PPF",
+      "PO_TD_5YR",
+      "PO_NSC",
+      "PO_TD_3YR",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_RD",
+      "PO_KVP",
+      "PLI_SANTOSH"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_PPF",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_TD_5YR",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_PPF",
+    "winner_agreement_ratio": 0.5,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.9667
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=9)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.8889
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=9)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_46_MINIMAL_AGE_GOAL_AMOUNT_ONLY",
+    "scenario_description": "Minimal Input with Investment Amount",
+    "candidate_count": 8,
+    "suitable_candidates": [
+      "PO_PPF",
+      "PO_TD_5YR",
+      "PO_NSC",
+      "PLI_SANTOSH",
+      "PLI_SUMANGAL",
+      "PLI_SURAKSHA",
+      "PLI_SUVIDHA",
+      "PLI_YUGAL_SURAKSHA"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_PPF",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_TD_5YR",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_PPF",
+    "winner_agreement_ratio": 0.5,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.9762
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=8)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 0.9286
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=8)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_47_UNKNOWN_RESIDENCY_ASSUMPTION",
+    "scenario_description": "Citizen with Unknown Residency Status (Assumption Path)",
+    "candidate_count": 6,
+    "suitable_candidates": [
+      "PO_NSC",
+      "PO_TD_5YR",
+      "PO_TD_3YR",
+      "PO_TD_2YR",
+      "PO_TD_1YR",
+      "PO_RD"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_NSC",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_NSC",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_NSC",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=6)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_48_RURAL_PARENT_CHILD_INSURANCE",
+    "scenario_description": "Rural Parent Seeking Children Insurance (Gram Bal Jeevan)",
+    "candidate_count": 14,
+    "suitable_candidates": [
+      "RPLI_BAL_JEEVAN_BIMA",
+      "RPLI_GRAM_PRIYA",
+      "RPLI_GRAM_SANTOSH",
+      "RPLI_GRAM_SUMANGAL",
+      "RPLI_GRAM_SURAKSHA",
+      "RPLI_GRAM_SUVIDHA",
+      "SOC_SEC_PMJJBY",
+      "SOC_SEC_PMSBY",
+      "PLI_BAL_JEEVAN_BIMA",
+      "PLI_SANTOSH",
+      "PLI_SUMANGAL",
+      "PLI_SURAKSHA",
+      "PLI_SUVIDHA",
+      "PLI_YUGAL_SURAKSHA"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "RPLI_BAL_JEEVAN_BIMA",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "RPLI_BAL_JEEVAN_BIMA",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "RPLI_BAL_JEEVAN_BIMA",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=14)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "VALID (n=14)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_49_ZERO_PREFERENCE_WEIGHTS",
+    "scenario_description": "Degenerate All-Zero Preference Weight Inputs",
+    "candidate_count": 0,
+    "suitable_candidates": [],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": null,
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": null,
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": null,
+    "winner_agreement_ratio": 0.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=0)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": null
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "NOT_APPLICABLE (n=0)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  },
+  {
+    "scenario_id": "SCEN_50_EXTREME_CAPITAL_SCALE",
+    "scenario_description": "Senior Citizen with \u20b950 Lakh Capital (Deposit Cap Test)",
+    "candidate_count": 2,
+    "suitable_candidates": [
+      "PO_SCSS",
+      "PO_MIS"
+    ],
+    "winner_by_algorithm": {
+      "WEIGHTED_SCORING": "PO_SCSS",
+      "AHP_WEIGHTED": null,
+      "DIRECT_TOPSIS": "PO_SCSS",
+      "AHP_TOPSIS": null
+    },
+    "consensus_winner": "PO_SCSS",
+    "winner_agreement_ratio": 1.0,
+    "pairwise_spearman_correlations": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "correlation_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_kendall_taus": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "kendall_diagnostics": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": "LOW_POWER (n=2)"
+    },
+    "pairwise_top3_jaccard": {
+      "(WEIGHTED_SCORING, DIRECT_TOPSIS)": 1.0
+    },
+    "fair_comparison_verified": true
+  }
+]

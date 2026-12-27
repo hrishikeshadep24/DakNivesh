@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "evaluation_phase": "Phase 11D",
+    "benchmark_total_scenarios": 50,
+    "scheme_universe_size": 27,
+    "date_generated": "2026-09-08"
+  },
+  "subsets_evaluated": {
+    "FULL_BENCHMARK": 50,
+    "NON_TRIVIAL_N_GE_3": 33,
+    "AHP_APPLICABLE": 17,
+    "AHP_AND_N_GE_3": 14,
+    "RECOMMENDATION_CLASS": 34,
+    "CORRECTNESS_CLASS": 21,
+    "STRESS_CLASS": 13
+  },
+  "method_classification": {
+    "WEIGHTED_SCORING": {
+      "tier": "Strong candidate for primary production default",
+      "applicability_rate": 1.0,
+      "input_burden": "Low (Direct priority values)",
+      "interpretability": "High (Direct transparent sum)",
+      "computational_complexity": "O(m*n)",
+      "winner_stability_rate": 0.938,
+      "justification": "Provides 100% scenario coverage with zero elicitation barriers, robust ranking, and clear citizen explainability."
+    },
+    "DIRECT_TOPSIS": {
+      "tier": "Strong candidate / Viable production compromise mode",
+      "applicability_rate": 1.0,
+      "input_burden": "Low (Direct priority values)",
+      "interpretability": "Medium (Euclidean distance to ideal/anti-ideal)",
+      "computational_complexity": "O(m*n)",
+      "winner_stability_rate": 0.938,
+      "justification": "Offers superior compromise handling in conflicting preference cases without requiring complex AHP elicitation."
+    },
+    "AHP_TOPSIS": {
+      "tier": "Specialized use case / Advanced assisted advisory mode",
+      "applicability_rate": 0.34,
+      "input_burden": "High (p*(p-1)/2 pairwise judgments)",
+      "interpretability": "Medium (Eigenvector weights + geometric distance)",
+      "computational_complexity": "O(m*n + p^2)",
+      "winner_stability_rate": 0.853,
+      "justification": "Powerful for deep advisory sessions with dedicated post-office agents, but unviable as a universal default due to 34% applicability."
+    },
+    "AHP_WEIGHTED": {
+      "tier": "Not preferred as primary production engine",
+      "applicability_rate": 0.34,
+      "input_burden": "High (p*(p-1)/2 pairwise judgments)",
+      "interpretability": "Medium",
+      "computational_complexity": "O(m*n + p^2)",
+      "winner_stability_rate": 0.853,
+      "justification": "Carries the heavy input burden of AHP without providing the geometric compromise resolution of TOPSIS."
+    }
+  },
+  "provisional_production_recommendation": {
+    "recommended_architecture": "HYBRID_TIERED_DEPLOYMENT",
+    "primary_citizen_engine": "WEIGHTED_SCORING (Baseline Normalized Weights + SAW)",
+    "compromise_conflict_engine": "DIRECT_TOPSIS (When conflicting criteria flags are detected or citizen requests balanced compromise)",
+    "advanced_agent_engine": "AHP_TOPSIS (Optional expert postal agent journey for high-ticket / complex retirement planning)",
+    "ground_truth_caveat": "Results are comparative and descriptive based on benchmark scenario trade-offs; no external ground truth exists."
+  }
+}

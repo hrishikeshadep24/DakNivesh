@@ -1,0 +1,102 @@
+{
+  "summaries": [
+    {
+      "strategy_key": "AHP_DERIVED_WEIGHTS",
+      "strategy_name": "AHP-Derived Weights (LLSM)",
+      "sample_size": 177,
+      "mean_top1_agreement": 0.4915,
+      "mean_top3_relevance": 0.3825,
+      "mean_ndcg_at_3": 0.5303,
+      "mean_pairwise_agreement": 0.8829,
+      "mean_perturbation_tau": 0.8687,
+      "profile_differentiation_entropy": 0.9643,
+      "cohort_parity": 0.0,
+      "mean_execution_time_ms": 3.5559,
+      "operational_reliability_rate": 1.0,
+      "composite_score_out_of_100": 73.8,
+      "ci_95_lower": 48.66,
+      "ci_95_upper": 58.18,
+      "rank": 1
+    },
+    {
+      "strategy_key": "DIRECT_USER_WEIGHTS",
+      "strategy_name": "Direct User-Derived Weights",
+      "sample_size": 177,
+      "mean_top1_agreement": 0.4915,
+      "mean_top3_relevance": 0.3825,
+      "mean_ndcg_at_3": 0.5303,
+      "mean_pairwise_agreement": 0.879,
+      "mean_perturbation_tau": 0.8551,
+      "profile_differentiation_entropy": 0.9643,
+      "cohort_parity": 0.0,
+      "mean_execution_time_ms": 3.5182,
+      "operational_reliability_rate": 1.0,
+      "composite_score_out_of_100": 73.5,
+      "ci_95_lower": 48.58,
+      "ci_95_upper": 58.16,
+      "rank": 2
+    },
+    {
+      "strategy_key": "OBJECTIVE_ENTROPY_WEIGHTS",
+      "strategy_name": "Objective Entropy Weights (Extension)",
+      "sample_size": 177,
+      "mean_top1_agreement": 0.0904,
+      "mean_top3_relevance": 0.1814,
+      "mean_ndcg_at_3": 0.1964,
+      "mean_pairwise_agreement": 0.787,
+      "mean_perturbation_tau": 0.998,
+      "profile_differentiation_entropy": 0.9196,
+      "cohort_parity": 0.0,
+      "mean_execution_time_ms": 3.5151,
+      "operational_reliability_rate": 1.0,
+      "composite_score_out_of_100": 68.32,
+      "ci_95_lower": 21.92,
+      "ci_95_upper": 26.98,
+      "rank": 3
+    },
+    {
+      "strategy_key": "EQUAL_WEIGHTS",
+      "strategy_name": "Equal Weights (Uniform 1/n)",
+      "sample_size": 177,
+      "mean_top1_agreement": 0.1977,
+      "mean_top3_relevance": 0.1102,
+      "mean_ndcg_at_3": 0.1733,
+      "mean_pairwise_agreement": 0.7652,
+      "mean_perturbation_tau": 0.9795,
+      "profile_differentiation_entropy": 0.9206,
+      "cohort_parity": 0.0,
+      "mean_execution_time_ms": 3.5221,
+      "operational_reliability_rate": 1.0,
+      "composite_score_out_of_100": 67.89,
+      "ci_95_lower": 21.52,
+      "ci_95_upper": 29.45,
+      "rank": 4
+    }
+  ],
+  "paired_tests": {
+    "DIRECT_USER_WEIGHTS": {
+      "mean_difference": 0.0,
+      "t_statistic": 0.0,
+      "is_statistically_significant": false,
+      "sample_size": 177
+    },
+    "AHP_DERIVED_WEIGHTS": {
+      "mean_difference": 0.0587,
+      "t_statistic": 1.742,
+      "is_statistically_significant": false,
+      "sample_size": 177
+    },
+    "EQUAL_WEIGHTS": {
+      "mean_difference": -27.7242,
+      "t_statistic": -9.6404,
+      "is_statistically_significant": true,
+      "sample_size": 177
+    },
+    "OBJECTIVE_ENTROPY_WEIGHTS": {
+      "mean_difference": -28.7958,
+      "t_statistic": -12.1343,
+      "is_statistically_significant": true,
+      "sample_size": 177
+    }
+  }
+}

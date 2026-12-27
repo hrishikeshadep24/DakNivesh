@@ -1,0 +1,31 @@
+{
+  "manifest_version": "v2.0.0-forensic-audit",
+  "timestamp": "2026-11-02 08:03:03 UTC",
+  "python_version": "3.13.2",
+  "random_seed": 42,
+  "total_scenarios_verified": 177,
+  "cohorts_count": 11,
+  "cohort_distribution": {
+    "CONFLICTING_PRIORITIES": 17,
+    "YOUNG_ACCUMULATOR": 16,
+    "MIDDLE_AGED_BALANCED": 16,
+    "PRE_RETIREE": 16,
+    "SENIOR_REGULAR_INCOME": 16,
+    "PARENT_GIRL_CHILD": 16,
+    "PARENT_GENERAL_CHILD": 16,
+    "RURAL_CITIZEN": 16,
+    "LIQUIDITY_EMERGENCY": 16,
+    "TAX_SAVER_80C": 16,
+    "BOUNDARY_EDGE_CASES": 16
+  },
+  "file_hashes_sha256": {
+    "benchmark_177_scenarios.csv": "37b0a95000c1d2a75f0941c02732d8706ee6cd24df607ef64af1b1de6d87088e",
+    "benchmark_177_scenarios.json": "90cb8cbdff0a5d04f1ec77c9937337712ccfc892d2835c8e22990046cdf791c2",
+    "corrected_metrics_experiment_a.csv": "80c7b3e3988ac2cce96386a2865b508de9ea74e4a2985825dc18b59594304ebd",
+    "corrected_metrics_experiment_a.json": "ebb8a962210f7ee881b79d8d06940a444a63a71dee6027a7f228f501e1ae209a",
+    "corrected_metrics_experiment_b.csv": "e8d953dd969f7e16da84edd160c77b12fe27dcf97ca7e1f3bd6e2e5511e9bcb0",
+    "corrected_metrics_experiment_b.json": "4af3ede0302f7b54db17e1f0b27b16609beb98dbd7c0dd90de0e4bd4a6977be1",
+    "corrected_metrics_experiment_c.csv": "84d2a17f714f2f4a5280236decaf370ff5d527317d7e60e5c145bccef7c626d6",
+    "corrected_metrics_experiment_c.json": "9a39d49f57e9faa06b714798deacf1754da19c73ff15d0a15a3365722f9153af"
+  }
+}

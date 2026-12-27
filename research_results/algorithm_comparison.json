@@ -1,0 +1,1194 @@
+{
+  "selection_evidence": {
+    "evaluation_summary": "Evaluated 50 benchmark scenarios across 4 canonical MCDM configurations. Identified 20 scenarios with methodological winner divergence. Candidate pools distributed across n=1 (7), n=2 (8), n=3..5 (10), and n>=6 (22).",
+    "total_scenarios": 50,
+    "most_stable_algorithm": "WEIGHTED_SCORING",
+    "highest_consensus_algorithm": "WEIGHTED_SCORING",
+    "highest_divergence_algorithm": "AHP_TOPSIS",
+    "notable_methodological_divergences": [
+      {
+        "scenario_id": "SCEN_03_SENIOR_REGULAR_INCOME",
+        "scenario_description": "Senior Citizen Regular Quarterly Income",
+        "candidate_count": 2,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_SCSS",
+          "AHP_WEIGHTED": "PO_SCSS",
+          "DIRECT_TOPSIS": "PO_MIS",
+          "AHP_TOPSIS": "PO_SCSS"
+        },
+        "consensus_winner": "PO_SCSS",
+        "agreement_ratio": 0.75,
+        "divergence_type": "TOPSIS_WINNER_SHIFT",
+        "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_05_TAX_BRACKET_OPTIMIZER",
+        "scenario_description": "Tax Planning Investor Maximizing Section 80C",
+        "candidate_count": 8,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_PPF",
+          "AHP_WEIGHTED": "PO_PPF",
+          "DIRECT_TOPSIS": "PO_NSC",
+          "AHP_TOPSIS": "PO_PPF"
+        },
+        "consensus_winner": "PO_PPF",
+        "agreement_ratio": 0.75,
+        "divergence_type": "TOPSIS_WINNER_SHIFT",
+        "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_06_CAPITAL_PRESERVATION",
+        "scenario_description": "Conservative Investor Prioritizing Capital Safety",
+        "candidate_count": 7,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_TD_3YR",
+          "AHP_WEIGHTED": "PO_TD_3YR",
+          "DIRECT_TOPSIS": "PO_TD_1YR",
+          "AHP_TOPSIS": "PO_TD_1YR"
+        },
+        "consensus_winner": "PO_TD_3YR",
+        "agreement_ratio": 0.5,
+        "divergence_type": "TOPSIS_WINNER_SHIFT",
+        "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_07_HIGH_RETURN_GROWTH",
+        "scenario_description": "Growth Investor Seeking Maximum Available Yield",
+        "candidate_count": 9,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_NSC",
+          "AHP_WEIGHTED": "PO_NSC",
+          "DIRECT_TOPSIS": "PO_TD_5YR",
+          "AHP_TOPSIS": "PO_NSC"
+        },
+        "consensus_winner": "PO_NSC",
+        "agreement_ratio": 0.75,
+        "divergence_type": "TOPSIS_WINNER_SHIFT",
+        "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_08_BALANCED_INVESTOR",
+        "scenario_description": "Balanced Medium-Term Investor",
+        "candidate_count": 6,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_TD_5YR",
+          "AHP_WEIGHTED": "PO_NSC",
+          "DIRECT_TOPSIS": "PO_TD_5YR",
+          "AHP_TOPSIS": "PO_TD_5YR"
+        },
+        "consensus_winner": "PO_TD_5YR",
+        "agreement_ratio": 0.75,
+        "divergence_type": "AHP_WINNER_SHIFT",
+        "explanation": "Analytic Hierarchy Process pairwise weighting altered top winner relative to linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_09_RECURRING_MICRO_SAVER",
+        "scenario_description": "Low-Income Periodic Micro-Saver",
+        "candidate_count": 6,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_TD_5YR",
+          "AHP_WEIGHTED": "PO_TD_5YR",
+          "DIRECT_TOPSIS": "PO_TD_5YR",
+          "AHP_TOPSIS": "PO_RD"
+        },
+        "consensus_winner": "PO_TD_5YR",
+        "agreement_ratio": 0.75,
+        "divergence_type": "JOINT_DIVERGENCE",
+        "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_10_FIXED_TERM_PLANNER",
+        "scenario_description": "Fixed Horizon 3-Year Time Deposit Planner",
+        "candidate_count": 6,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_NSC",
+          "AHP_WEIGHTED": "PO_NSC",
+          "DIRECT_TOPSIS": "PO_TD_5YR",
+          "AHP_TOPSIS": "PO_NSC"
+        },
+        "consensus_winner": "PO_NSC",
+        "agreement_ratio": 0.75,
+        "divergence_type": "TOPSIS_WINNER_SHIFT",
+        "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_13_FEMALE_MSSC_SAVER",
+        "scenario_description": "Female Citizen Exploring Mahila Samman Savings Certificate",
+        "candidate_count": 6,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_TD_5YR",
+          "AHP_WEIGHTED": "PO_NSC",
+          "DIRECT_TOPSIS": "PO_TD_5YR",
+          "AHP_TOPSIS": "PO_NSC"
+        },
+        "consensus_winner": "PO_TD_5YR",
+        "agreement_ratio": 0.5,
+        "divergence_type": "AHP_WINNER_SHIFT",
+        "explanation": "Analytic Hierarchy Process pairwise weighting altered top winner relative to linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_14_CONFLICTING_YIELD_LIQUIDITY",
+        "scenario_description": "Investor with Conflicting High-Yield and High-Liquidity Needs",
+        "candidate_count": 3,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_TD_3YR",
+          "AHP_WEIGHTED": "PO_TD_3YR",
+          "DIRECT_TOPSIS": "PO_TD_1YR",
+          "AHP_TOPSIS": "PO_TD_1YR"
+        },
+        "consensus_winner": "PO_TD_3YR",
+        "agreement_ratio": 0.5,
+        "divergence_type": "TOPSIS_WINNER_SHIFT",
+        "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_17_SOVEREIGN_SAFETY_ABSOLUTE",
+        "scenario_description": "Elderly Saver Seeking Complete Sovereign Capital Preservation",
+        "candidate_count": 8,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_SCSS",
+          "AHP_WEIGHTED": "PO_SCSS",
+          "DIRECT_TOPSIS": "PO_TD_3YR",
+          "AHP_TOPSIS": "PO_TD_1YR"
+        },
+        "consensus_winner": "PO_SCSS",
+        "agreement_ratio": 0.5,
+        "divergence_type": "TOPSIS_WINNER_SHIFT",
+        "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_19_NRI_EXCLUSION_TEST",
+        "scenario_description": "Non-Resident Indian (NRI) Statutory Exclusion Test",
+        "candidate_count": 0,
+        "winners_by_algorithm": {},
+        "consensus_winner": null,
+        "agreement_ratio": 0.0,
+        "divergence_type": "JOINT_DIVERGENCE",
+        "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_23_SSA_BOY_CHILD_INELIGIBLE",
+        "scenario_description": "Parent Investing for Son Higher Education",
+        "candidate_count": 4,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_PPF",
+          "DIRECT_TOPSIS": "PO_NSC"
+        },
+        "consensus_winner": "PO_PPF",
+        "agreement_ratio": 0.5,
+        "divergence_type": "JOINT_DIVERGENCE",
+        "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_34_RURAL_FARMER_SAVINGS",
+        "scenario_description": "Rural Farmer Post-Harvest Capital Preservation",
+        "candidate_count": 7,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_TD_3YR",
+          "DIRECT_TOPSIS": "PO_TD_1YR"
+        },
+        "consensus_winner": "PO_TD_3YR",
+        "agreement_ratio": 0.5,
+        "divergence_type": "JOINT_DIVERGENCE",
+        "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_38_HIGH_NET_WORTH_TAX_SAVER",
+        "scenario_description": "High-Bracket Professional 80C Optimization",
+        "candidate_count": 6,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_PPF",
+          "DIRECT_TOPSIS": "PO_NSC"
+        },
+        "consensus_winner": "PO_PPF",
+        "agreement_ratio": 0.5,
+        "divergence_type": "JOINT_DIVERGENCE",
+        "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_41_CONFLICT_TAX_SAVING_SHORT_HORIZON",
+        "scenario_description": "Conflicting Goal: 80C Tax Saving with Short Horizon",
+        "candidate_count": 0,
+        "winners_by_algorithm": {},
+        "consensus_winner": null,
+        "agreement_ratio": 0.0,
+        "divergence_type": "JOINT_DIVERGENCE",
+        "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_43_CONFLICT_HIGH_RETURN_MAX_SAFETY",
+        "scenario_description": "Extreme Equal Priorities: 100% Return and 100% Safety",
+        "candidate_count": 6,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_TD_5YR",
+          "DIRECT_TOPSIS": "PO_TD_3YR"
+        },
+        "consensus_winner": "PO_TD_5YR",
+        "agreement_ratio": 0.5,
+        "divergence_type": "JOINT_DIVERGENCE",
+        "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_44_CONFLICT_LONG_HORIZON_MAX_LIQUIDITY",
+        "scenario_description": "Conflicting Goal: Long-Term Horizon with Immediate Liquidity",
+        "candidate_count": 5,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_TD_1YR",
+          "DIRECT_TOPSIS": "PO_TD_3YR"
+        },
+        "consensus_winner": "PO_TD_1YR",
+        "agreement_ratio": 0.5,
+        "divergence_type": "JOINT_DIVERGENCE",
+        "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_45_MINIMAL_AGE_AND_GOAL_ONLY",
+        "scenario_description": "Minimal Input Journey: Age and Primary Goal Only",
+        "candidate_count": 9,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_PPF",
+          "DIRECT_TOPSIS": "PO_TD_5YR"
+        },
+        "consensus_winner": "PO_PPF",
+        "agreement_ratio": 0.5,
+        "divergence_type": "JOINT_DIVERGENCE",
+        "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_46_MINIMAL_AGE_GOAL_AMOUNT_ONLY",
+        "scenario_description": "Minimal Input with Investment Amount",
+        "candidate_count": 8,
+        "winners_by_algorithm": {
+          "WEIGHTED_SCORING": "PO_PPF",
+          "DIRECT_TOPSIS": "PO_TD_5YR"
+        },
+        "consensus_winner": "PO_PPF",
+        "agreement_ratio": 0.5,
+        "divergence_type": "JOINT_DIVERGENCE",
+        "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+      },
+      {
+        "scenario_id": "SCEN_49_ZERO_PREFERENCE_WEIGHTS",
+        "scenario_description": "Degenerate All-Zero Preference Weight Inputs",
+        "candidate_count": 0,
+        "winners_by_algorithm": {},
+        "consensus_winner": null,
+        "agreement_ratio": 0.0,
+        "divergence_type": "JOINT_DIVERGENCE",
+        "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+      }
+    ],
+    "operational_complexity_notes": {
+      "WEIGHTED_SCORING": "O(m*n) linear additive computation; zero cognitive elicitation burden; intuitive percentage scores.",
+      "AHP_WEIGHTED": "Requires O(p^2) reciprocal pairwise comparisons; enforces Saaty CR <= 0.10; inoperable when judgments are missing.",
+      "DIRECT_TOPSIS": "O(m*n) Euclidean normalization and distance computation; handles non-linear trade-offs; exhibits candidate-set dependence.",
+      "AHP_TOPSIS": "Full multi-criteria pipeline combining rigorous pairwise weighting with compromise ideal-distance ranking; highest operational complexity."
+    },
+    "ground_truth_limitation_notice": "There is currently no external ground truth proving that any one algorithm is 'correct'. All metrics reflect empirical stability, consensus, and sensitivity across defined cohorts.",
+    "production_strategy_recommendation": "The benchmark evidence supports BASELINE_WEIGHTED + WEIGHTED_SCORING as the preferred production strategy under the evaluated scenarios and assumptions. It provides 100% scenario applicability, zero citizen elicitation burden, high transparency for auditability, and strong stability."
+  },
+  "candidate_pool_distribution": {
+    "n=0": 3,
+    "n=1": 7,
+    "n=2": 8,
+    "n=3..5": 10,
+    "n>=6": 22
+  },
+  "divergence_cases": [
+    {
+      "scenario_id": "SCEN_01_YOUNG_ACCUMULATOR",
+      "scenario_description": "Young Professional Long-Term Wealth Accumulator",
+      "candidate_count": 4,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_PPF",
+        "AHP_WEIGHTED": "PO_PPF",
+        "DIRECT_TOPSIS": "PO_PPF",
+        "AHP_TOPSIS": "PO_PPF"
+      },
+      "consensus_winner": "PO_PPF",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_02_GIRL_CHILD_EDUCATION",
+      "scenario_description": "Parent Saving for 4-Year-Old Girl Child",
+      "candidate_count": 4,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_SSA",
+        "AHP_WEIGHTED": "PO_SSA",
+        "DIRECT_TOPSIS": "PO_SSA",
+        "AHP_TOPSIS": "PO_SSA"
+      },
+      "consensus_winner": "PO_SSA",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_03_SENIOR_REGULAR_INCOME",
+      "scenario_description": "Senior Citizen Regular Quarterly Income",
+      "candidate_count": 2,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_SCSS",
+        "AHP_WEIGHTED": "PO_SCSS",
+        "DIRECT_TOPSIS": "PO_MIS",
+        "AHP_TOPSIS": "PO_SCSS"
+      },
+      "consensus_winner": "PO_SCSS",
+      "agreement_ratio": 0.75,
+      "divergence_type": "TOPSIS_WINNER_SHIFT",
+      "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_04_EMERGENCY_LIQUIDITY",
+      "scenario_description": "Emergency Fund Saver with High Liquidity Need",
+      "candidate_count": 1,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_SB",
+        "AHP_WEIGHTED": "PO_SB",
+        "DIRECT_TOPSIS": "PO_SB",
+        "AHP_TOPSIS": "PO_SB"
+      },
+      "consensus_winner": "PO_SB",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_05_TAX_BRACKET_OPTIMIZER",
+      "scenario_description": "Tax Planning Investor Maximizing Section 80C",
+      "candidate_count": 8,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_PPF",
+        "AHP_WEIGHTED": "PO_PPF",
+        "DIRECT_TOPSIS": "PO_NSC",
+        "AHP_TOPSIS": "PO_PPF"
+      },
+      "consensus_winner": "PO_PPF",
+      "agreement_ratio": 0.75,
+      "divergence_type": "TOPSIS_WINNER_SHIFT",
+      "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_06_CAPITAL_PRESERVATION",
+      "scenario_description": "Conservative Investor Prioritizing Capital Safety",
+      "candidate_count": 7,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_TD_3YR",
+        "AHP_WEIGHTED": "PO_TD_3YR",
+        "DIRECT_TOPSIS": "PO_TD_1YR",
+        "AHP_TOPSIS": "PO_TD_1YR"
+      },
+      "consensus_winner": "PO_TD_3YR",
+      "agreement_ratio": 0.5,
+      "divergence_type": "TOPSIS_WINNER_SHIFT",
+      "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_07_HIGH_RETURN_GROWTH",
+      "scenario_description": "Growth Investor Seeking Maximum Available Yield",
+      "candidate_count": 9,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_NSC",
+        "AHP_WEIGHTED": "PO_NSC",
+        "DIRECT_TOPSIS": "PO_TD_5YR",
+        "AHP_TOPSIS": "PO_NSC"
+      },
+      "consensus_winner": "PO_NSC",
+      "agreement_ratio": 0.75,
+      "divergence_type": "TOPSIS_WINNER_SHIFT",
+      "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_08_BALANCED_INVESTOR",
+      "scenario_description": "Balanced Medium-Term Investor",
+      "candidate_count": 6,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_TD_5YR",
+        "AHP_WEIGHTED": "PO_NSC",
+        "DIRECT_TOPSIS": "PO_TD_5YR",
+        "AHP_TOPSIS": "PO_TD_5YR"
+      },
+      "consensus_winner": "PO_TD_5YR",
+      "agreement_ratio": 0.75,
+      "divergence_type": "AHP_WINNER_SHIFT",
+      "explanation": "Analytic Hierarchy Process pairwise weighting altered top winner relative to linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_09_RECURRING_MICRO_SAVER",
+      "scenario_description": "Low-Income Periodic Micro-Saver",
+      "candidate_count": 6,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_TD_5YR",
+        "AHP_WEIGHTED": "PO_TD_5YR",
+        "DIRECT_TOPSIS": "PO_TD_5YR",
+        "AHP_TOPSIS": "PO_RD"
+      },
+      "consensus_winner": "PO_TD_5YR",
+      "agreement_ratio": 0.75,
+      "divergence_type": "JOINT_DIVERGENCE",
+      "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_10_FIXED_TERM_PLANNER",
+      "scenario_description": "Fixed Horizon 3-Year Time Deposit Planner",
+      "candidate_count": 6,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_NSC",
+        "AHP_WEIGHTED": "PO_NSC",
+        "DIRECT_TOPSIS": "PO_TD_5YR",
+        "AHP_TOPSIS": "PO_NSC"
+      },
+      "consensus_winner": "PO_NSC",
+      "agreement_ratio": 0.75,
+      "divergence_type": "TOPSIS_WINNER_SHIFT",
+      "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_11_RURAL_LIFE_INSURANCE",
+      "scenario_description": "Rural Citizen Seeking Life Cover & Savings",
+      "candidate_count": 12,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "RPLI_GRAM_PRIYA",
+        "AHP_WEIGHTED": "RPLI_GRAM_PRIYA",
+        "DIRECT_TOPSIS": "RPLI_GRAM_PRIYA",
+        "AHP_TOPSIS": "RPLI_GRAM_PRIYA"
+      },
+      "consensus_winner": "RPLI_GRAM_PRIYA",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_12_UNSPECIFIED_PREFERENCES",
+      "scenario_description": "Citizen with Unspecified Explicit Preferences",
+      "candidate_count": 6,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_TD_5YR",
+        "DIRECT_TOPSIS": "PO_TD_5YR"
+      },
+      "consensus_winner": "PO_TD_5YR",
+      "agreement_ratio": 1.0,
+      "divergence_type": "RANK_ONLY_SHIFT",
+      "explanation": "All applicable algorithms agreed on top winner, but lower candidate ordinal ranks shifted."
+    },
+    {
+      "scenario_id": "SCEN_13_FEMALE_MSSC_SAVER",
+      "scenario_description": "Female Citizen Exploring Mahila Samman Savings Certificate",
+      "candidate_count": 6,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_TD_5YR",
+        "AHP_WEIGHTED": "PO_NSC",
+        "DIRECT_TOPSIS": "PO_TD_5YR",
+        "AHP_TOPSIS": "PO_NSC"
+      },
+      "consensus_winner": "PO_TD_5YR",
+      "agreement_ratio": 0.5,
+      "divergence_type": "AHP_WINNER_SHIFT",
+      "explanation": "Analytic Hierarchy Process pairwise weighting altered top winner relative to linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_14_CONFLICTING_YIELD_LIQUIDITY",
+      "scenario_description": "Investor with Conflicting High-Yield and High-Liquidity Needs",
+      "candidate_count": 3,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_TD_3YR",
+        "AHP_WEIGHTED": "PO_TD_3YR",
+        "DIRECT_TOPSIS": "PO_TD_1YR",
+        "AHP_TOPSIS": "PO_TD_1YR"
+      },
+      "consensus_winner": "PO_TD_3YR",
+      "agreement_ratio": 0.5,
+      "divergence_type": "TOPSIS_WINNER_SHIFT",
+      "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_15_DEFENSE_VETERAN_INCOME",
+      "scenario_description": "Defense Retiree (Age 52) Utilizing SCSS Defense Exception",
+      "candidate_count": 1,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_SCSS",
+        "AHP_WEIGHTED": "PO_SCSS",
+        "DIRECT_TOPSIS": "PO_SCSS",
+        "AHP_TOPSIS": "PO_SCSS"
+      },
+      "consensus_winner": "PO_SCSS",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_16_INDIFFERENT_UNIFORM_PREF",
+      "scenario_description": "Citizen with Uniform Weights Across All Criteria",
+      "candidate_count": 2,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_TD_5YR",
+        "AHP_WEIGHTED": "PO_TD_5YR",
+        "DIRECT_TOPSIS": "PO_TD_5YR",
+        "AHP_TOPSIS": "PO_TD_5YR"
+      },
+      "consensus_winner": "PO_TD_5YR",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_17_SOVEREIGN_SAFETY_ABSOLUTE",
+      "scenario_description": "Elderly Saver Seeking Complete Sovereign Capital Preservation",
+      "candidate_count": 8,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_SCSS",
+        "AHP_WEIGHTED": "PO_SCSS",
+        "DIRECT_TOPSIS": "PO_TD_3YR",
+        "AHP_TOPSIS": "PO_TD_1YR"
+      },
+      "consensus_winner": "PO_SCSS",
+      "agreement_ratio": 0.5,
+      "divergence_type": "TOPSIS_WINNER_SHIFT",
+      "explanation": "TOPSIS Euclidean compromise distance altered top winner relative to linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_18_GOV_EMPLOYEE_PROTECTION",
+      "scenario_description": "Government Employee Long-Term Protection & Wealth",
+      "candidate_count": 4,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_PPF",
+        "AHP_WEIGHTED": "PO_PPF",
+        "DIRECT_TOPSIS": "PO_PPF",
+        "AHP_TOPSIS": "PO_PPF"
+      },
+      "consensus_winner": "PO_PPF",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_19_NRI_EXCLUSION_TEST",
+      "scenario_description": "Non-Resident Indian (NRI) Statutory Exclusion Test",
+      "candidate_count": 0,
+      "winners_by_algorithm": {},
+      "consensus_winner": null,
+      "agreement_ratio": 0.0,
+      "divergence_type": "JOINT_DIVERGENCE",
+      "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_20_PMSBY_AGE_70_BOUNDARY",
+      "scenario_description": "Senior Citizen Aged Exactly 70 (PMSBY Boundary)",
+      "candidate_count": 1,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "SOC_SEC_PMSBY",
+        "DIRECT_TOPSIS": "SOC_SEC_PMSBY"
+      },
+      "consensus_winner": "SOC_SEC_PMSBY",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_21_SSA_EXACT_AGE_10_BOUNDARY",
+      "scenario_description": "Parent of Girl Child Aged Exactly 10 (SSA Boundary)",
+      "candidate_count": 5,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_SSA",
+        "DIRECT_TOPSIS": "PO_SSA"
+      },
+      "consensus_winner": "PO_SSA",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_22_SSA_AGE_11_INELIGIBLE",
+      "scenario_description": "Parent of Girl Child Aged 11 (SSA Exclusion)",
+      "candidate_count": 4,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_NSC",
+        "DIRECT_TOPSIS": "PO_NSC"
+      },
+      "consensus_winner": "PO_NSC",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_23_SSA_BOY_CHILD_INELIGIBLE",
+      "scenario_description": "Parent Investing for Son Higher Education",
+      "candidate_count": 4,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_PPF",
+        "DIRECT_TOPSIS": "PO_NSC"
+      },
+      "consensus_winner": "PO_PPF",
+      "agreement_ratio": 0.5,
+      "divergence_type": "JOINT_DIVERGENCE",
+      "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_24_SCSS_AGE_59_INELIGIBLE_NORMAL",
+      "scenario_description": "Pre-Senior (Age 59) Ineligible for SCSS Under Normal Rules",
+      "candidate_count": 1,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_MIS",
+        "DIRECT_TOPSIS": "PO_MIS"
+      },
+      "consensus_winner": "PO_MIS",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_25_SCSS_AGE_55_VRS_ELIGIBLE",
+      "scenario_description": "VRS Retiree (Age 56) Eligible for SCSS",
+      "candidate_count": 2,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_SCSS",
+        "DIRECT_TOPSIS": "PO_SCSS"
+      },
+      "consensus_winner": "PO_SCSS",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_26_SCSS_AGE_54_VRS_INELIGIBLE",
+      "scenario_description": "VRS Retiree (Age 54) Ineligible for SCSS",
+      "candidate_count": 2,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_SCSS",
+        "DIRECT_TOPSIS": "PO_SCSS"
+      },
+      "consensus_winner": "PO_SCSS",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_27_PLI_PRIVATE_SECTOR_INELIGIBLE",
+      "scenario_description": "Private Sector Employee Ineligible for Postal Life Insurance",
+      "candidate_count": 2,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "SOC_SEC_PMJJBY",
+        "DIRECT_TOPSIS": "SOC_SEC_PMJJBY"
+      },
+      "consensus_winner": "SOC_SEC_PMJJBY",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_28_RPLI_URBAN_INELIGIBLE",
+      "scenario_description": "Urban Citizen Ineligible for Rural Postal Life Insurance",
+      "candidate_count": 2,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "SOC_SEC_PMJJBY",
+        "DIRECT_TOPSIS": "SOC_SEC_PMJJBY"
+      },
+      "consensus_winner": "SOC_SEC_PMJJBY",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_29_BAL_JEEVAN_NO_CHILD_INELIGIBLE",
+      "scenario_description": "Childless Government Employee Ineligible for Bal Jeevan",
+      "candidate_count": 7,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PLI_SANTOSH",
+        "DIRECT_TOPSIS": "PLI_SANTOSH"
+      },
+      "consensus_winner": "PLI_SANTOSH",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_30_BAL_JEEVAN_QUALIFYING_CHILD",
+      "scenario_description": "Government Parent with 8-Year-Old Child Eligible for Bal Jeevan",
+      "candidate_count": 8,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PLI_BAL_JEEVAN_BIMA",
+        "DIRECT_TOPSIS": "PLI_BAL_JEEVAN_BIMA"
+      },
+      "consensus_winner": "PLI_BAL_JEEVAN_BIMA",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_31_BAL_JEEVAN_CHILD_OVERAGE",
+      "scenario_description": "Parent of 21-Year-Old Dependent Ineligible for Bal Jeevan",
+      "candidate_count": 7,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PLI_SANTOSH",
+        "DIRECT_TOPSIS": "PLI_SANTOSH"
+      },
+      "consensus_winner": "PLI_SANTOSH",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_32_APY_TAX_PAYER_EXCLUSION",
+      "scenario_description": "Income Tax Payer Excluded from Atal Pension Yojana",
+      "candidate_count": 4,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_PPF",
+        "DIRECT_TOPSIS": "PO_PPF"
+      },
+      "consensus_winner": "PO_PPF",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_33_STUDENT_YOUNG_SAVER",
+      "scenario_description": "College Student Low-Capital Flexible Saver",
+      "candidate_count": 3,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_TD_1YR",
+        "DIRECT_TOPSIS": "PO_TD_1YR"
+      },
+      "consensus_winner": "PO_TD_1YR",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_34_RURAL_FARMER_SAVINGS",
+      "scenario_description": "Rural Farmer Post-Harvest Capital Preservation",
+      "candidate_count": 7,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_TD_3YR",
+        "DIRECT_TOPSIS": "PO_TD_1YR"
+      },
+      "consensus_winner": "PO_TD_3YR",
+      "agreement_ratio": 0.5,
+      "divergence_type": "JOINT_DIVERGENCE",
+      "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_35_SELF_EMPLOYED_MICRO_ENTREPRENEUR",
+      "scenario_description": "Self-Employed Informal Micro-Entrepreneur",
+      "candidate_count": 2,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_PPF",
+        "DIRECT_TOPSIS": "PO_PPF"
+      },
+      "consensus_winner": "PO_PPF",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_36_SUPER_SENIOR_CAPITAL_SAFETY",
+      "scenario_description": "Super Senior Citizen (Age 78) Capital Safety & Payout",
+      "candidate_count": 1,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_SCSS",
+        "DIRECT_TOPSIS": "PO_SCSS"
+      },
+      "consensus_winner": "PO_SCSS",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_37_PRE_RETIREMENT_CONSOLIDATION",
+      "scenario_description": "Pre-Retirement Asset Consolidation (Age 57)",
+      "candidate_count": 7,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_NSC",
+        "DIRECT_TOPSIS": "PO_NSC"
+      },
+      "consensus_winner": "PO_NSC",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_38_HIGH_NET_WORTH_TAX_SAVER",
+      "scenario_description": "High-Bracket Professional 80C Optimization",
+      "candidate_count": 6,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_PPF",
+        "DIRECT_TOPSIS": "PO_NSC"
+      },
+      "consensus_winner": "PO_PPF",
+      "agreement_ratio": 0.5,
+      "divergence_type": "JOINT_DIVERGENCE",
+      "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_39_MODERATE_INCOME_FAMILY_EMERGENCY",
+      "scenario_description": "Family Emergency Reserve Builder",
+      "candidate_count": 1,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_SB",
+        "DIRECT_TOPSIS": "PO_SB"
+      },
+      "consensus_winner": "PO_SB",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_40_MIDDLE_AGED_WEALTH_BUILDER",
+      "scenario_description": "Mid-Career Compounding Wealth Builder",
+      "candidate_count": 7,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_NSC",
+        "DIRECT_TOPSIS": "PO_NSC"
+      },
+      "consensus_winner": "PO_NSC",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_41_CONFLICT_TAX_SAVING_SHORT_HORIZON",
+      "scenario_description": "Conflicting Goal: 80C Tax Saving with Short Horizon",
+      "candidate_count": 0,
+      "winners_by_algorithm": {},
+      "consensus_winner": null,
+      "agreement_ratio": 0.0,
+      "divergence_type": "JOINT_DIVERGENCE",
+      "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_42_CONFLICT_REGULAR_INCOME_GROWTH",
+      "scenario_description": "Conflicting Goal: Regular Income with High Long-Term Growth",
+      "candidate_count": 1,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_MIS",
+        "DIRECT_TOPSIS": "PO_MIS"
+      },
+      "consensus_winner": "PO_MIS",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_43_CONFLICT_HIGH_RETURN_MAX_SAFETY",
+      "scenario_description": "Extreme Equal Priorities: 100% Return and 100% Safety",
+      "candidate_count": 6,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_TD_5YR",
+        "DIRECT_TOPSIS": "PO_TD_3YR"
+      },
+      "consensus_winner": "PO_TD_5YR",
+      "agreement_ratio": 0.5,
+      "divergence_type": "JOINT_DIVERGENCE",
+      "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_44_CONFLICT_LONG_HORIZON_MAX_LIQUIDITY",
+      "scenario_description": "Conflicting Goal: Long-Term Horizon with Immediate Liquidity",
+      "candidate_count": 5,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_TD_1YR",
+        "DIRECT_TOPSIS": "PO_TD_3YR"
+      },
+      "consensus_winner": "PO_TD_1YR",
+      "agreement_ratio": 0.5,
+      "divergence_type": "JOINT_DIVERGENCE",
+      "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_45_MINIMAL_AGE_AND_GOAL_ONLY",
+      "scenario_description": "Minimal Input Journey: Age and Primary Goal Only",
+      "candidate_count": 9,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_PPF",
+        "DIRECT_TOPSIS": "PO_TD_5YR"
+      },
+      "consensus_winner": "PO_PPF",
+      "agreement_ratio": 0.5,
+      "divergence_type": "JOINT_DIVERGENCE",
+      "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_46_MINIMAL_AGE_GOAL_AMOUNT_ONLY",
+      "scenario_description": "Minimal Input with Investment Amount",
+      "candidate_count": 8,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_PPF",
+        "DIRECT_TOPSIS": "PO_TD_5YR"
+      },
+      "consensus_winner": "PO_PPF",
+      "agreement_ratio": 0.5,
+      "divergence_type": "JOINT_DIVERGENCE",
+      "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_47_UNKNOWN_RESIDENCY_ASSUMPTION",
+      "scenario_description": "Citizen with Unknown Residency Status (Assumption Path)",
+      "candidate_count": 6,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_NSC",
+        "DIRECT_TOPSIS": "PO_NSC"
+      },
+      "consensus_winner": "PO_NSC",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_48_RURAL_PARENT_CHILD_INSURANCE",
+      "scenario_description": "Rural Parent Seeking Children Insurance (Gram Bal Jeevan)",
+      "candidate_count": 14,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "RPLI_BAL_JEEVAN_BIMA",
+        "DIRECT_TOPSIS": "RPLI_BAL_JEEVAN_BIMA"
+      },
+      "consensus_winner": "RPLI_BAL_JEEVAN_BIMA",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    },
+    {
+      "scenario_id": "SCEN_49_ZERO_PREFERENCE_WEIGHTS",
+      "scenario_description": "Degenerate All-Zero Preference Weight Inputs",
+      "candidate_count": 0,
+      "winners_by_algorithm": {},
+      "consensus_winner": null,
+      "agreement_ratio": 0.0,
+      "divergence_type": "JOINT_DIVERGENCE",
+      "explanation": "Both AHP preference weighting and TOPSIS compromise ranking diverged from linear baseline."
+    },
+    {
+      "scenario_id": "SCEN_50_EXTREME_CAPITAL_SCALE",
+      "scenario_description": "Senior Citizen with \u20b950 Lakh Capital (Deposit Cap Test)",
+      "candidate_count": 2,
+      "winners_by_algorithm": {
+        "WEIGHTED_SCORING": "PO_SCSS",
+        "DIRECT_TOPSIS": "PO_SCSS"
+      },
+      "consensus_winner": "PO_SCSS",
+      "agreement_ratio": 1.0,
+      "divergence_type": "UNIVERSAL_AGREEMENT",
+      "explanation": "All applicable algorithms produced identical top winner and identical candidate ranking."
+    }
+  ],
+  "aggregate_metrics": {
+    "WEIGHTED_SCORING": {
+      "algorithm_key": "WEIGHTED_SCORING",
+      "algorithm_name": "Weighted Scoring (Baseline Linear)",
+      "total_scenarios_evaluated": 50,
+      "applicable_scenarios_count": 50,
+      "applicability_rate": 1.0,
+      "winner_counts": {
+        "PO_PPF": 9,
+        "PO_SSA": 2,
+        "PO_SCSS": 7,
+        "PO_SB": 2,
+        "PO_TD_3YR": 3,
+        "PO_NSC": 6,
+        "PO_TD_5YR": 6,
+        "RPLI_GRAM_PRIYA": 1,
+        "SOC_SEC_PMSBY": 1,
+        "PO_MIS": 2,
+        "SOC_SEC_PMJJBY": 2,
+        "PLI_SANTOSH": 2,
+        "PLI_BAL_JEEVAN_BIMA": 1,
+        "PO_TD_1YR": 2,
+        "RPLI_BAL_JEEVAN_BIMA": 1
+      },
+      "winner_frequencies": {
+        "PO_PPF": 0.18,
+        "PO_SSA": 0.04,
+        "PO_SCSS": 0.14,
+        "PO_SB": 0.04,
+        "PO_TD_3YR": 0.06,
+        "PO_NSC": 0.12,
+        "PO_TD_5YR": 0.12,
+        "RPLI_GRAM_PRIYA": 0.02,
+        "SOC_SEC_PMSBY": 0.02,
+        "PO_MIS": 0.04,
+        "SOC_SEC_PMJJBY": 0.04,
+        "PLI_SANTOSH": 0.04,
+        "PLI_BAL_JEEVAN_BIMA": 0.02,
+        "PO_TD_1YR": 0.04,
+        "RPLI_BAL_JEEVAN_BIMA": 0.02
+      },
+      "consensus_agreement_count": 47,
+      "consensus_agreement_rate": 0.94,
+      "disagreement_count": 0,
+      "disagreement_rate": 0.0,
+      "sensitivity_evaluations_count": 176,
+      "winner_stability_rate": 0.9432,
+      "full_ranking_stability_rate": 0.8807,
+      "rank_changed_winner_unchanged_rate": 0.0625,
+      "winner_changed_rate": 0.0568,
+      "mean_rank_displacement_under_perturbation": 0.0468,
+      "median_rank_displacement_under_perturbation": 0.0,
+      "average_rank_of_consensus_winner": 1.0,
+      "average_rank_all_candidates": 3.869,
+      "median_rank_all_candidates": 3.0,
+      "mean_spearman_valid_n": 0.9117,
+      "mean_kendall_valid_n": 0.8674,
+      "mean_top3_jaccard": 0.9429,
+      "input_burden": "LOW",
+      "interpretability": "HIGH",
+      "computational_complexity": "O(m*n)"
+    },
+    "AHP_WEIGHTED": {
+      "algorithm_key": "AHP_WEIGHTED",
+      "algorithm_name": "AHP + Weighted Scoring",
+      "total_scenarios_evaluated": 50,
+      "applicable_scenarios_count": 17,
+      "applicability_rate": 0.34,
+      "winner_counts": {
+        "PO_PPF": 3,
+        "PO_SSA": 1,
+        "PO_SCSS": 3,
+        "PO_SB": 1,
+        "PO_TD_3YR": 2,
+        "PO_NSC": 4,
+        "PO_TD_5YR": 2,
+        "RPLI_GRAM_PRIYA": 1
+      },
+      "winner_frequencies": {
+        "PO_PPF": 0.1765,
+        "PO_SSA": 0.0588,
+        "PO_SCSS": 0.1765,
+        "PO_SB": 0.0588,
+        "PO_TD_3YR": 0.1176,
+        "PO_NSC": 0.2353,
+        "PO_TD_5YR": 0.1176,
+        "RPLI_GRAM_PRIYA": 0.0588
+      },
+      "consensus_agreement_count": 15,
+      "consensus_agreement_rate": 0.8824,
+      "disagreement_count": 2,
+      "disagreement_rate": 0.1176,
+      "sensitivity_evaluations_count": 68,
+      "winner_stability_rate": 0.8529,
+      "full_ranking_stability_rate": 0.7794,
+      "rank_changed_winner_unchanged_rate": 0.0735,
+      "winner_changed_rate": 0.1471,
+      "mean_rank_displacement_under_perturbation": 0.2855,
+      "median_rank_displacement_under_perturbation": 0.0,
+      "average_rank_of_consensus_winner": 1.1176,
+      "average_rank_all_candidates": 3.9438,
+      "median_rank_all_candidates": 3.0,
+      "mean_spearman_valid_n": 0.9152,
+      "mean_kendall_valid_n": 0.8594,
+      "mean_top3_jaccard": 0.9314,
+      "input_burden": "HIGH",
+      "interpretability": "MEDIUM",
+      "computational_complexity": "O(m*n + p^2)"
+    },
+    "DIRECT_TOPSIS": {
+      "algorithm_key": "DIRECT_TOPSIS",
+      "algorithm_name": "Direct TOPSIS",
+      "total_scenarios_evaluated": 50,
+      "applicable_scenarios_count": 50,
+      "applicability_rate": 1.0,
+      "winner_counts": {
+        "PO_PPF": 4,
+        "PO_SSA": 2,
+        "PO_MIS": 3,
+        "PO_SB": 2,
+        "PO_NSC": 7,
+        "PO_TD_1YR": 4,
+        "PO_TD_5YR": 9,
+        "RPLI_GRAM_PRIYA": 1,
+        "PO_SCSS": 5,
+        "PO_TD_3YR": 3,
+        "SOC_SEC_PMSBY": 1,
+        "SOC_SEC_PMJJBY": 2,
+        "PLI_SANTOSH": 2,
+        "PLI_BAL_JEEVAN_BIMA": 1,
+        "RPLI_BAL_JEEVAN_BIMA": 1
+      },
+      "winner_frequencies": {
+        "PO_PPF": 0.08,
+        "PO_SSA": 0.04,
+        "PO_MIS": 0.06,
+        "PO_SB": 0.04,
+        "PO_NSC": 0.14,
+        "PO_TD_1YR": 0.08,
+        "PO_TD_5YR": 0.18,
+        "RPLI_GRAM_PRIYA": 0.02,
+        "PO_SCSS": 0.1,
+        "PO_TD_3YR": 0.06,
+        "SOC_SEC_PMSBY": 0.02,
+        "SOC_SEC_PMJJBY": 0.04,
+        "PLI_SANTOSH": 0.04,
+        "PLI_BAL_JEEVAN_BIMA": 0.02,
+        "RPLI_BAL_JEEVAN_BIMA": 0.02
+      },
+      "consensus_agreement_count": 33,
+      "consensus_agreement_rate": 0.66,
+      "disagreement_count": 14,
+      "disagreement_rate": 0.28,
+      "sensitivity_evaluations_count": 176,
+      "winner_stability_rate": 0.9091,
+      "full_ranking_stability_rate": 0.767,
+      "rank_changed_winner_unchanged_rate": 0.142,
+      "winner_changed_rate": 0.0909,
+      "mean_rank_displacement_under_perturbation": 0.0995,
+      "median_rank_displacement_under_perturbation": 0.0,
+      "average_rank_of_consensus_winner": 1.4468,
+      "average_rank_all_candidates": 3.869,
+      "median_rank_all_candidates": 3.0,
+      "mean_spearman_valid_n": 0.9147,
+      "mean_kendall_valid_n": 0.8589,
+      "mean_top3_jaccard": 0.9464,
+      "input_burden": "LOW",
+      "interpretability": "MEDIUM",
+      "computational_complexity": "O(m*n)"
+    },
+    "AHP_TOPSIS": {
+      "algorithm_key": "AHP_TOPSIS",
+      "algorithm_name": "AHP + TOPSIS (Integrated MCDM)",
+      "total_scenarios_evaluated": 50,
+      "applicable_scenarios_count": 17,
+      "applicability_rate": 0.34,
+      "winner_counts": {
+        "PO_PPF": 3,
+        "PO_SSA": 1,
+        "PO_SCSS": 2,
+        "PO_SB": 1,
+        "PO_TD_1YR": 3,
+        "PO_NSC": 3,
+        "PO_TD_5YR": 2,
+        "PO_RD": 1,
+        "RPLI_GRAM_PRIYA": 1
+      },
+      "winner_frequencies": {
+        "PO_PPF": 0.1765,
+        "PO_SSA": 0.0588,
+        "PO_SCSS": 0.1176,
+        "PO_SB": 0.0588,
+        "PO_TD_1YR": 0.1765,
+        "PO_NSC": 0.1765,
+        "PO_TD_5YR": 0.1176,
+        "PO_RD": 0.0588,
+        "RPLI_GRAM_PRIYA": 0.0588
+      },
+      "consensus_agreement_count": 12,
+      "consensus_agreement_rate": 0.7059,
+      "disagreement_count": 5,
+      "disagreement_rate": 0.2941,
+      "sensitivity_evaluations_count": 68,
+      "winner_stability_rate": 0.8676,
+      "full_ranking_stability_rate": 0.8676,
+      "rank_changed_winner_unchanged_rate": 0.0,
+      "winner_changed_rate": 0.1324,
+      "mean_rank_displacement_under_perturbation": 0.2843,
+      "median_rank_displacement_under_perturbation": 0.0,
+      "average_rank_of_consensus_winner": 1.4706,
+      "average_rank_all_candidates": 3.9438,
+      "median_rank_all_candidates": 3.0,
+      "mean_spearman_valid_n": 0.9057,
+      "mean_kendall_valid_n": 0.8521,
+      "mean_top3_jaccard": 0.9255,
+      "input_burden": "HIGH",
+      "interpretability": "LOW",
+      "computational_complexity": "O(m*n + p^2)"
+    }
+  }
+}

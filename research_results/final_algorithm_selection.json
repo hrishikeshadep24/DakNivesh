@@ -1,0 +1,74 @@
+{
+  "evaluation_phase": "Phase 11G",
+  "selected_production_method": "DIRECT_TOPSIS",
+  "fallback_method": "WEIGHTED_SCORING",
+  "expert_or_research_method": "AHP_TOPSIS",
+  "selection_basis": {
+    "comparative_evaluation": "Phase 11D demonstrated that DIRECT_TOPSIS achieves 100% scenario applicability across the 50-scenario benchmark without requiring cognitive pairwise elicitation burdens (p*(p-1)/2 judgments). It provides superior compromise-balancing in multi-objective trade-offs (e.g. yield vs liquidity) compared to linear sum weighting.",
+    "sensitivity": "Phase 11E and Phase 11E.1 demonstrated that DIRECT_TOPSIS exhibits 93.75% winner stability under +/-5% and +/-10% preference weight perturbations (11 flips / 176 trials), with mean Spearman rank correlation of 0.9226 and mean Kendall tau of 0.9775, outperforming AHP-derived weight vectors (85.29% stability).",
+    "explainability": "Phase 11F and Phase 11F.1 confirmed that DIRECT_TOPSIS maintains 100% structural faithfulness, 100% layer availability across all five explanation levels (Eligibility, Suitability, Ranking, Trade-offs, Alternatives), and verified that zero-weight criteria are never cited as positive preference ranking drivers.",
+    "production_constraints": "Production constraints mandate sub-50ms execution latency, deterministic zero-inference handling of unstated preferences, hard statutory gating, and isolation of research telemetry from customer DTOs."
+  },
+  "research_limitations": [
+    "No external ground-truth accuracy labels exist; benchmark evaluations measure comparative consistency, stability, and rule compliance rather than external accuracy.",
+    "Human understandability not empirically validated; explanation evaluations verify structural presence and evidence grounding, not citizen cognitive comprehension.",
+    "AHP sensitivity tested on derived weights, not pairwise matrices; pairwise judgment stability remains outside the scope of Phase 11E.1.",
+    "Controlled counterfactual demonstrations reflect targeted test scenarios, not comprehensive population proofs."
+  ],
+  "production_changes": [
+    "Selected DIRECT_TOPSIS as default ranking algorithm in RecommendationEngine and CustomerRecommendationService.",
+    "Configured deterministic fallback to WEIGHTED_SCORING when candidate pool size is insufficient for relative Euclidean distance calculation (m < 2).",
+    "Populated machine-readable metadata fields: ranking_algorithm, ranking_method, fallback_used, and fallback_reason across all session results.",
+    "Enforced strict boundary audit stripping research telemetry while permitting declared algorithm names on /api/policy.",
+    "Added model validator on CitizenPreferencesInput to map legacy importance keys and scale 0.0-1.0 priorities."
+  ],
+  "benchmark_regression": {
+    "total_scenarios_evaluated": 50,
+    "recommendations_available_count": 47,
+    "recommendations_availability_rate": 0.94,
+    "zero_candidate_scenarios_count": 3,
+    "zero_candidate_scenarios": [
+      "SCEN_19_NRI_EXCLUSION_TEST",
+      "SCEN_49_ZERO_PREFERENCE_WEIGHTS",
+      "SCEN_50_EXTREME_CAPITAL_SCALE"
+    ],
+    "top3_available_count": 33,
+    "top3_availability_rate": 0.66,
+    "top1_distribution": {
+      "PO_PPF": 4,
+      "PO_SSA": 2,
+      "PO_MIS": 3,
+      "PO_RD": 2,
+      "PO_NSC": 7,
+      "PO_TD_1YR": 4,
+      "PO_TD_5YR": 9,
+      "RPLI_GRAM_PRIYA": 1,
+      "PO_SCSS": 4,
+      "PO_TD_3YR": 3,
+      "SOC_SEC_PMSBY": 1,
+      "SOC_SEC_PMJJBY": 2,
+      "PLI_SANTOSH": 2,
+      "PLI_BAL_JEEVAN_BIMA": 1,
+      "PLI_SUMANGAL": 1,
+      "RPLI_BAL_JEEVAN_BIMA": 1
+    },
+    "statutory_eligibility_violations": 0,
+    "suitability_violations": 0,
+    "recommendation_mismatches_against_research": 0
+  },
+  "research_production_consistency": {
+    "total_scenarios_checked": 50,
+    "perfect_agreement_count": 50,
+    "agreement_rate": 1.0,
+    "divergences": []
+  },
+  "performance_profiling_ms": {
+    "mean_latency": 14.69,
+    "p50_latency": 13.89,
+    "p95_latency": 23.13,
+    "p99_latency": 26.7,
+    "sample_size": 50,
+    "measurement_environment": "Local development environment under stated benchmark conditions"
+  },
+  "validation_status": "PASSED_PHASE_11G_INTEGRATION"
+}

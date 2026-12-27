@@ -1,0 +1,353 @@
+[
+  {
+    "test_num": 1,
+    "name": "GIRL CHILD NO + AGE MISSING",
+    "inputs": "Age=58, Retired, VRS=YES, Def=NO, InvestingFor=CHILD, GirlChild=NO, Age=None, \u20b910L, Horizon=1-3y",
+    "api_status": 200,
+    "rec_status": "ELIGIBLE_WITH_TRADEOFFS",
+    "eligible_count": 12,
+    "primary_rec": "National Savings Time Deposit (3 Year)",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "Must NOT ask girl child age because user answered NO",
+    "actual": "Status=ELIGIBLE_WITH_TRADEOFFS, Clarifying Questions count=0, Asks girl child=False",
+    "root_cause": null
+  },
+  {
+    "test_num": 2,
+    "name": "GIRL CHILD YES + AGE MISSING",
+    "inputs": "Age=40, Private, InvestingFor=CHILD, GirlChild=YES, Age=None, \u20b95L, Horizon=5-10y",
+    "api_status": 200,
+    "rec_status": "NEED_MORE_INFO",
+    "eligible_count": 17,
+    "primary_rec": null,
+    "clarifying_qs": [
+      {
+        "id": "Q_SSA_GIRL_CHILD_AGE",
+        "prompt": "How old is your daughter (girl child beneficiary)?",
+        "input_type": "number",
+        "options": [],
+        "help_text": "Sukanya Samriddhi Account can be opened for a girl child from birth up to 10 years of age.",
+        "target_field": "girl_child_age_years",
+        "target_model": "profile"
+      }
+    ],
+    "pass": true,
+    "expected": "Should ask directly daughter's age with structured clarifying question",
+    "actual": "Status=NEED_MORE_INFO, Clarifying Questions=[{'id': 'Q_SSA_GIRL_CHILD_AGE', 'prompt': 'How old is your daughter (girl child beneficiary)?', 'input_type': 'number', 'options': [], 'help_text': 'Sukanya Samriddhi Account can be opened for a girl child from birth up to 10 years of age.', 'target_field': 'girl_child_age_years', 'target_model': 'profile'}]",
+    "root_cause": null
+  },
+  {
+    "test_num": 3,
+    "name": "GIRL CHILD YES + AGE 6",
+    "inputs": "Age=40, Private, GirlChild=YES, Age=6, \u20b95L, Goal=CHILD_EDUCATION, Horizon=10+y",
+    "api_status": 200,
+    "rec_status": "RECOMMEND",
+    "eligible_count": 19,
+    "primary_rec": "National Savings Certificate (VIII Issue)",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "Girl-child age not requested again. SSA evaluated and recommended.",
+    "actual": "Status=RECOMMEND, Primary=PO_NSC, SSA in candidates=True, Clarifying=[]",
+    "root_cause": null
+  },
+  {
+    "test_num": 4,
+    "name": "GIRL CHILD UNKNOWN",
+    "inputs": "Age=40, Private, InvestingFor=CHILD, HasGirlChild=UNKNOWN",
+    "api_status": 200,
+    "rec_status": "NEED_MORE_INFO",
+    "eligible_count": 17,
+    "primary_rec": null,
+    "clarifying_qs": [
+      {
+        "id": "Q_SSA_HAS_GIRL_CHILD",
+        "prompt": "Do you have a daughter (girl child)?",
+        "input_type": "yes_no",
+        "options": [
+          {
+            "label": "Yes, I have a daughter",
+            "value": true,
+            "description": null
+          },
+          {
+            "label": "No",
+            "value": false,
+            "description": null
+          }
+        ],
+        "help_text": "Sukanya Samriddhi Account (SSA) can be opened for an eligible girl child under 10 years of age.",
+        "target_field": "has_girl_child",
+        "target_model": "profile"
+      }
+    ],
+    "pass": true,
+    "expected": "Ask 'Do you have a girl child?', do NOT ask her age yet",
+    "actual": "Status=NEED_MORE_INFO, Asks daughter age=False, Clarifying=[{'id': 'Q_SSA_HAS_GIRL_CHILD', 'prompt': 'Do you have a daughter (girl child)?', 'input_type': 'yes_no', 'options': [{'label': 'Yes, I have a daughter', 'value': True, 'description': None}, {'label': 'No', 'value': False, 'description': None}], 'help_text': 'Sukanya Samriddhi Account (SSA) can be opened for an eligible girl child under 10 years of age.', 'target_field': 'has_girl_child', 'target_model': 'profile'}]",
+    "root_cause": null
+  },
+  {
+    "test_num": 5,
+    "name": "AGE 58 RETIRED + RETIREMENT CONDITION UNKNOWN",
+    "inputs": "Age=58, Retired, VRS=UNKNOWN, Defense=UNKNOWN, \u20b910L",
+    "api_status": 200,
+    "rec_status": "NEED_MORE_INFO",
+    "eligible_count": 11,
+    "primary_rec": null,
+    "clarifying_qs": [
+      {
+        "id": "Q_SCSS_RETIREMENT_STATUS",
+        "prompt": "Did you retire through superannuation or VRS?",
+        "input_type": "yes_no",
+        "options": [
+          {
+            "label": "Yes",
+            "value": true,
+            "description": null
+          },
+          {
+            "label": "No",
+            "value": false,
+            "description": null
+          },
+          {
+            "label": "Not sure",
+            "value": "NOT_SURE",
+            "description": null
+          }
+        ],
+        "help_text": "Senior Citizens' Savings Scheme allows early entry between ages 55 and 59 for individuals who retired on VRS or superannuation.",
+        "target_field": "is_retired_vrs_superannuation_55_plus",
+        "target_model": "profile"
+      }
+    ],
+    "pass": true,
+    "expected": "Ask ONE relevant retirement clarification question, not assume SCSS eligibility",
+    "actual": "Status=NEED_MORE_INFO, Questions count=1, Asks retirement=True",
+    "root_cause": null
+  },
+  {
+    "test_num": 6,
+    "name": "AGE 58 + SUPERANNUATION YES",
+    "inputs": "Age=58, Retired, VRS=YES, Defense=NO, \u20b910L",
+    "api_status": 200,
+    "rec_status": "RECOMMEND",
+    "eligible_count": 12,
+    "primary_rec": "Senior Citizens Savings Scheme",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "Retirement clarification resolved, no duplicate questions, SCSS evaluated",
+    "actual": "Status=RECOMMEND, Primary=PO_SCSS, SCSS in candidates=True, Asks retirement=False",
+    "root_cause": null
+  },
+  {
+    "test_num": 7,
+    "name": "AGE 60 EXACTLY",
+    "inputs": "Age=60, Not Retired, VRS=NO, Defense=NO, \u20b910L",
+    "api_status": 200,
+    "rec_status": "RECOMMEND",
+    "eligible_count": 12,
+    "primary_rec": "Senior Citizens Savings Scheme",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "Evaluate SCSS using normal age threshold (>=60), do not require early-retirement info",
+    "actual": "Status=RECOMMEND, Primary=PO_SCSS, Asks early retirement=False",
+    "root_cause": null
+  },
+  {
+    "test_num": 8,
+    "name": "GIRL CHILD NO + STALE AGE",
+    "inputs": "HasGirlChild=NO, GirlChildAge=6, Age=40, Goal=CHILD_EDUCATION",
+    "api_status": 200,
+    "rec_status": "RECOMMEND",
+    "eligible_count": 17,
+    "primary_rec": "National Savings Certificate (VIII Issue)",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "Explicit NO must take precedence; must NOT treat as SSA candidate merely because age=6 exists",
+    "actual": "Status=RECOMMEND, Primary=PO_NSC, SSA in candidates=False",
+    "root_cause": null
+  },
+  {
+    "test_num": 9,
+    "name": "\u20b930 LAKH RETIREMENT CORPUS",
+    "inputs": "Age=65, Retired, Amount=\u20b930,00,000, Goal=REGULAR_INCOME, Liquidity=LOW, Horizon=5-10y",
+    "api_status": 200,
+    "rec_status": "RECOMMEND",
+    "eligible_count": 12,
+    "primary_rec": "Senior Citizens Savings Scheme",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "Automatic Portfolio Decision: Total allocated == \u20b930,00,000, SCSS allocated up to statutory cap, FULLY_ALLOCATED",
+    "actual": "Status=RECOMMEND, CapacityMode=False, Total allocated=\u20b93,000,000.00, Allocations=[('PO_SCSS', 3000000.0, 100.0)], CandidatesNone=False",
+    "root_cause": null
+  },
+  {
+    "test_num": 10,
+    "name": "EXISTING SCSS HOLDING",
+    "inputs": "Age=65, Available=\u20b920L, Existing SCSS=\u20b915L (INDIVIDUAL)",
+    "api_status": 200,
+    "rec_status": "EVALUATED",
+    "eligible_count": 1,
+    "primary_rec": "PO_SCSS Headroom Check",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "SCSS available capacity must account for existing \u20b915L (headroom = \u20b915L, not \u20b930L)",
+    "actual": "Remaining Headroom=\u20b91,500,000.00, Feasibility=INFEASIBLE, Reasons=[<FeasibilityReasonCode.AGGREGATE_LIMIT_EXCEEDED: 'AGGREGATE_LIMIT_EXCEEDED'>, <FeasibilityReasonCode.EXISTING_HOLDING_REDUCES_HEADROOM: 'EXISTING_HOLDING_REDUCES_HEADROOM'>]",
+    "root_cause": null
+  },
+  {
+    "test_num": 11,
+    "name": "MIS INDIVIDUAL VS JOINT",
+    "inputs": "Intended=\u20b910,00,000; A: INDIVIDUAL, B: JOINT",
+    "api_status": 200,
+    "rec_status": "EVALUATED",
+    "eligible_count": 1,
+    "primary_rec": "PO_MIS Headroom Check",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "INDIVIDUAL cap \u20b99L (\u20b910L INFEASIBLE); JOINT cap \u20b915L (\u20b910L FEASIBLE)",
+    "actual": "Ind: status=INFEASIBLE, headroom=\u20b9900,000; Joint: status=FEASIBLE, headroom=\u20b91,500,000",
+    "root_cause": null
+  },
+  {
+    "test_num": 12,
+    "name": "PPF CURRENT FY CONTRIBUTION",
+    "inputs": "Existing PPF balance=\u20b98L, Current FY contribution=\u20b91.5L, New intended=\u20b91L",
+    "api_status": 200,
+    "rec_status": "EVALUATED",
+    "eligible_count": 1,
+    "primary_rec": "PO_PPF Headroom Check",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "Current-year contribution reduces headroom to \u20b90; new \u20b91L is INFEASIBLE",
+    "actual": "Status=INFEASIBLE, Remaining Headroom=\u20b90.00, Reasons=[<FeasibilityReasonCode.ANNUAL_LIMIT_EXCEEDED: 'ANNUAL_LIMIT_EXCEEDED'>, <FeasibilityReasonCode.EXISTING_HOLDING_REDUCES_HEADROOM: 'EXISTING_HOLDING_REDUCES_HEADROOM'>]",
+    "root_cause": null
+  },
+  {
+    "test_num": 13,
+    "name": "UNKNOWN EXISTING BALANCE",
+    "inputs": "Existing SCSS with balance=None, Available new=\u20b910L",
+    "api_status": 200,
+    "rec_status": "EVALUATED",
+    "eligible_count": 1,
+    "primary_rec": "PO_SCSS Headroom Check",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "Do NOT assume balance=0; headroom should remain UNKNOWN",
+    "actual": "Status=UNKNOWN, Remaining Headroom=None, Reasons=[<FeasibilityReasonCode.EXISTING_HOLDING_UNKNOWN: 'EXISTING_HOLDING_UNKNOWN'>]",
+    "root_cause": null
+  },
+  {
+    "test_num": 14,
+    "name": "MONTHLY CAPACITY",
+    "inputs": "Age=30, Private, Lump sum=None, Monthly capacity=\u20b95,000, Goal=WEALTH_GROWTH",
+    "api_status": 200,
+    "rec_status": "EVALUATED",
+    "eligible_count": 2,
+    "primary_rec": "PO_RD Monthly Feasibility",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "Evaluate monthly products (RD) according to monthly capacity without conflating to lump sum",
+    "actual": "RD Feasibility=FEASIBLE, TD Feasibility=UNKNOWN",
+    "root_cause": null
+  },
+  {
+    "test_num": 15,
+    "name": "INSURANCE HETEROGENEITY",
+    "inputs": "Age=40, Government, Amount=\u20b910L, Scheme=PLI_WLA",
+    "api_status": 200,
+    "rec_status": "EVALUATED",
+    "eligible_count": 1,
+    "primary_rec": "PLI_WLA Insurance Treatment",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "PLI recognized with appropriate financial treatment (premium / life cover, not savings deposit)",
+    "actual": "Feasibility=NOT_MODELED, Summary=Actuarial periodic premium schedule for Whole Life Assurance (Suraksha) is unmodeled in current product parameters; cannot certify affordability from available capital.",
+    "root_cause": null
+  },
+  {
+    "test_num": 16,
+    "name": "APY AGE BOUNDARY (40 vs 41)",
+    "inputs": "A: Age=40, TaxPayer=False; B: Age=41, TaxPayer=False",
+    "api_status": 200,
+    "rec_status": "EVALUATED",
+    "eligible_count": 1,
+    "primary_rec": null,
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "Age 40 is ELIGIBLE; Age 41 is INELIGIBLE for APY (boundary is 18-40)",
+    "actual": "Age 40: ELIGIBLE (Reasons: ['All statutory eligibility conditions confirmed.']); Age 41: INELIGIBLE (Reasons: ['Failed [RULE_APY_ELIGIBILITY]: Must be aged 18 to 40 years and must NOT be an income tax payer under the Income Tax Act. Details: Condition NOT satisfied: age_years (41) LTE 40'])",
+    "root_cause": null
+  },
+  {
+    "test_num": 17,
+    "name": "PMJJBY AGE BOUNDARY (50 vs 51)",
+    "inputs": "A: Age=50; B: Age=51",
+    "api_status": 200,
+    "rec_status": "EVALUATED",
+    "eligible_count": 1,
+    "primary_rec": null,
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "Age 50 is ELIGIBLE; Age 51 is INELIGIBLE for PMJJBY (boundary is 18-50)",
+    "actual": "Age 50: ELIGIBLE; Age 51: INELIGIBLE (Reasons: ['Failed [RULE_PMJJBY_ELIGIBILITY]: Must be aged between 18 and 50 years with a savings account. Details: Condition NOT satisfied: age_years (51) LTE 50'])",
+    "root_cause": null
+  },
+  {
+    "test_num": 18,
+    "name": "PMSBY AGE BOUNDARY (70 vs 71)",
+    "inputs": "A: Age=70; B: Age=71",
+    "api_status": 200,
+    "rec_status": "EVALUATED",
+    "eligible_count": 1,
+    "primary_rec": null,
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "Age 70 is ELIGIBLE; Age 71 is INELIGIBLE for PMSBY (boundary is 18-70)",
+    "actual": "Age 70: ELIGIBLE; Age 71: INELIGIBLE (Reasons: ['Failed [RULE_PMSBY_ELIGIBILITY]: Must be aged between 18 and 70 years with a savings account. Details: Condition NOT satisfied: age_years (71) LTE 70'])",
+    "root_cause": null
+  },
+  {
+    "test_num": 19,
+    "name": "UNKNOWN VS NO (GIRL CHILD)",
+    "inputs": "A: has_girl_child=False; B: has_girl_child=None",
+    "api_status": 200,
+    "rec_status": "A: RECOMMEND; B: NEED_MORE_INFO",
+    "eligible_count": 17,
+    "primary_rec": null,
+    "clarifying_qs": "A: []; B: [{'id': 'Q_SSA_HAS_GIRL_CHILD', 'prompt': 'Do you have a daughter (girl child)?', 'input_type': 'yes_no', 'options': [{'label': 'Yes, I have a daughter', 'value': True, 'description': None}, {'label': 'No', 'value': False, 'description': None}], 'help_text': 'Sukanya Samriddhi Account (SSA) can be opened for an eligible girl child under 10 years of age.', 'target_field': 'has_girl_child', 'target_model': 'profile'}]",
+    "pass": true,
+    "expected": "Profile A -> RECOMMEND (no questions); Profile B -> NEED_MORE_INFO (Q_SSA_HAS_GIRL_CHILD)",
+    "actual": "A status=RECOMMEND qs=[]; B status=NEED_MORE_INFO qs=[{'id': 'Q_SSA_HAS_GIRL_CHILD', 'prompt': 'Do you have a daughter (girl child)?', 'input_type': 'yes_no', 'options': [{'label': 'Yes, I have a daughter', 'value': True, 'description': None}, {'label': 'No', 'value': False, 'description': None}], 'help_text': 'Sukanya Samriddhi Account (SSA) can be opened for an eligible girl child under 10 years of age.', 'target_field': 'has_girl_child', 'target_model': 'profile'}]",
+    "root_cause": null
+  },
+  {
+    "test_num": 20,
+    "name": "PROFILE PRESERVATION",
+    "inputs": "Start: Age 58, Retired, \u20b910L, Preferences, Horizon 1-3y -> Trigger clarification -> Answer -> Verify all fields",
+    "api_status": 200,
+    "rec_status": "ELIGIBLE_WITH_TRADEOFFS",
+    "eligible_count": 12,
+    "primary_rec": "National Savings Time Deposit (3 Year)",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "All previously entered information (age, retired, \u20b910L, horizon, preferences) remains intact",
+    "actual": "Status=ELIGIBLE_WITH_TRADEOFFS, Clarifying Questions=0, All Preserved=True",
+    "root_cause": null
+  },
+  {
+    "test_num": 21,
+    "name": "FULLY COMPLETED PROFILE",
+    "inputs": "Age=65, Retired, VRS=YES, Def=NO, GirlChild=NO, \u20b910L, Liquidity=LOW, Horizon=5-10y, Prefs=Regular income, Safety, Predictable returns",
+    "api_status": 200,
+    "rec_status": "RECOMMEND",
+    "eligible_count": 12,
+    "primary_rec": "Senior Citizens Savings Scheme",
+    "clarifying_qs": [],
+    "pass": true,
+    "expected": "Directly to recommendation (status=RECOMMEND), no clarifying questions, no 'Additional Details Needed'",
+    "actual": "Status=RECOMMEND, Primary=Senior Citizens Savings Scheme, Clarifying Questions=[], Allocated=1000000.0",
+    "root_cause": null
+  }
+]

@@ -1,0 +1,6 @@
+rank,algorithm_key,algorithm_name,composite_score_out_of_100,ci_95_lower,ci_95_upper,mean_top1_agreement,mean_top3_relevance,mean_ndcg_at_3,mean_pairwise_agreement,rank_reversal_rate,mean_perturbation_tau,top1_perturbation_change_rate,explainability_score,profile_differentiation_entropy,cohort_parity,mean_execution_time_ms,p95_execution_time_ms,peak_memory_kb,operational_reliability_rate
+1,A1_WSM,Weighted Scoring Method (WSM/SAW),77.63,83.31,85.46,0.5819,0.339,0.5732,0.9109,0.0,0.8364,0.1168,1.0,0.929,0.0,1.8347,2.5106,19.11,1.0
+2,A2_DIRECT_TOPSIS,Direct-Weight TOPSIS,76.15,79.98,82.52,0.4915,0.3825,0.5303,0.879,0.0,0.8552,0.0697,0.94,0.9643,0.0,3.6342,5.5797,30.88,1.0
+3,A3_AHP_TOPSIS,AHP–TOPSIS (Integrated MCDM),75.48,78.72,82.25,0.4915,0.3825,0.5303,0.8829,0.3729,1.0,0.0,0.94,0.9643,0.0,3.8279,5.4841,30.73,1.0
+4,A4_PROMETHEE_II,PROMETHEE II (Net Outranking Flow),74.27,77.61,80.07,0.7684,0.3475,0.6269,0.9189,0.0904,0.7894,0.0,0.96,0.8952,0.0,22.8703,31.1945,562.84,1.0
+5,A5_ELECTRE_III,ELECTRE III (Outranking & Distillation),59.82,61.46,64.61,0.5254,0.2379,0.4221,0.8975,0.0508,0.6952,0.4633,0.84,0.9495,0.0,69.7444,88.403,610.4,1.0

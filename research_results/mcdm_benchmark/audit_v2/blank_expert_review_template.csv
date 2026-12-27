@@ -1,0 +1,5 @@
+scenario_id,expert_id,panel_id,rank_1_scheme_id,rank_2_scheme_id,rank_3_scheme_id,statutory_alignment_1_to_5,risk_return_1_to_5,liquidity_1_to_5,demographic_optimality_1_to_5,operational_feasibility_1_to_5,primary_justification,rejection_reasons
+# GUIDANCE: Fill one row per expert per scenario. Valid scheme IDs: PPF, SSA, SCSS, MSSC, POMIS, KVP, NSC, TD_1YR, TD_2YR, TD_3YR, TD_5YR, RD_5YR, SB, PLI_SURAKSHA, PLI_SANTOSH, PLI_SUVIDHA, PLI_SUMANGAL, PLI_YUGAL_SURAKSHA, RPLI_GRAM_SURAKSHA, RPLI_GRAM_SANTOSH, RPLI_GRAM_SUVIDHA, RPLI_GRAM_SUMANGAL, RPLI_GRAM_PRIYA
+BM_SCEN_001,[EXPERT_ID],[E1_OR_E2_OR_E3],,,,5,5,5,5,5,"[Detailed expert justification]","[Reasons for excluding other schemes]"
+BM_SCEN_002,[EXPERT_ID],[E1_OR_E2_OR_E3],,,,5,5,5,5,5,"[Detailed expert justification]","[Reasons for excluding other schemes]"
+BM_SCEN_003,[EXPERT_ID],[E1_OR_E2_OR_E3],,,,5,5,5,5,5,"[Detailed expert justification]","[Reasons for excluding other schemes]"

@@ -1,0 +1,582 @@
+[
+  {
+    "scenario_id": "SCENARIO_01",
+    "scenario_name": "Single-Scheme Optimal Allocation (5-Year Sovereign Growth)",
+    "category": "Single-Scheme Optimal",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_PPF",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_NSC"
+    ],
+    "allocated_amounts": {
+      "PO_NSC": 100000.0
+    },
+    "total_allocated_inr": 100000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Single-scheme portfolio chosen: 100% of capital (\u20b9100,000) is allocated to National Savings Certificate (VIII Issue). This sovereign vehicle accommodates your entire investment within statutory ceilings, delivering 7.70% p.a. without yield dilution or artificial portfolio fragmentation."
+  },
+  {
+    "scenario_id": "SCENARIO_02",
+    "scenario_name": "Two-Scheme Complementary Allocation (Growth Engine + Liquid Buffer)",
+    "category": "Two-Scheme Complementary",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_PPF",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_SB",
+      "PO_NSC"
+    ],
+    "allocated_amounts": {
+      "PO_SB": 88000.0,
+      "PO_NSC": 112000.0
+    },
+    "total_allocated_inr": 200000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Total investment of \u20b9200,000 deployed across 2 complementary schemes: Post Office Savings Account: \u20b988,000 (44.0%); National Savings Certificate (VIII Issue): \u20b9112,000 (56.0%)."
+  },
+  {
+    "scenario_id": "SCENARIO_03",
+    "scenario_name": "Three-Scheme Complementary Allocation (Girl Child Cap + Tax Synergy)",
+    "category": "Three-Scheme Complementary",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_PPF",
+      "PO_SSA",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_SSA",
+      "PO_NSC"
+    ],
+    "allocated_amounts": {
+      "PO_SSA": 150000.0,
+      "PO_NSC": 350000.0
+    },
+    "total_allocated_inr": 500000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Total investment of \u20b9500,000 deployed across 2 complementary schemes: Sukanya Samriddhi Account: \u20b9150,000 (30.0%); National Savings Certificate (VIII Issue): \u20b9350,000 (70.0%)."
+  },
+  {
+    "scenario_id": "SCENARIO_04",
+    "scenario_name": "Tax-Priority Investor (Section 80C EEE Maximization)",
+    "category": "Tax-Priority",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_PPF",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_PPF"
+    ],
+    "allocated_amounts": {
+      "PO_PPF": 150000.0
+    },
+    "total_allocated_inr": 150000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Single-scheme portfolio chosen: 100% of capital (\u20b9150,000) is allocated to Public Provident Fund. This sovereign vehicle accommodates your entire investment within statutory ceilings, delivering 7.10% p.a. without yield dilution or artificial portfolio fragmentation."
+  },
+  {
+    "scenario_id": "SCENARIO_05",
+    "scenario_name": "Regular-Income Investor (Senior Citizen Quarterly Payout via SCSS)",
+    "category": "Regular-Income",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_SCSS",
+      "PO_PPF",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_SCSS"
+    ],
+    "allocated_amounts": {
+      "PO_SCSS": 1500000.0
+    },
+    "total_allocated_inr": 1500000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Single-scheme portfolio chosen: 100% of capital (\u20b91,500,000) is allocated to Senior Citizens Savings Scheme. This sovereign vehicle accommodates your entire investment within statutory ceilings, delivering 8.20% p.a. without yield dilution or artificial portfolio fragmentation."
+  },
+  {
+    "scenario_id": "SCENARIO_06",
+    "scenario_name": "Regular-Income Investor (Non-Senior Monthly Payout via MIS)",
+    "category": "Regular-Income",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_PPF",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_MIS"
+    ],
+    "allocated_amounts": {
+      "PO_MIS": 800000.0
+    },
+    "total_allocated_inr": 800000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Single-scheme portfolio chosen: 100% of capital (\u20b9800,000) is allocated to National Savings Monthly Income Scheme. This sovereign vehicle accommodates your entire investment within statutory ceilings, delivering 7.40% p.a. without yield dilution or artificial portfolio fragmentation."
+  },
+  {
+    "scenario_id": "SCENARIO_07",
+    "scenario_name": "Liquidity-Priority Investor (Emergency Fund Accessibility)",
+    "category": "Liquidity-Priority",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR"
+    ],
+    "selected_schemes": [
+      "PO_SB",
+      "PO_TD_1YR"
+    ],
+    "allocated_amounts": {
+      "PO_SB": 22000.0,
+      "PO_TD_1YR": 28000.0
+    },
+    "total_allocated_inr": 50000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Total investment of \u20b950,000 deployed across 2 complementary schemes: Post Office Savings Account: \u20b922,000 (44.0%); National Savings Time Deposit (1 Year): \u20b928,000 (56.0%)."
+  },
+  {
+    "scenario_id": "SCENARIO_08",
+    "scenario_name": "Short Investment Horizon (1-3 Year Strict Hard Horizon Gate)",
+    "category": "Horizon Feasibility",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR"
+    ],
+    "selected_schemes": [
+      "PO_TD_1YR"
+    ],
+    "allocated_amounts": {
+      "PO_TD_1YR": 100000.0
+    },
+    "total_allocated_inr": 100000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Single-scheme portfolio chosen: 100% of capital (\u20b9100,000) is allocated to National Savings Time Deposit (1 Year). This sovereign vehicle accommodates your entire investment within statutory ceilings, delivering 6.90% p.a. without yield dilution or artificial portfolio fragmentation."
+  },
+  {
+    "scenario_id": "SCENARIO_09",
+    "scenario_name": "Long Investment Horizon (10+ Years Long-Term Compounding)",
+    "category": "Horizon Feasibility",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_PPF",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_PPF"
+    ],
+    "allocated_amounts": {
+      "PO_PPF": 100000.0
+    },
+    "total_allocated_inr": 100000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Single-scheme portfolio chosen: 100% of capital (\u20b9100,000) is allocated to Public Provident Fund. This sovereign vehicle accommodates your entire investment within statutory ceilings, delivering 7.10% p.a. without yield dilution or artificial portfolio fragmentation."
+  },
+  {
+    "scenario_id": "SCENARIO_10",
+    "scenario_name": "Statutory Ceiling Overflow (SSA \u20b91,50,000 Annual Cap with \u20b93L Capital)",
+    "category": "Statutory Ceiling",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_PPF",
+      "PO_SSA",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_SSA",
+      "PO_NSC"
+    ],
+    "allocated_amounts": {
+      "PO_SSA": 150000.0,
+      "PO_NSC": 150000.0
+    },
+    "total_allocated_inr": 300000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Total investment of \u20b9300,000 deployed across 2 complementary schemes: Sukanya Samriddhi Account: \u20b9150,000 (50.0%); National Savings Certificate (VIII Issue): \u20b9150,000 (50.0%)."
+  },
+  {
+    "scenario_id": "SCENARIO_11",
+    "scenario_name": "Statutory Ceiling Constraint (SCSS \u20b930 Lakh Cap with \u20b940L Capital)",
+    "category": "Statutory Ceiling",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_SCSS",
+      "PO_PPF",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_MIS",
+      "PO_SCSS"
+    ],
+    "allocated_amounts": {
+      "PO_MIS": 900000.0,
+      "PO_SCSS": 3000000.0
+    },
+    "total_allocated_inr": 3900000.0,
+    "residual_capital_inr": 100000.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Total investment of \u20b93,900,000 deployed across 2 complementary schemes: National Savings Monthly Income Scheme: \u20b9900,000 (22.5%); Senior Citizens Savings Scheme: \u20b93,000,000 (75.0%)."
+  },
+  {
+    "scenario_id": "SCENARIO_12",
+    "scenario_name": "Insufficient Deployable Capital (\u20b950 Below Any Scheme Minimum)",
+    "category": "Capital Scale",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR"
+    ],
+    "selected_schemes": [
+      "PO_SB"
+    ],
+    "allocated_amounts": {
+      "PO_SB": 50.0
+    },
+    "total_allocated_inr": 50.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Total investment of \u20b950 deployed across 1 complementary schemes: Post Office Savings Account: \u20b950 (100.0%)."
+  },
+  {
+    "scenario_id": "SCENARIO_13",
+    "scenario_name": "Exact Minimum Statutory Deposit (\u20b9500 for PO_SB)",
+    "category": "Capital Scale",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR"
+    ],
+    "selected_schemes": [
+      "PO_SB"
+    ],
+    "allocated_amounts": {
+      "PO_SB": 500.0
+    },
+    "total_allocated_inr": 500.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Single-scheme portfolio chosen: 100% of capital (\u20b9500) is allocated to Post Office Savings Account. This sovereign vehicle accommodates your entire investment within statutory ceilings, delivering 4.00% p.a. without yield dilution or artificial portfolio fragmentation."
+  },
+  {
+    "scenario_id": "SCENARIO_14",
+    "scenario_name": "Residual Unallocated Capital (MIS \u20b99L Cap with Strict Monthly Demand)",
+    "category": "Residual Capital",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_PPF",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_MIS"
+    ],
+    "allocated_amounts": {
+      "PO_MIS": 900000.0
+    },
+    "total_allocated_inr": 900000.0,
+    "residual_capital_inr": 600000.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Allocated statutory annual maximum deposit of \u20b9900,000 to National Savings Monthly Income Scheme. Remaining \u20b9600,000 cannot be accommodated due to statutory ceiling."
+  },
+  {
+    "scenario_id": "SCENARIO_15",
+    "scenario_name": "PPF Statutory Annual Cap \u20b91.5L Enforcement with \u20b92.5L Capital",
+    "category": "Statutory Cap",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_PPF",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_PPF",
+      "PO_KVP"
+    ],
+    "allocated_amounts": {
+      "PO_PPF": 150000.0,
+      "PO_KVP": 100000.0
+    },
+    "total_allocated_inr": 250000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Total investment of \u20b9250,000 deployed across 2 complementary schemes: Public Provident Fund: \u20b9150,000 (60.0%); Kisan Vikas Patra: \u20b9100,000 (40.0%)."
+  },
+  {
+    "scenario_id": "SCENARIO_16",
+    "scenario_name": "SSA Statutory Annual Cap \u20b91.5L Enforcement with \u20b92.0L Capital",
+    "category": "Statutory Cap",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_PPF",
+      "PO_SSA",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_SSA",
+      "PO_NSC"
+    ],
+    "allocated_amounts": {
+      "PO_SSA": 150000.0,
+      "PO_NSC": 50000.0
+    },
+    "total_allocated_inr": 200000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Total investment of \u20b9200,000 deployed across 2 complementary schemes: Sukanya Samriddhi Account: \u20b9150,000 (75.0%); National Savings Certificate (VIII Issue): \u20b950,000 (25.0%)."
+  },
+  {
+    "scenario_id": "SCENARIO_17",
+    "scenario_name": "Existing Holdings Headroom Deduction (SCSS \u20b920L held, \u20b915L new)",
+    "category": "Existing Holdings",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_SCSS",
+      "PO_PPF",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_SCSS"
+    ],
+    "allocated_amounts": {
+      "PO_SCSS": 1500000.0
+    },
+    "total_allocated_inr": 1500000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Single-scheme portfolio chosen: 100% of capital (\u20b91,500,000) is allocated to Senior Citizens Savings Scheme. This sovereign vehicle accommodates your entire investment within statutory ceilings, delivering 8.20% p.a. without yield dilution or artificial portfolio fragmentation."
+  },
+  {
+    "scenario_id": "SCENARIO_18",
+    "scenario_name": "Existing Holdings Headroom Deduction (MIS \u20b95L held, \u20b96L new)",
+    "category": "Existing Holdings",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_PPF",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_MIS"
+    ],
+    "allocated_amounts": {
+      "PO_MIS": 600000.0
+    },
+    "total_allocated_inr": 600000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Single-scheme portfolio chosen: 100% of capital (\u20b9600,000) is allocated to National Savings Monthly Income Scheme. This sovereign vehicle accommodates your entire investment within statutory ceilings, delivering 7.40% p.a. without yield dilution or artificial portfolio fragmentation."
+  },
+  {
+    "scenario_id": "SCENARIO_19",
+    "scenario_name": "Monthly Recurring Contribution Profile (PO_RD 5-Year Deposit)",
+    "category": "Contribution Mode",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR",
+      "PO_TD_3YR",
+      "PO_TD_5YR",
+      "PO_MIS",
+      "PO_PPF",
+      "PO_NSC",
+      "PO_KVP"
+    ],
+    "selected_schemes": [
+      "PO_PPF"
+    ],
+    "allocated_amounts": {
+      "PO_PPF": 12000.0
+    },
+    "total_allocated_inr": 12000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Single-scheme portfolio chosen: 100% of capital (\u20b912,000) is allocated to Public Provident Fund. This sovereign vehicle accommodates your entire investment within statutory ceilings, delivering 7.10% p.a. without yield dilution or artificial portfolio fragmentation."
+  },
+  {
+    "scenario_id": "SCENARIO_20",
+    "scenario_name": "Hard Horizon Violation Prevention (2-Year Horizon Excludes 5Y/15Y Schemes)",
+    "category": "Horizon Feasibility",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [
+      "PO_SB",
+      "PO_TD_1YR",
+      "PO_TD_2YR"
+    ],
+    "selected_schemes": [
+      "PO_TD_2YR"
+    ],
+    "allocated_amounts": {
+      "PO_TD_2YR": 100000.0
+    },
+    "total_allocated_inr": 100000.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Single-scheme portfolio chosen: 100% of capital (\u20b9100,000) is allocated to National Savings Time Deposit (2 Year). This sovereign vehicle accommodates your entire investment within statutory ceilings, delivering 7.00% p.a. without yield dilution or artificial portfolio fragmentation."
+  },
+  {
+    "scenario_id": "SCENARIO_21",
+    "scenario_name": "Zero Deployable Capital Boundary (\u20b90 Amount)",
+    "category": "Capital Scale",
+    "http_status": 200,
+    "recommendation_status": "RECOMMEND",
+    "feasible_candidates": [],
+    "selected_schemes": [],
+    "allocated_amounts": {},
+    "total_allocated_inr": 0.0,
+    "residual_capital_inr": 0.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "Capacity Mode: Reports statutory headroom and maximum allocatable capacity per scheme without actual capital deployment. Actual deployment requires explicit target distribution."
+  },
+  {
+    "scenario_id": "SCENARIO_22",
+    "scenario_name": "Statutory Ineligibility Exclusion (Non-Resident Indian NRI)",
+    "category": "Statutory Eligibility",
+    "http_status": 200,
+    "recommendation_status": "NO_ELIGIBLE_SCHEMES",
+    "feasible_candidates": [],
+    "selected_schemes": [],
+    "allocated_amounts": {},
+    "total_allocated_inr": 0.0,
+    "residual_capital_inr": 500000.0,
+    "unmet_requirements": [],
+    "allocation_explanation": "No eligible candidates available to allocate \u20b9500,000.00."
+  }
+]

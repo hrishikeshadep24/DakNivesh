@@ -1,0 +1,119 @@
+{
+  "metadata": {
+    "evaluation_phase": "Phase 11E.1",
+    "research_question": "RQ2: How stable are Dak Nivesh recommendations when stated preference weights are subject to small perturbations?",
+    "as_of_date": "2024-06-01",
+    "benchmark_scenarios_total": 50,
+    "scenarios_evaluated_in_sensitivity": 44,
+    "scenarios_excluded_from_sensitivity": [
+      "SCEN_12_UNSPECIFIED_PREFERENCES",
+      "SCEN_19_NRI_EXCLUSION_TEST",
+      "SCEN_45_MINIMAL_AGE_AND_GOAL_ONLY",
+      "SCEN_46_MINIMAL_AGE_GOAL_AMOUNT_ONLY",
+      "SCEN_49_ZERO_PREFERENCE_WEIGHTS",
+      "SCEN_50_EXTREME_CAPITAL_SCALE"
+    ],
+    "exclusion_rationale": "Six scenarios were excluded from preference sensitivity evaluation: SCEN_12, SCEN_45, and SCEN_46 represent unweighted/unspecified preference journeys without priority weights; SCEN_19, SCEN_49, and SCEN_50 represent statutory exclusion or boundary conditions with zero eligible/suitable candidates.",
+    "perturbation_levels": [
+      0.05,
+      -0.05,
+      0.1,
+      -0.1
+    ],
+    "total_perturbation_evaluations": 488
+  },
+  "perturbation_design": {
+    "type": "Directional Simplex Perturbation",
+    "levels": [
+      0.05,
+      -0.05,
+      0.1,
+      -0.1
+    ],
+    "seed_type": "Deterministic (Zero random noise)",
+    "primary_criterion_selection": "Highest active normalized weight in baseline session",
+    "simplex_invariants": [
+      "sum(w') == 1.0",
+      "w_j' >= 0.0 for all j",
+      "Strict proportionality preserved among non-perturbed criteria",
+      "Zero-weight criteria preserved strictly as zero"
+    ],
+    "ahp_treatment": "For AHP-based methods, sensitivity perturbations were applied directly to the active normalized AHP-derived weight vector. The underlying pairwise-comparison matrices were not perturbed. The baseline AHP pairwise-comparison matrices and their consistency characteristics remained unchanged because the sensitivity experiment perturbed the derived weight vector rather than the pairwise-comparison matrices."
+  },
+  "algorithm_stability_classifications": {
+    "WEIGHTED_SCORING": {
+      "stability_class": "HIGH STABILITY",
+      "responsiveness_class": "MODERATE RESPONSIVENESS",
+      "interpretation": "Under the tested dominant-criterion weight perturbations, WEIGHTED_SCORING exhibited high ranking stability (93.75% Top-1 stability) with moderate responsiveness.",
+      "top1_flip_rate": 0.0625,
+      "top1_stability": 0.9375,
+      "top1_flip_count": 11,
+      "total_trials": 176,
+      "mean_top3_jaccard": 0.9744,
+      "mean_spearman_rho": 0.9208,
+      "mean_kendall_tau": 0.9733,
+      "mean_rank_displacement": 0.089,
+      "max_rank_displacement": 5,
+      "applicability": "Evaluated across all 44 preference-active scenarios with candidate pools (100% of applicable subset; 44/50 of benchmark catalog)"
+    },
+    "DIRECT_TOPSIS": {
+      "stability_class": "HIGH STABILITY",
+      "responsiveness_class": "MODERATE RESPONSIVENESS",
+      "interpretation": "Under the tested dominant-criterion weight perturbations, DIRECT_TOPSIS exhibited high ranking stability (93.75% Top-1 stability) and high rank correlation (0.9775 Kendall tau-b).",
+      "top1_flip_rate": 0.0625,
+      "top1_stability": 0.9375,
+      "top1_flip_count": 11,
+      "total_trials": 176,
+      "mean_top3_jaccard": 0.9858,
+      "mean_spearman_rho": 0.9226,
+      "mean_kendall_tau": 0.9775,
+      "mean_rank_displacement": 0.0816,
+      "max_rank_displacement": 5,
+      "applicability": "Evaluated across all 44 preference-active scenarios with candidate pools (100% of applicable subset; 44/50 of benchmark catalog)"
+    },
+    "AHP_WEIGHTED": {
+      "stability_class": "MODERATE STABILITY",
+      "responsiveness_class": "HIGH RESPONSIVENESS",
+      "interpretation": "Under the tested dominant-criterion weight perturbations, the AHP-based methods exhibited greater ranking sensitivity than the non-AHP methods.",
+      "top1_flip_rate": 0.1471,
+      "top1_stability": 0.8529,
+      "top1_flip_count": 10,
+      "total_trials": 68,
+      "mean_top3_jaccard": 0.9265,
+      "mean_spearman_rho": 0.844,
+      "mean_kendall_tau": 0.9698,
+      "mean_rank_displacement": 0.3235,
+      "max_rank_displacement": 5,
+      "applicability": "17 preference-active scenarios with explicit AHP judgments (34% of benchmark catalog)"
+    },
+    "AHP_TOPSIS": {
+      "stability_class": "MODERATE STABILITY",
+      "responsiveness_class": "HIGH RESPONSIVENESS",
+      "interpretation": "Under the tested dominant-criterion weight perturbations, the AHP-based methods exhibited greater ranking sensitivity than the non-AHP methods.",
+      "top1_flip_rate": 0.1471,
+      "top1_stability": 0.8529,
+      "top1_flip_count": 10,
+      "total_trials": 68,
+      "mean_top3_jaccard": 0.9338,
+      "mean_spearman_rho": 0.8436,
+      "mean_kendall_tau": 0.9728,
+      "mean_rank_displacement": 0.3248,
+      "max_rank_displacement": 5,
+      "applicability": "17 preference-active scenarios with explicit AHP judgments (34% of benchmark catalog)"
+    }
+  },
+  "flip_classification_summary": {
+    "total_flips": 42,
+    "by_category": {
+      "BORDERLINE_DECISION": 34,
+      "EXPECTED_SENSITIVITY": 8,
+      "UNEXPECTED_INSTABILITY": 0
+    },
+    "unique_scenarios_with_flips": 13,
+    "unexpected_instability_note": "Under the predefined classification rule used in this experiment, no observed Top-1 flip was classified as UNEXPECTED_INSTABILITY."
+  },
+  "phase_11d_architecture_reconsideration": {
+    "statement": "Phase 11E DOES NOT provide evidence that the method selection from Phase 11D should be reconsidered.",
+    "rationale": "Both DIRECT_TOPSIS and WEIGHTED_SCORING exhibit high ranking stability (93.75% Top-1 stability, mean Spearman rho > 0.92, Kendall tau-b > 0.97), while AHP methods exhibit greater ranking sensitivity (85.29% stability) reflecting genuine multi-criteria trade-offs. The Tiered Architecture (DIRECT_TOPSIS for citizen compromise default, WEIGHTED_SCORING for linear explainability, and AHP_TOPSIS for assisted advisory mode) remains fully supported by the empirical stability and responsiveness evidence."
+  }
+}

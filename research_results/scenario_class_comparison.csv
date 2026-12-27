@@ -1,0 +1,4 @@
+scenario_class,scenario_count,candidate_pool_avg,winner_agreement_ws_vs_direct_topsis,winner_agreement_ahp_ws_vs_ahp_topsis,winner_agreement_ws_vs_ahp_ws,mean_spearman_n_ge_3_ws_vs_topsis,mean_top3_jaccard_ws_vs_topsis,mean_rank_displacement_ws_vs_topsis,behavioral_summary
+RECOMMENDATION,34,5.76,0.6061,0.6875,0.8750,0.9388,0.9412,0.3367,Ordinary citizen journeys; moderate divergence driven by TOPSIS multi-criterion compromise on lock-in duration.
+CORRECTNESS,21,4.76,0.9500,0.8000,0.8000,0.9502,1.0000,0.0800,Statutory boundaries severely constrain candidate pools (avg 3.14); high agreement because statutory filters dominate ranking.
+STRESS,13,4.38,0.4545,0.6667,1.0000,0.9369,1.0000,0.3158,"Conflicting criteria priorities trigger the highest TOPSIS compromise activity, shifting winners away from extreme-yield alternatives."

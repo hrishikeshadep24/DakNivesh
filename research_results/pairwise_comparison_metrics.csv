@@ -1,0 +1,7 @@
+algorithm_a,algorithm_b,total_benchmark_scenarios,mutually_applicable_scenarios,mutually_applicable_ge_3,winner_agreement_rate,mean_spearman_valid_n,mean_kendall_valid_n,mean_top3_jaccard,mean_baseline_rank_displacement,max_baseline_rank_displacement
+WEIGHTED_SCORING,AHP_WEIGHTED,50,17,14,0.8824,0.9750,0.9501,0.9412,0.1961,3
+WEIGHTED_SCORING,DIRECT_TOPSIS,50,47,33,0.6596,0.9401,0.8944,0.9600,0.3016,4
+WEIGHTED_SCORING,AHP_TOPSIS,50,17,14,0.7647,0.9202,0.8719,0.8765,0.4118,4
+AHP_WEIGHTED,DIRECT_TOPSIS,50,17,14,0.4118,0.9209,0.8707,0.9118,0.4706,5
+AHP_WEIGHTED,AHP_TOPSIS,50,17,14,0.6471,0.9510,0.9014,0.9118,0.2941,4
+DIRECT_TOPSIS,AHP_TOPSIS,50,17,14,0.7059,0.9515,0.9229,0.9412,0.2941,5
